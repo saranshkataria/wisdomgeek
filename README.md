@@ -36,6 +36,8 @@ Frontmatter fields:
 - `categories`: optional; the post's category names.
 - `categoryHierarchy`: optional; the post's category path, top level first. Category archive pages are built from it.
 
+A blockquote that links to a tweet (`https://x.com/<user>/status/<id>`, or the same on `twitter.com`) is shown as a tweet card, with its last paragraph as the author line. This is only CSS (`src/styles/global.css`): the text comes from the post, and nothing is loaded from X.
+
 ## Search
 
 Search is static: Pagefind indexes the built pages at the end of `yarn build`, and visitors' browsers download only the parts of the index a search needs. No search service is involved.

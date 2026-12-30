@@ -295,6 +295,31 @@ blockquote::before {
 	color: rgb(var(--gray));
 	font: normal 700 3em/1 Georgia, serif;
 }
+/* A quote that links to a tweet (.../status/<id>) is shown as a tweet card: the
+   saved text, then the author and date as a muted last line. Nothing is loaded
+   from X, so it also works for deleted tweets. 550px is the widest X's own
+   embeds get */
+blockquote:has(a[href*="/status/"]) {
+	box-sizing: border-box;
+	max-width: 550px;
+	margin-bottom: 2em;
+	padding: 1em 1.25em;
+	border: 1px solid rgb(var(--gray-light));
+	border-radius: 12px;
+	background-color: var(--surface);
+	font-style: normal;
+}
+blockquote:has(a[href*="/status/"])::before {
+	content: none;
+}
+blockquote:has(a[href*="/status/"]) > p {
+	margin: 0;
+}
+blockquote:has(a[href*="/status/"]) > p:last-child {
+	margin-top: 0.75em;
+	color: rgb(var(--gray));
+	font-size: 0.85em;
+}
 hr {
 	border: none;
 	border-top: 1px solid rgb(var(--gray-light));
