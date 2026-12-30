@@ -1,0 +1,11 @@
+// Cloudflare Workers settings; see "Deployment" in README.md
+{
+	"name": "wisdomgeek",
+	"compatibility_date": "2026-12-30",
+	"assets": {
+		"directory": "./dist",
+		"not_found_handling": "404-page"
+	}
+	// No "routes" yet, so deploys only reach the workers.dev test address and
+	// www.wisdomgeek.com stays on WordPress
+}

@@ -767,6 +767,7 @@ async function fetchWordPressPosts() {
     console.log(`\nTotal posts fetched: ${allPosts.length}`);
 
     const categoriesById = await fetchCategories();
+    const wordpressIds = {};
 
     // Process each post
     for (const post of allPosts) {
@@ -892,9 +893,17 @@ ${processedContent}
         "utf-8"
       );
       console.log(`Saved ${postPath}/index.md`);
+      wordpressIds[postPath] = post.id;
     }
 
     console.log(`WordPress posts saved to ${CONTENT_DIR}`);
+
+    // The RSS feed and the redirects of WordPress's short links use the post IDs
+    fs.writeFileSync(
+      path.join(DATA_DIR, "wordpress-ids.json"),
+      `${JSON.stringify(wordpressIds, null, 2)}\n`,
+      "utf-8"
+    );
   } catch (error) {
     console.error(`Error loading WordPress posts: ${error}`);
     throw error;
