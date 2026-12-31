@@ -11,10 +11,11 @@ const { showSidebar = true } = Astro.props;
 ---
 
 <div>
+	<a class="skip-link" href="#main-content">Skip to content</a>
 	<Header />
 	{showSidebar ? (
 		<div class="page-wrapper">
-			<main class="main-content">
+			<main id="main-content" class="main-content" tabindex="-1">
 				<slot />
 			</main>
 			<aside class="sidebar-wrapper">
@@ -22,7 +23,7 @@ const { showSidebar = true } = Astro.props;
 			</aside>
 		</div>
 	) : (
-		<main class="full-width">
+		<main id="main-content" class="full-width" tabindex="-1">
 			<slot />
 		</main>
 	)}
@@ -30,6 +31,30 @@ const { showSidebar = true } = Astro.props;
 </div>
 
 <style>
+	/* For keyboard users: out of sight until the Tab key reaches it */
+	.skip-link {
+		position: absolute;
+		top: 0.75em;
+		left: 0.75em;
+		z-index: 200;
+		padding: 0.6em 1.2em;
+		background: var(--surface);
+		color: var(--accent);
+		border-radius: 8px;
+		box-shadow: 0 2px 12px rgba(var(--shadow), 40%);
+		font-weight: 700;
+		transform: translateY(-200%);
+	}
+
+	.skip-link:focus {
+		transform: none;
+	}
+
+	/* Takes the focus from the skip link, which needs no outline around the whole page */
+	main:focus {
+		outline: none;
+	}
+
 	.page-wrapper {
 		max-width: 1200px;
 		margin: 0 auto;
