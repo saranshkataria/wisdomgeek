@@ -3,7 +3,7 @@
 // all pages through the use of the <BaseHead /> component.
 import "../styles/global.css";
 import type { ImageMetadata } from "astro";
-import { SITE_TITLE, SITE_AUTHOR } from "../consts";
+import { GOOGLE_TAG_ID, SITE_TITLE, SITE_AUTHOR } from "../consts";
 import { getBreadcrumbList, type Crumb } from "../lib/utils";
 
 interface Props {
@@ -200,3 +200,21 @@ const structuredData = { "@context": "https://schema.org", ...getPageData() };
   type="application/ld+json"
   set:html={JSON.stringify(structuredData).replace(/</g, "\\u003c")}
 />
+
+<!-- Google Analytics. Only on the real domain, so that local builds and the test
+     address don't count as visits -->
+<script is:inline define:vars={{ tagId: GOOGLE_TAG_ID, siteHost: Astro.site?.hostname }}>
+  if (location.hostname === siteHost) {
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+    gtag("config", tagId);
+
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${tagId}`;
+    document.head.append(script);
+  }
+</script>
