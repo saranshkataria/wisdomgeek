@@ -33,7 +33,8 @@ Frontmatter fields:
 - `seoTitle`: optional; the exact page title (`<title>` and social previews). Only set for posts whose live page title isn't "`title` - Wisdom Geek".
 - `updatedDate`: optional; also used as the post's `lastmod` in the sitemap.
 - `pubTime`, `updatedTime`: optional; the exact moments behind those dates, in UTC. Only for search engines and the feed, which otherwise get midnight.
-- `heroImage`: optional; image path relative to the post's folder.
+- `heroImage`: optional; image path relative to the post's folder. The page prints the title on top of it.
+- `shareImage`: optional; image for link previews, if not `heroImage`.
 - `author`: optional; matched by name against `src/config/authors.json`. Defaults to Saransh Kataria (`SITE_AUTHOR`).
 - `categories`: optional; the post's category names.
 - `categoryPaths`: optional; the address of each category in `categories`, in the same order. Category pages are built from it, and category links use it.
