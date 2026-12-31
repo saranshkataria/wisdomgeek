@@ -37,11 +37,21 @@ const page: Page = {
 <html lang="en">
 	<head>
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-		{/* WordPress's search URL, /?s=<term>, from old links: on to the search page */}
+		{/* Proves the site's ownership to Google Search Console */}
+		<meta name="google-site-verification" content="rVXx-VMkuV-kQSmOvUrBQsx9VF_EU2nixER9UoI-Zko" />
+		{/* Old WordPress links that Cloudflare's _redirects can't match, as they are query
+		    strings: searches, /?s=<term>, and short links to posts, /?p=<id> */}
 		<script is:inline>
 			(() => {
-				const term = new URLSearchParams(location.search).get('s');
+				const params = new URLSearchParams(location.search);
+				const term = params.get('s');
+				const id = params.get('p');
 				if (term !== null) location.replace(term ? `/search/?q=${encodeURIComponent(term)}` : '/search/');
+				else if (id) {
+					fetch('/wordpress-ids.json')
+						.then((response) => response.json())
+						.then((paths) => paths[id] && location.replace(paths[id]));
+				}
 			})();
 		</script>
 		<style>

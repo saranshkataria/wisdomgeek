@@ -53,17 +53,36 @@ The index only exists in builds, so search doesn't work in `yarn dev` (the searc
 yarn build && yarn preview
 ```
 
+## Deployment
+
+The site runs on [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/) as static files, without any Worker code. Cloudflare builds and deploys it from GitHub on every push to `main`, with `yarn build` as the build command and `npx wrangler deploy` as the deploy command (both set in the Cloudflare dashboard).
+
+- `wrangler.jsonc` has the Worker's name, which must match the one in the dashboard, and the folder to serve. It lists no domain yet, so deploys only reach the test address, `wisdomgeek.<account>.workers.dev`, while www.wisdomgeek.com stays on WordPress.
+- `public/_redirects` sends WordPress addresses to their new ones: feeds, AMP pages, older post addresses and former author pages. Add a line there when a page moves. Redirects win over pages, so the old address must no longer be a page.
+- `public/_headers` lets browsers keep fonts and hashed files, and keeps the test address out of search results.
+- `packageManager` in `package.json` makes Cloudflare use Yarn 1. Its default, Yarn 4, can't use this lockfile.
+
+`yarn preview` ignores the redirects and headers. To try them, use Cloudflare's local server:
+
+```sh
+yarn build && npx wrangler dev
+```
+
+`_redirects` can't match query strings, so the home page handles WordPress's search links (`/?s=<term>`) and short links (`/?p=<id>`). For the latter it loads `/wordpress-ids.json`, made from `src/config/wordpress-ids.json`, which the import script writes. The RSS feed uses the same IDs: posts keep the `guid` they had in WordPress's feed, so subscribers don't get them again as new.
+
 ## Project structure
 
 ```text
 ├── astro.config.mjs        # site URL; MDX and sitemap integrations (the sitemap index is also copied to WordPress's /sitemap.xml and /sitemap_index.xml); code block highlighting, top bar and labels
-├── public/                 # static files served as-is: favicon, fonts, robots.txt
+├── public/                 # static files served as-is: favicon, fonts, robots.txt; Cloudflare's _redirects and _headers (see Deployment)
+├── wrangler.jsonc          # Cloudflare Workers settings (see Deployment)
 ├── scripts/
 │   └── fetch-wordpress.js  # WordPress-to-Markdown import
 └── src/
     ├── components/         # UI components, incl. PageLayout.astro (header, sidebar, footer)
     ├── config/
-    │   └── authors.json    # author profiles: name, slug, bio, URL, avatar
+    │   ├── authors.json    # author profiles: name, slug, bio, URL, avatar
+    │   └── wordpress-ids.json # WordPress ID of each post, by path (see Deployment)
     ├── consts.ts           # site title, description, URL, author, social links
     ├── content/            # generated posts (see Content)
     ├── content.config.ts   # blog collection and frontmatter schema
@@ -89,4 +108,5 @@ Routes in `src/pages/`:
 | `contact.astro`               | `/contact/`               | Contact                                                   |
 | `privacy-policy.astro`        | `/privacy-policy/`        | Privacy policy                                            |
 | `search.astro`                | `/search/`                | Search (see [Search](#search))                            |
-| `rss.xml.js`                  | `/rss.xml`                | RSS feed                                                  |
+| `rss.xml.js`                  | `/rss.xml`                | RSS feed: the 50 newest posts. Also at `/feed/`           |
+| `wordpress-ids.json.js`       | `/wordpress-ids.json`     | Post addresses by WordPress ID (see [Deployment](#deployment)) |

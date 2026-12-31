@@ -1,0 +1,236 @@
+# WordPress addresses on the new site. Cloudflare reads this file; see "Deployment" in README.md.
+#
+# Format: <from> <to> <status>. The first match wins, plain addresses come before
+# patterns, and "from" must not be a page of the site, as redirects win over pages.
+# Cloudflare tells /page and /page/ apart, so most rules exist for both.
+
+# Feed: /feed/ is what subscribers use, so it serves the feed itself
+/feed /feed/ 301
+/feed/ /rss.xml 200
+
+# Home page variants
+/amp / 301
+/amp/ / 301
+/page/1 / 301
+/page/1/ / 301
+
+# Former author pages
+/author/pranshu /author/saranshkataria/ 301
+/author/wisdomgeek /author/saranshkataria/ 301
+
+# Posts: addresses from before mid-2018, and under their other categories.
+# From the Internet Archive's list of the site and what WordPress did with each
+/android/how-to-disable-xposed-framework-on-boot /general/android/how-to-disable-xposed-framework-on-boot/ 301
+/android/how-to-disable-xposed-framework-on-boot/ /general/android/how-to-disable-xposed-framework-on-boot/ 301
+/android/json-parsing-in-android-tutorial /development/android-development/json-parsing-in-android-tutorial/ 301
+/android/json-parsing-in-android-tutorial/ /development/android-development/json-parsing-in-android-tutorial/ 301
+/category/visual-studio /development/programming/visual-studio-code-snippets-boost-productivity-with-shortcuts/ 301
+/category/visual-studio/ /development/programming/visual-studio-code-snippets-boost-productivity-with-shortcuts/ 301
+/community-management/lessons-learnt-from-scaling-facebook-developer-community /featured/lessons-learnt-from-scaling-facebook-developer-community/ 301
+/community-management/lessons-learnt-from-scaling-facebook-developer-community/ /featured/lessons-learnt-from-scaling-facebook-developer-community/ 301
+/development/android-development/retrofit-2-parsing-json-android /development/android-development/retrofit-gson-parsing-json-android/ 301
+/development/android-development/retrofit-2-parsing-json-android/ /development/android-development/retrofit-gson-parsing-json-android/ 301
+/development/data-science/natural-language-processing /development/machine-learning/natural-language-processing/ 301
+/development/data-science/natural-language-processing/ /development/machine-learning/natural-language-processing/ 301
+/development/flatten-arrays-in-vanilla-javascript-with-flat-and-flatmap /development/web-development/javascript/flatten-arrays-in-vanilla-javascript-with-flat-and-flatmap/ 301
+/development/flatten-arrays-in-vanilla-javascript-with-flat-and-flatmap/ /development/web-development/javascript/flatten-arrays-in-vanilla-javascript-with-flat-and-flatmap/ 301
+/development/how-to-write-comments-in-react-jsx /development/web-development/react/how-to-write-comments-in-react-jsx/ 301
+/development/how-to-write-comments-in-react-jsx/ /development/web-development/react/how-to-write-comments-in-react-jsx/ 301
+/development/machine- /development/machine-learning/machine-learning-vs-software-development/ 301
+/development/machine-/ /development/machine-learning/machine-learning-vs-software-development/ 301
+/development/machine-learning-vs-software-development /development/machine-learning/machine-learning-vs-software-development/ 301
+/development/machine-learning-vs-software-development/ /development/machine-learning/machine-learning-vs-software-development/ 301
+/development/machine-learning/converting-business-problem-machine-learning /development/data-science/converting-business-problem-machine-learning/ 301
+/development/machine-learning/converting-business-problem-machine-learning/ /development/data-science/converting-business-problem-machine-learning/ 301
+/development/machine-learning/data-distributions-machine-learning-data-science /development/data-science/data-distributions-machine-learning-data-science/ 301
+/development/machine-learning/data-distributions-machine-learning-data-science/ /development/data-science/data-distributions-machine-learning-data-science/ 301
+/development/machine-learning/sarima-forecast-seasonal-data-using-p /development/machine-learning/sarima-forecast-seasonal-data-using-python/ 301
+/development/machine-learning/sarima-forecast-seasonal-data-using-p/ /development/machine-learning/sarima-forecast-seasonal-data-using-python/ 301
+/development/object-destructuring-in-typescript /development/web-development/javascript/object-destructuring-in-typescript/ 301
+/development/object-destructuring-in-typescript/ /development/web-development/javascript/object-destructuring-in-typescript/ 301
+/development/rest-and-spread-operator-three-dots-that-changed-javascript /development/web-development/javascript/rest-and-spread-operator-three-dots-that-changed-javascript/ 301
+/development/rest-and-spread-operator-three-dots-that-changed-javascript/ /development/web-development/javascript/rest-and-spread-operator-three-dots-that-changed-javascript/ 301
+/development/retrieving-content-value-of-after-or-before-in-javascript /development/web-development/javascript/retrieving-content-value-of-after-or-before-in-javascript/ 301
+/development/retrieving-content-value-of-after-or-before-in-javascript/ /development/web-development/javascript/retrieving-content-value-of-after-or-before-in-javascript/ 301
+/development/visual-studio /development/programming/visual-studio-code-snippets-boost-productivity-with-shortcuts/ 301
+/development/visual-studio/ /development/programming/visual-studio-code-snippets-boost-productivity-with-shortcuts/ 301
+/development/visual-studio/getting-started-with-visual-studio-code /development/programming/getting-started-with-visual-studio-code/ 301
+/development/visual-studio/getting-started-with-visual-studio-code/ /development/programming/getting-started-with-visual-studio-code/ 301
+/development/web-development/getting-started-with-gulp /development/web-development/javascript/getting-started-with-gulp/ 301
+/development/web-development/getting-started-with-gulp/ /development/web-development/javascript/getting-started-with-gulp/ 301
+/development/web-development/graphql-basics-types-queries-mutations-schema /development/web-development/graphql/graphql-basics-types-queries-mutations-schema/ 301
+/development/web-development/graphql-basics-types-queries-mutations-schema/ /development/web-development/graphql/graphql-basics-types-queries-mutations-schema/ 301
+/development/web-development/grunt-vs-gulp-vs-npm /development/web-development/javascript/grunt-vs-gulp-vs-npm/ 301
+/development/web-development/grunt-vs-gulp-vs-npm/ /development/web-development/javascript/grunt-vs-gulp-vs-npm/ 301
+/development/web-development/hello-graphql-using-express /development/web-development/graphql/hello-graphql-using-express/ 301
+/development/web-development/hello-graphql-using-express/ /development/web-development/graphql/hello-graphql-using-express/ 301
+/development/web-development/how-react-relay-graphql-stick-together /development/web-development/graphql/how-react-relay-graphql-stick-together/ 301
+/development/web-development/how-react-relay-graphql-stick-together/ /development/web-development/graphql/how-react-relay-graphql-stick-together/ 301
+/development/web-development/how-to-gatsbyjs-typescript-eslint /development/web-development/typescript/how-to-gatsbyjs-typescript-eslint/ 301
+/development/web-development/how-to-gatsbyjs-typescript-eslint/ /development/web-development/typescript/how-to-gatsbyjs-typescript-eslint/ 301
+/development/web-development/how-to-import-export-es6-modules-in-node /development/web-development/javascript/how-to-import-export-es6-modules-in-node/ 301
+/development/web-development/how-to-import-export-es6-modules-in-node/ /development/web-development/javascript/how-to-import-export-es6-modules-in-node/ 301
+/development/web-development/how-to-setup-typescript-with-babel-and-webpack /featured/how-to-setup-typescript-with-babel-and-webpack/ 301
+/development/web-development/how-to-setup-typescript-with-babel-and-webpack/ /featured/how-to-setup-typescript-with-babel-and-webpack/ 301
+/development/web-development/javascript-build-tools /development/web-development/javascript/javascript-build-tools/ 301
+/development/web-development/javascript-build-tools/ /development/web-development/javascript/javascript-build-tools/ 301
+/development/web-development/javascript/hello-graphql-using-express /development/web-development/graphql/hello-graphql-using-express/ 301
+/development/web-development/javascript/hello-graphql-using-express/ /development/web-development/graphql/hello-graphql-using-express/ 301
+/development/web-development/javascript/using-prettier-format-javascript-code /featured/using-prettier-format-javascript-code/ 301
+/development/web-development/javascript/using-prettier-format-javascript-code/ /featured/using-prettier-format-javascript-code/ 301
+/development/web-development/rest-and-spread-operator-three-dots-that-changed-javascript /development/web-development/javascript/rest-and-spread-operator-three-dots-that-changed-javascript/ 301
+/development/web-development/rest-and-spread-operator-three-dots-that-changed-javascript/ /development/web-development/javascript/rest-and-spread-operator-three-dots-that-changed-javascript/ 301
+/development/web-development/running-specific-test-cases-in-jasmine /development/web-development/javascript/running-specific-test-cases-in-jasmine/ 301
+/development/web-development/running-specific-test-cases-in-jasmine/ /development/web-development/javascript/running-specific-test-cases-in-jasmine/ 301
+/development/web-development/typescript/fix-cannot-find... /development/web-development/typescript/fix-cannot-find-module-fs-or-its-corresponding-type-declarations-ts2307/ 301
+/development/web-development/typescript/fix-cannot-find.../ /development/web-development/typescript/fix-cannot-find-module-fs-or-its-corresponding-type-declarations-ts2307/ 301
+/development/web-development/using-emotion-js-in-a-react-project /development/web-development/react/using-emotion-js-in-a-react-project/ 301
+/development/web-development/using-emotion-js-in-a-react-project/ /development/web-development/react/using-emotion-js-in-a-react-project/ 301
+/development/web-development/using-es6-today-future-of-javascript /development/web-development/javascript/using-es6-today-future-of-javascript/ 301
+/development/web-development/using-es6-today-future-of-javascript/ /development/web-development/javascript/using-es6-today-future-of-javascript/ 301
+/development/web-development/using-import-export-es2015-modules-node-js /development/web-development/javascript/using-import-export-es2015-modules-node-js/ 301
+/development/web-development/using-import-export-es2015-modules-node-js/ /development/web-development/javascript/using-import-export-es2015-modules-node-js/ 301
+/development/web-development/using-prettier-format-javascript-code /featured/using-prettier-format-javascript-code/ 301
+/development/web-development/using-prettier-format-javascript-code/ /featured/using-prettier-format-javascript-code/ 301
+/development/web-development/using-webpack-dev-server /development/web-development/javascript/using-webpack-dev-server/ 301
+/development/web-development/using-webpack-dev-server/ /development/web-development/javascript/using-webpack-dev-server/ 301
+/development/web-development/vulnerabilities-npm-packages-node-js-security-platform /development/web-development/javascript/vulnerabilities-npm-packages-node-js-security-platform/ 301
+/development/web-development/vulnerabilities-npm-packages-node-js-security-platform/ /development/web-development/javascript/vulnerabilities-npm-packages-node-js-security-platform/ 301
+/development/web-development/why-graphql /development/web-development/graphql/why-graphql/ 301
+/development/web-development/why-graphql/ /development/web-development/graphql/why-graphql/ 301
+/email/email-etiquette-moving-to-bcc /general/email/email-etiquette-moving-to-bcc/ 301
+/email/email-etiquette-moving-to-bcc/ /general/email/email-etiquette-moving-to-bcc/ 301
+/facebook/how-to-invite-facebook-friends-to-like-page /general/facebook/how-to-invite-facebook-friends-to-like-page/ 301
+/facebook/how-to-invite-facebook-friends-to-like-page/ /general/facebook/how-to-invite-facebook-friends-to-like-page/ 301
+/fitness/simple-exercise-improve-posture /self-help/fitness/simple-exercise-improve-posture/ 301
+/fitness/simple-exercise-improve-posture/ /self-help/fitness/simple-exercise-improve-posture/ 301
+/fitness/stay-fit-corporate-lifestyle /self-help/motivation/stay-fit-corporate-lifestyle/ 301
+/fitness/stay-fit-corporate-lifestyle/ /self-help/motivation/stay-fit-corporate-lifestyle/ 301
+/game-review/batman-arkham-knight-review /general/game-review/batman-arkham-knight-review/ 301
+/game-review/batman-arkham-knight-review/ /general/game-review/batman-arkham-knight-review/ 301
+/game-review/doom-4-2016 /general/game-review/doom-4-2016/ 301
+/game-review/doom-4-2016/ /general/game-review/doom-4-2016/ 301
+/general/hello-world /general/hello-world-2/ 301
+/general/hello-world/ /general/hello-world-2/ 301
+/general/internet/how-to-setup-eslint-for-typescript-code /development/web-development/how-to-setup-eslint-for-typescript-code/ 301
+/general/internet/how-to-setup-eslint-for-typescript-code/ /development/web-development/how-to-setup-eslint-for-typescript-code/ 301
+/hackathons/hackulture-a-new-beginning /development/hackathons/hackulture-a-new-beginning/ 301
+/hackathons/hackulture-a-new-beginning/ /development/hackathons/hackulture-a-new-beginning/ 301
+/helloworld/hello-world /general/hello-world-2/ 301
+/helloworld/hello-world/ /general/hello-world-2/ 301
+/internet/dark-web-demystified /general/internet/dark-web-demystified/ 301
+/internet/dark-web-demystified/ /general/internet/dark-web-demystified/ 301
+/internet/how-to-create-your-own-wifi-booster /general/internet/how-to-create-your-own-wifi-booster/ 301
+/internet/how-to-create-your-own-wifi-booster/ /general/internet/how-to-create-your-own-wifi-booster/ 301
+/life-tips/using-es6-today-future-of-javascript /development/web-development/javascript/using-es6-today-future-of-javascript/ 301
+/life-tips/using-es6-today-future-of-javascript/ /development/web-development/javascript/using-es6-today-future-of-javascript/ 301
+/motivation/do-not-keep-waiting-for-the-opportune-moment /self-help/motivation/do-not-keep-waiting-for-the-opportune-moment/ 301
+/motivation/do-not-keep-waiting-for-the-opportune-moment/ /self-help/motivation/do-not-keep-waiting-for-the-opportune-moment/ 301
+/motivation/motivation-needs-help /self-help/motivation/motivation-needs-help/ 301
+/motivation/motivation-needs-help/ /self-help/motivation/motivation-needs-help/ 301
+/motivation/stay-fit-corporate-lifestyle /self-help/motivation/stay-fit-corporate-lifestyle/ 301
+/motivation/stay-fit-corporate-lifestyle/ /self-help/motivation/stay-fit-corporate-lifestyle/ 301
+/people/grunt-vs-gulp-vs-npm /development/web-development/javascript/grunt-vs-gulp-vs-npm/ 301
+/people/grunt-vs-gulp-vs-npm/ /development/web-development/javascript/grunt-vs-gulp-vs-npm/ 301
+/people/install-hyper-v-and-haxm-on-the-same-machine /general/windows/install-hyper-v-and-haxm-on-the-same-machine/ 301
+/people/install-hyper-v-and-haxm-on-the-same-machine/ /general/windows/install-hyper-v-and-haxm-on-the-same-machine/ 301
+/people/skipping-small-talk-connect-with-people /self-help/people/skipping-small-talk-connect-with-people/ 301
+/people/skipping-small-talk-connect-with-people/ /self-help/people/skipping-small-talk-connect-with-people/ 301
+/people/the-first-follower /self-help/people/the-first-follower/ 301
+/people/the-first-follower/ /self-help/people/the-first-follower/ 301
+/people/the-power-of-yes-or-no-in-a-conversation /featured/the-power-of-yes-or-no-in-a-conversation/ 301
+/people/the-power-of-yes-or-no-in-a-conversation/ /featured/the-power-of-yes-or-no-in-a-conversation/ 301
+/press-releases/install-hyper-v-and-haxm-on-the-same-machine /general/windows/install-hyper-v-and-haxm-on-the-same-machine/ 301
+/press-releases/install-hyper-v-and-haxm-on-the-same-machine/ /general/windows/install-hyper-v-and-haxm-on-the-same-machine/ 301
+/privacy/end-to-end-encryption /general/privacy/end-to-end-encryption/ 301
+/privacy/end-to-end-encryption/ /general/privacy/end-to-end-encryption/ 301
+/programming/editorconfig /development/programming/editorconfig/ 301
+/programming/editorconfig/ /development/programming/editorconfig/ 301
+/programming/tips-become-good-programmer /development/programming/tips-become-good-programmer/ 301
+/programming/tips-become-good-programmer/ /development/programming/tips-become-good-programmer/ 301
+/programming/using-es6-today-future-of-javascript /development/web-development/javascript/using-es6-today-future-of-javascript/ 301
+/programming/using-es6-today-future-of-javascript/ /development/web-development/javascript/using-es6-today-future-of-javascript/ 301
+/programming/virtual-reality-web-react-oculus /development/programming/virtual-reality-web-react-oculus/ 301
+/programming/virtual-reality-web-react-oculus/ /development/programming/virtual-reality-web-react-oculus/ 301
+/self-help/fitness/stay-fit-corporate-lifestyle /self-help/motivation/stay-fit-corporate-lifestyle/ 301
+/self-help/fitness/stay-fit-corporate-lifestyle/ /self-help/motivation/stay-fit-corporate-lifestyle/ 301
+/self-help/life-tips/introvert-guide-to-deep-conversations /self-help/people/introvert-guide-to-deep-conversations/ 301
+/self-help/life-tips/introvert-guide-to-deep-conversations/ /self-help/people/introvert-guide-to-deep-conversations/ 301
+/self-help/life-tips/stay-fit-corporate-lifestyle /self-help/motivation/stay-fit-corporate-lifestyle/ 301
+/self-help/life-tips/stay-fit-corporate-lifestyle/ /self-help/motivation/stay-fit-corporate-lifestyle/ 301
+/self-help/people/the-power-of-yes-or-no-in-a-conversation /featured/the-power-of-yes-or-no-in-a-conversation/ 301
+/self-help/people/the-power-of-yes-or-no-in-a-conversation/ /featured/the-power-of-yes-or-no-in-a-conversation/ 301
+/twitter/how-to-remove-yourself-from-someones-twitter-list /general/twitter/how-to-remove-yourself-from-someones-twitter-list/ 301
+/twitter/how-to-remove-yourself-from-someones-twitter-list/ /general/twitter/how-to-remove-yourself-from-someones-twitter-list/ 301
+/uncategorized/hello-world /general/hello-world-2/ 301
+/uncategorized/hello-world/ /general/hello-world-2/ 301
+/visual-studio/getting-started-with-visual-studio-code /development/programming/getting-started-with-visual-studio-code/ 301
+/visual-studio/getting-started-with-visual-studio-code/ /development/programming/getting-started-with-visual-studio-code/ 301
+/web-development/cross-post-medium-linkedin-blog /blogging/cross-post-medium-linkedin-blog/ 301
+/web-development/cross-post-medium-linkedin-blog/ /blogging/cross-post-medium-linkedin-blog/ 301
+/web-development/getting-started-with-gulp /development/web-development/javascript/getting-started-with-gulp/ 301
+/web-development/getting-started-with-gulp/ /development/web-development/javascript/getting-started-with-gulp/ 301
+/web-development/getting-started-with-sass /development/web-development/what-is-sass/ 301
+/web-development/getting-started-with-sass/ /development/web-development/what-is-sass/ 301
+/web-development/grunt-vs-gulp-vs-npm /development/web-development/javascript/grunt-vs-gulp-vs-npm/ 301
+/web-development/grunt-vs-gulp-vs-npm/ /development/web-development/javascript/grunt-vs-gulp-vs-npm/ 301
+/web-development/hello-graphql-using-express /development/web-development/graphql/hello-graphql-using-express/ 301
+/web-development/hello-graphql-using-express/ /development/web-development/graphql/hello-graphql-using-express/ 301
+/web-development/how-react-relay-graphql-stick-together /development/web-development/graphql/how-react-relay-graphql-stick-together/ 301
+/web-development/how-react-relay-graphql-stick-together/ /development/web-development/graphql/how-react-relay-graphql-stick-together/ 301
+/web-development/how-to-import-export-es6-modules-in-node /development/web-development/javascript/how-to-import-export-es6-modules-in-node/ 301
+/web-development/how-to-import-export-es6-modules-in-node/ /development/web-development/javascript/how-to-import-export-es6-modules-in-node/ 301
+/web-development/introduction-css-grid /development/web-development/introduction-css-grid/ 301
+/web-development/introduction-css-grid/ /development/web-development/introduction-css-grid/ 301
+/web-development/javascript-build-tools /development/web-development/javascript/javascript-build-tools/ 301
+/web-development/javascript-build-tools/ /development/web-development/javascript/javascript-build-tools/ 301
+/web-development/running-specific-test-cases-in-jasmine /development/web-development/javascript/running-specific-test-cases-in-jasmine/ 301
+/web-development/running-specific-test-cases-in-jasmine/ /development/web-development/javascript/running-specific-test-cases-in-jasmine/ 301
+/web-development/using-es6-today-future-of-javascript /development/web-development/javascript/using-es6-today-future-of-javascript/ 301
+/web-development/using-es6-today-future-of-javascript/ /development/web-development/javascript/using-es6-today-future-of-javascript/ 301
+/web-development/using-import-export-es2015-modules-node-js /development/web-development/javascript/using-import-export-es2015-modules-node-js/ 301
+/web-development/using-import-export-es2015-modules-node-js/ /development/web-development/javascript/using-import-export-es2015-modules-node-js/ 301
+/web-development/using-prettier-format-javascript-code /featured/using-prettier-format-javascript-code/ 301
+/web-development/using-prettier-format-javascript-code/ /featured/using-prettier-format-javascript-code/ 301
+/web-development/using-webpack-dev-server /development/web-development/javascript/using-webpack-dev-server/ 301
+/web-development/using-webpack-dev-server/ /development/web-development/javascript/using-webpack-dev-server/ 301
+/web-development/vulnerabilities-npm-packages-node-js-security-platform /development/web-development/javascript/vulnerabilities-npm-packages-node-js-security-platform/ 301
+/web-development/vulnerabilities-npm-packages-node-js-security-platform/ /development/web-development/javascript/vulnerabilities-npm-packages-node-js-security-platform/ 301
+/web-development/webpack-introduction /development/web-development/webpack-introduction/ 301
+/web-development/webpack-introduction/ /development/web-development/webpack-introduction/ 301
+/web-development/what-is-sass /development/web-development/what-is-sass/ 301
+/web-development/what-is-sass/ /development/web-development/what-is-sass/ 301
+/windows/how-to-disable-windows-10-animations-to-speed-it-up /general/windows/how-to-disable-windows-10-animations-to-speed-it-up/ 301
+/windows/how-to-disable-windows-10-animations-to-speed-it-up/ /general/windows/how-to-disable-windows-10-animations-to-speed-it-up/ 301
+/windows/install-hyper-v-and-haxm-on-the-same-machine /general/windows/install-hyper-v-and-haxm-on-the-same-machine/ 301
+/windows/install-hyper-v-and-haxm-on-the-same-machine/ /general/windows/install-hyper-v-and-haxm-on-the-same-machine/ 301
+
+# Image pages: WordPress gave every image its own. These are the Doom gallery's; for the
+# rest there is a pattern below
+/bljejhp /general/game-review/doom-4-2016/ 301
+/bljejhp/ /general/game-review/doom-4-2016/ 301
+/20160:image /general/game-review/doom-4-2016/ 301
+/20160:image/ /general/game-review/doom-4-2016/ 301
+
+# Patterns. All other feeds (categories, tags, comments, Atom) go to the one feed
+/*/feed /feed/ 301
+/*/feed/ /feed/ 301
+/feed/* /feed/ 301
+/author/pranshu/* /author/saranshkataria/ 301
+/author/wisdomgeek/* /author/saranshkataria/ 301
+
+# Image, AMP and embed versions of pages
+/*/attachment/:image /:splat/ 301
+/*/attachment/:image/ /:splat/ 301
+/amp/* /:splat 301
+/*/amp /:splat/ 301
+/*/amp/ /:splat/ 301
+/*/amp/page/:page /:splat/page/:page/ 301
+/*/amp/page/:page/ /:splat/page/:page/ 301
+/*/embed /:splat/ 301
+/*/embed/ /:splat/ 301
+
+# First pages of lists, and the oldest category addresses
+/*/page/1 /:splat/ 301
+/*/page/1/ /:splat/ 301
+/category/* /:splat 301

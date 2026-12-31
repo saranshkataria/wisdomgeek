@@ -1,0 +1,13 @@
+# Response headers on Cloudflare; see "Deployment" in README.md
+
+# These files get a new name when their content changes, so browsers can keep them
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Kept too, so text doesn't flash in the fallback font. To change a font, rename its file
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Keeps the test address and previews out of search results
+https://:worker.:account.workers.dev/*
+  X-Robots-Tag: noindex
