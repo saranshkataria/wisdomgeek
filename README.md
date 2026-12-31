@@ -57,6 +57,10 @@ The index only exists in builds, so search doesn't work in `yarn dev` (the searc
 yarn build && yarn preview
 ```
 
+## Analytics
+
+Google Analytics loads through the Google tag WordPress used (`GOOGLE_TAG_ID` in `src/consts.ts`, added by `BaseHead.astro`), so the statistics continue. It only runs on www.wisdomgeek.com: local builds and the test address don't count as visits.
+
 ## Deployment
 
 The site runs on [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/) as static files, without any Worker code. Cloudflare builds and deploys it from GitHub on every push to `main`, with `yarn build` as the build command and `npx wrangler deploy` as the deploy command (both set in the Cloudflare dashboard).
@@ -87,7 +91,7 @@ yarn build && npx wrangler dev
     ├── config/
     │   ├── authors.json    # author profiles: name, slug, bio, URL, avatar
     │   └── wordpress-ids.json # WordPress ID of each post, by path (see Deployment)
-    ├── consts.ts           # site title, description, URL, author, social links
+    ├── consts.ts           # site title, description, URL, author, Google tag, social links
     ├── content/            # generated posts (see Content)
     ├── content.config.ts   # blog collection and frontmatter schema
     ├── integrations/

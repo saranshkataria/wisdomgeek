@@ -1,5 +1,6 @@
 ---
 import { Image } from 'astro:assets';
+import CategoryPills from './CategoryPills.astro';
 import FormattedDate from './FormattedDate.astro';
 import { decodeHtmlEntities, getExcerpt } from '../lib/utils';
 import { SITE_AUTHOR } from '../consts';
@@ -49,11 +50,7 @@ const { posts } = Astro.props;
 								<FormattedDate date={post.data.pubDate} />
 							</p>
 							{excerpt && <p class="post-card-description">{excerpt}</p>}
-							{post.data.categories?.[0] && post.data.categoryPaths?.[0] && (
-								<a href={`/${post.data.categoryPaths[0]}/`} class="post-card-category">
-									{post.data.categories[0]}
-								</a>
-							)}
+							<CategoryPills categories={post.data.categories} paths={post.data.categoryPaths} class="post-card-categories" />
 						</div>
 					</article>
 				</li>
@@ -185,22 +182,8 @@ const { posts } = Astro.props;
 		line-height: 1.55;
 	}
 
-	.post-card-category {
-		align-self: flex-start;
+	.post-card-categories {
 		margin-top: auto;
-		padding: 0.35em 1em;
-		background: var(--surface);
-		color: var(--pill-text);
-		border-radius: 999px;
-		font-size: 0.85rem;
-		font-weight: 700;
-		text-decoration: none;
-		box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
-		transition: background 0.15s ease;
-	}
-
-	.post-card-category:hover {
-		background: var(--pill-hover);
 	}
 
 	@media (max-width: 720px) {

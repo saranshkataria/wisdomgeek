@@ -1,0 +1,48 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+
+interface Props extends HTMLAttributes<'div'> {
+	// A post's `categories` and `categoryPaths`, which are in the same order
+	categories?: string[];
+	paths?: string[];
+}
+
+const { categories = [], paths = [], class: className, ...rest } = Astro.props;
+const links = categories
+	.map((name, i) => ({ name, path: paths[i] }))
+	.filter(({ path }) => path);
+---
+
+{
+	links.length > 0 && (
+		<div class:list={['category-pills', className]} {...rest}>
+			{links.map(({ name, path }) => (
+				<a href={`/${path}/`} class="category-pill">
+					{name}
+				</a>
+			))}
+		</div>
+	)
+}
+
+<style>
+	.category-pills {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4em;
+	}
+	.category-pill {
+		padding: var(--pill-padding, 0.35em 1em);
+		background: var(--surface);
+		color: var(--pill-text);
+		border-radius: 999px;
+		font-size: 0.85rem;
+		font-weight: 700;
+		text-decoration: none;
+		box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+		transition: background 0.15s ease;
+	}
+	.category-pill:hover {
+		background: var(--pill-hover);
+	}
+</style>
