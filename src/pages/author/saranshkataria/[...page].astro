@@ -27,7 +27,12 @@ const author = authors.find((a) => a.slug === 'saranshkataria');
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title={getArchiveTitle(SITE_AUTHOR, page.currentPage)} description={`Posts by ${SITE_AUTHOR}`} />
+		<BaseHead
+			title={getArchiveTitle(SITE_AUTHOR, page.currentPage)}
+			description={`Posts by ${SITE_AUTHOR}`}
+			pageType="CollectionPage"
+			breadcrumbs={[{ name: SITE_AUTHOR }]}
+		/>
 		<style>
 			.author-header {
 				display: flex;
