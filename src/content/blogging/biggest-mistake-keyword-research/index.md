@@ -1,6 +1,6 @@
 ---
 title: 'Biggest mistake I made as a blogger using keyword research tools'
-description: 'I have been blogging for quite some time now, and there have been times wherein I have written posts without doing any keyword research at all.'
+description: 'There are many mistakes one makes when using keyword tools. This post describes one of the biggest mistakes I made as a blogger when doing keyword research.'
 pubDate: 'Jun 02, 2016'
 updatedDate: 'Jun 02, 2016'
 heroImage: './hero.jpg'

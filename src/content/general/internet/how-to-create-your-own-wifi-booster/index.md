@@ -1,6 +1,6 @@
 ---
 title: 'How to create your own WiFi booster'
-description: 'One of the most frequent question asked when it comes to WiFi is if we can somehow extend the range of our router.'
+description: 'A do it yourself method to help create your own WiFi booster to extend the strength of your WiFi signals.'
 pubDate: 'May 31, 2015'
 updatedDate: 'May 31, 2015'
 heroImage: ''

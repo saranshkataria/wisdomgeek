@@ -1,6 +1,6 @@
 ---
 title: 'An Introvert’s Guide to Deep Conversations'
-description: 'Throughout school, I was a bookworm and an introvert. “Socializing” was not my cup of tea. I was never really sure about how to drive any deep conversations or…'
+description: 'Being an introvert, striking deep conversations can be really difficult, or so I thought it was. Through this article, I share with you my learnings over the past 4 years and how they enabled me to have deep conversations with people around me.'
 pubDate: 'Jun 25, 2020'
 updatedDate: 'Jun 25, 2020'
 heroImage: './hero.jpeg'

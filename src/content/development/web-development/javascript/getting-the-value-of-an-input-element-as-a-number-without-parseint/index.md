@@ -1,6 +1,6 @@
 ---
 title: 'Getting the value of an input element as a number without parseInt'
-description: 'Every once in a while, you come across something and you think, how did I not know this earlier? valueAsNumber is that thing for me.'
+description: 'Whenever we need the value of an HTMLInputElement as a number, we can use valueAsNumber to get it instead of parsing it.'
 pubDate: 'Oct 26, 2022'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpeg'

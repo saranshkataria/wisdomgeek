@@ -1,6 +1,6 @@
 ---
 title: 'Moving to BCC: an email etiquette you must know'
-description: 'We use email every day and most of the times the BCC is a crafty little feature that we rarely use. Usually, it is for confirmation emails for events to…'
+description: 'The BCC field can be very useful if used appropriately. This post talks about how a simple moving to BCC email can reduce unwanted mails for other people.'
 pubDate: 'Oct 20, 2016'
 updatedDate: 'Oct 20, 2016'
 heroImage: './hero.jpg'

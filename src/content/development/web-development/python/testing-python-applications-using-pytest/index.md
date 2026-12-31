@@ -1,6 +1,6 @@
 ---
 title: 'Testing Python applications using Pytest'
-description: 'Testing our code brings in a variety of benefits, including building confidence in the code’s functioning and having lesser regressions.'
+description: 'Pytest is a testing framework for Python which helps write tests faster. Let us get started with testing Python applications using Pytest.'
 pubDate: 'Mar 09, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

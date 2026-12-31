@@ -1,6 +1,6 @@
 ---
 title: 'Using the optional chaining operator in JavaScript'
-description: 'Every now and then, you come across a JavaScript feature that vastly changes the way you write it. Destructuring, arrow functions, modules have been some of…'
+description: 'The optional chaining operator in JavaScript allows easy access to nested properties without writing a lot of boilerplate code. Let us explore how.'
 pubDate: 'Mar 18, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpg'

@@ -1,6 +1,6 @@
 ---
 title: 'Partial Matching in Jest'
-description: 'Jest has the ability to check for partial matches on arrays and objects. Let us see how to do partial matching in Jest.'
+description: 'Jest has the ability to check for partial matches on arrays and objects. Let us see how to do partial matching in Jest. has powerful matcher methods for partial…'
 pubDate: 'Oct 25, 2023'
 updatedDate: 'Oct 25, 2023'
 heroImage: './hero.jpg'

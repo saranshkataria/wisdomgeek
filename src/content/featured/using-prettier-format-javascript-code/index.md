@@ -1,6 +1,6 @@
 ---
 title: 'Using Prettier to format your JavaScript code'
-description: 'If you have been programming for a while, you would be familiar with the hassles of writing clean code and maintaining consistency across a project on some…'
+description: 'Prettier is an opinionated code formatter which makes the life of developers easier by automatically formatting your javascript files for you. This post should help you understand everything you need to know about using prettier in a project.'
 pubDate: 'Feb 15, 2018'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.png'

@@ -1,6 +1,6 @@
 ---
 title: 'How to setup ESLint for Typescript code'
-description: 'The Typescript team recently announced its road map. Interestingly, they have decided to not focus on TSLint any more and focus their efforts on ESLint for…'
+description: 'ESLint has become the defacto linting tool for linting JavaScript as well as is the way TypeScript team is moving towards. We discuss how to configure ESLint for TypeScript projects.'
 pubDate: 'Mar 19, 2019'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.png'

@@ -1,6 +1,6 @@
 ---
 title: 'Hello World!'
-description: 'This blog post might come as a surprise to many since I have not written anything for a while now, and such has been life since joining the corporate world.'
+description: 'Hello World, this post marks the start of a new journey, of blogging about technology and some bits of philosophy as well.'
 pubDate: 'Apr 06, 2015'
 updatedDate: 'Apr 06, 2015'
 heroImage: './hero.png'

@@ -1,6 +1,6 @@
 ---
 title: 'Programming 101: Tips to become a good programmer'
-description: 'One of the most popular questions from inexperienced programmers is about the quest of becoming a good programmer.'
+description: 'A good programmer should keep some tips in mind while writing code. Aspiring programmers often cut corners and don’t follow some basics of good programming.'
 pubDate: 'May 19, 2016'
 updatedDate: 'May 19, 2016'
 heroImage: './hero.jpg'

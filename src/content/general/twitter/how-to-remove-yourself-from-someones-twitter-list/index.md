@@ -1,6 +1,6 @@
 ---
 title: 'How to remove yourself from someone’s twitter list'
-description: 'Lists are often ignored by most people on Twitter. Twitter lists can be a great way to organize your contacts.'
+description: 'Sometimes people can wrongfully add you to a twitter list you do not feel like being a part of. Know how you can remove yourself from other people’s list'
 pubDate: 'Nov 30, 2015'
 updatedDate: 'Nov 30, 2015'
 heroImage: './hero.jpg'

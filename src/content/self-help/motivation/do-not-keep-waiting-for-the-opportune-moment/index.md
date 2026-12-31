@@ -1,6 +1,6 @@
 ---
 title: 'Do not keep waiting for the opportune moment'
-description: 'You probably will have heard the two statements Be patient, it takes time for everything to get in place. Do not keep waiting for the opportune moment.'
+description: 'When in doubt, just begin. Everything will fall in place once you start. Do not keep waiting for the opportune moment to arrive and everything to be perfect'
 pubDate: 'May 09, 2015'
 updatedDate: 'Nov 01, 2022'
 heroImage: './hero.jpg'

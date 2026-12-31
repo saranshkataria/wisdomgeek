@@ -1,6 +1,6 @@
 ---
 title: 'Node.js 20.6 adds built-in support for .env files'
-description: 'Node.js 20.6 added built-in support for the .env file. This is an excellent addition to the platform and gives us the ability to load environment variables…'
+description: 'Node.js 20.6 added built-in support for the file. This is an excellent addition to the platform and gives us the ability to load environment variables from…'
 pubDate: 'Apr 10, 2024'
 updatedDate: 'Apr 17, 2024'
 heroImage: './hero.png'

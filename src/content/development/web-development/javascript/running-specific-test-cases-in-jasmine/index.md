@@ -1,6 +1,6 @@
 ---
 title: 'Running specific test cases in Jasmine or Mocha'
-description: 'I recently was working on writing end-to-end test cases using protractor on a project. Everything was working fine until the number of test cases increased…'
+description: 'Running specific test cases in Jasmine for debugging purposes is a very common scenario one comes across. There is a very easy way to achieve that.'
 pubDate: 'Nov 20, 2017'
 updatedDate: 'Oct 25, 2023'
 heroImage: './hero.jpg'

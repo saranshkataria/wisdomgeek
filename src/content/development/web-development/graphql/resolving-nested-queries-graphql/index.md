@@ -1,6 +1,6 @@
 ---
 title: 'Resolving nested queries in GraphQL'
-description: 'When creating a GraphQL server with relational data, we want to return the data in a hierarchical format with those relationships in a single query.'
+description: 'Relational data can be returned in queries by resolving nested queries in GraphQL and returning complex data structures. Let us take a look at how to do it.'
 pubDate: 'Dec 08, 2020'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

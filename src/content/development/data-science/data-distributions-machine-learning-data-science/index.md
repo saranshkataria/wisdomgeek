@@ -1,6 +1,6 @@
 ---
 title: 'Common Data Distributions for Data Science'
-description: 'Data distributions lie at the heart of all the machine learning algorithms and data science techniques.'
+description: 'Data distributions lie at the heart of all the data science techniques. In this article, we will understand different data distributions and their impact on the subsequent analysis.'
 pubDate: 'Oct 13, 2020'
 updatedDate: 'Oct 13, 2020'
 heroImage: './hero.png'

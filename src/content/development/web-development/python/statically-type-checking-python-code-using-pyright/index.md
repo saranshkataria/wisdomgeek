@@ -1,6 +1,6 @@
 ---
 title: 'Statically type checking Python code using Pyright'
-description: 'With the introduction of type hinting in Python 3.5, static typing and checking Python codes has started to gain popularity.'
+description: 'Pyright is a tool by Microsoft for statically type checking Python code. It is faster and more efficient than the alternatives.'
 pubDate: 'Mar 16, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

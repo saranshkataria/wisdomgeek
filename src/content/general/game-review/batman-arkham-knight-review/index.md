@@ -1,6 +1,6 @@
 ---
 title: 'Batman Arkham Knight Review'
-description: 'Hey gamers, it’s time for a game review! The Arkham Series is one of the most epic game series till date. Why? Because BATMAN!'
+description: 'Review of the game Batman Arkham Knight, the last installment in the batman arkham trilogy'
 pubDate: 'Sep 06, 2015'
 updatedDate: 'Sep 06, 2015'
 heroImage: './hero.jpg'

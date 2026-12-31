@@ -1,6 +1,6 @@
 ---
 title: 'How to groupby using reduce in JavaScript'
-description: 'The groupBy method is one of the reasons people use lodash in their project. In this blog post, we will write our own version of groupBy using reduce and…'
+description: 'Let us write our own implementation of groupBy method using vanilla javascript by making use of the array.reduce() method and no external libraries.'
 pubDate: 'Oct 01, 2020'
 updatedDate: 'Oct 11, 2023'
 heroImage: './hero.png'

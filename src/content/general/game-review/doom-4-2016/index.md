@@ -1,6 +1,7 @@
 ---
 title: 'DOOM 4 (2016) Game Review'
-description: 'It has been a while since I did a game review. Unfortunately, I did not get the opportunity to play any game that I wanted to review.'
+seoTitle: 'DOOM 4 (2016) Game Review'
+description: 'A review of the new DOOM 4 released on May 13th 2016. See what is new in this game, what all it has to offer and the secrets about the Doom reboot.'
 pubDate: 'Jun 15, 2016'
 updatedDate: 'Jun 15, 2016'
 heroImage: './hero.jpg'

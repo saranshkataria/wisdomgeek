@@ -1,6 +1,6 @@
 ---
 title: 'Number of Islands: Demystifying Programming Interview'
-description: 'If you are reading this post right now, chances are high that you are not looking for the number of islands in the Pacific Ocean.'
+description: 'Let us walk through the solution for the Number of Islands programming interview problem on LeetCode using the Breadth-First Search algorithm.'
 pubDate: 'Nov 02, 2020'
 updatedDate: 'Oct 11, 2023'
 heroImage: './hero.jpg'

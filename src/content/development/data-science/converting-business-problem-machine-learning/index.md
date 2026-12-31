@@ -1,6 +1,6 @@
 ---
 title: 'Converting a business problem to a machine learning problem'
-description: 'Businesses these days are generating and consuming a huge amount of data. This data varies in variety, volume, velocity, and veracity (4Vs of big data).'
+description: 'Converting a business problem to a machine learning problem can be difficult. Gathering requirements, translating them into measurable metrics, and formulating the business outcome requires complex thinking.'
 pubDate: 'Jan 05, 2021'
 updatedDate: 'Jan 05, 2021'
 heroImage: './hero.jpg'

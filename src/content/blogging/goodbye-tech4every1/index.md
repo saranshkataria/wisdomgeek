@@ -1,6 +1,6 @@
 ---
 title: 'Goodbye Tech4every1'
-description: 'It all started somewhere in August 2011. Me and Somin Wadhwa, a friend who lives nearby, started it since we found it difficult to find applications for…'
+description: 'Time to pull the plug on Tech4every1. It has been a wonderful journey and just wanted to thank a few people before ending the saga.'
 pubDate: 'Aug 17, 2015'
 updatedDate: 'Aug 17, 2015'
 heroImage: './hero.jpg'

@@ -1,6 +1,6 @@
 ---
 title: 'Palindromic Substrings: Demystifying Programming Interview'
-description: 'This is the second post in the Demystifying Programming Interview series, which aims at helping students and professionals who are planning to appear for…'
+description: 'Let us walk through an algorithm that counts the number of palindromes in a string and solve the Palindromic Substrings problem on Leetcode.'
 pubDate: 'Jan 07, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

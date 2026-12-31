@@ -1,6 +1,6 @@
 ---
 title: 'My career decision: choosing passion over money'
-description: 'As you might know, I recently switched jobs. In my long journey of finding a new one, there was a moment where I was offered way more money than I had…'
+description: 'My thought process while making a career decision and how I ended up choosing passion over money after considering a lot of things.'
 pubDate: 'Mar 25, 2021'
 updatedDate: 'Mar 25, 2021'
 heroImage: './hero.jpg'

@@ -1,6 +1,6 @@
 ---
 title: 'How to write your own custom React hooks'
-description: 'If you have been using react for a while, chances are you have come across the need to extract some logic into a reusable function.'
+description: 'Let us explore how you can write your own custom react hooks that allows you to share common logic across multiple functional components in react.'
 pubDate: 'Jan 12, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

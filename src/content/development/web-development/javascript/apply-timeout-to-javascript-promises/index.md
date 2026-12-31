@@ -1,6 +1,6 @@
 ---
 title: 'Apply timeout to JavaScript Promises'
-description: 'JavaScript promises do not have any time associated with them. We can use a .then() function and wait until the promise is resolved or rejected.'
+description: 'There is no built-in way to apply a timeout to JavaScript Promises. In this post, we discuss how we can add one and what all we need to keep in mind.'
 pubDate: 'Jun 10, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpeg'

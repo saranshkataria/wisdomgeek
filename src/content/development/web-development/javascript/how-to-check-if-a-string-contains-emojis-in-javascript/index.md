@@ -1,6 +1,6 @@
 ---
 title: 'How to check if a string contains emojis in JavaScript?'
-description: 'If you have user-generated content in your web application, chances are you have to deal with strings containing emojis.'
+description: 'Since emojis are stored as Unicode, we want to detect and render them accordingly. This post covers how to check if a string contains emojis in JavaScript?'
 pubDate: 'Dec 01, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

@@ -1,6 +1,6 @@
 ---
 title: 'Getting started with Visual Studio Code'
-description: 'Visual Studio Code is the latest cross platform editor by Microsoft and I started looking into it since I wanted a fast editor which provided me Intellisense…'
+description: 'Visual Studio Code is the latest cross platform editor by Microsoft. It is fast, light weight and provides a mix of features of editors and IDEs.'
 pubDate: 'Dec 19, 2015'
 updatedDate: 'Dec 19, 2015'
 heroImage: './hero.png'

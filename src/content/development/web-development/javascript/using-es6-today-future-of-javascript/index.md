@@ -1,6 +1,6 @@
 ---
 title: 'Using ES6 today: The future of javascript has arrived'
-description: 'Most of you would already be aware that javascript is an implementation of ECMAScript (ES). ES is the standardized language specification, and javascript is…'
+description: 'ES6 is the latest specification for javascript which brings new features to the language.This post discusses about how you can start using it today.'
 pubDate: 'May 12, 2016'
 updatedDate: 'May 12, 2016'
 heroImage: './hero.jpg'

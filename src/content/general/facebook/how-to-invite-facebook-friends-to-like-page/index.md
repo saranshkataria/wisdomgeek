@@ -1,6 +1,6 @@
 ---
 title: 'How to invite all Facebook friends to like a page'
-description: 'I recently created the Facebook page for Wisdom Geek. And obviously, the first step was going to be inviting all my Facebook friends to like the page!'
+description: 'This article tells you about how you can make use of a script to mass invite Facebook friends to like page.'
 pubDate: 'Apr 25, 2015'
 updatedDate: 'Apr 25, 2015'
 heroImage: './hero.jpg'

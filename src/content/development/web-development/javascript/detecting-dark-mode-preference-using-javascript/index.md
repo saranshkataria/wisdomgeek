@@ -1,6 +1,6 @@
 ---
 title: 'Detecting dark mode preference using JavaScript'
-description: 'As dark themes have become popular across the web and across operating systems, we might want to check the user’s operating system preference when they visit…'
+description: 'We can initialize our website’s theme according to a user’s dark mode preferences set at the operating system level.'
 pubDate: 'Mar 02, 2022'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

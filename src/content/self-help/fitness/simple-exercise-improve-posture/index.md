@@ -1,6 +1,6 @@
 ---
 title: 'A few minutes of this exercise can help improve your posture'
-description: 'Our posture is one issue that we all know exists, but we tend to ignore it. Most of us slouch in front of our computers the whole day.'
+description: 'Body posture is an important part of our health and we tend to ignore it. A 3 minute exercise to help you improve posture and be more fit,'
 pubDate: 'Jul 01, 2016'
 updatedDate: 'Jul 01, 2016'
 heroImage: './hero.jpg'

@@ -1,6 +1,6 @@
 ---
 title: 'Using Retrofit 2 and GSON for parsing JSON in Android'
-description: 'We have previously written about parsing JSON in Android without using any libraries in this post. In this one, we will use a library (Retrofit) for doing the…'
+description: 'Retrofit 2 is a type safe HTTP client that can be used to convert your API into an interface for parsing JSON in Android applications.'
 pubDate: 'Jul 22, 2019'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.jpeg'

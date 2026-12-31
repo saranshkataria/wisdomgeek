@@ -1,6 +1,6 @@
 ---
 title: 'The dark web demystified'
-description: 'You probably would have heard about the term dark web or deep web while browsing. And might be curious as to what it actually is and if it is safe at all.'
+description: 'The dark web is the non indexed part of the information available on the internet.You can use Tor to access this part of the web and know what is in it.'
 pubDate: 'Jan 27, 2016'
 updatedDate: 'Jan 27, 2016'
 heroImage: './hero.jpg'

@@ -1,6 +1,6 @@
 ---
 title: 'Detecting element causing CSS overflow'
-description: 'CSS overflows are an annoyance that keep showing up once in a while and are really hard to debug. Unwanted and unexpected scrollbars can lead to hours of…'
+description: 'Detecting element causing CSS overflow usually involves visual inspection using devtools but there is a programmatic way to make it easier.'
 pubDate: 'Oct 13, 2021'
 updatedDate: 'Feb 10, 2025'
 heroImage: './hero.png'

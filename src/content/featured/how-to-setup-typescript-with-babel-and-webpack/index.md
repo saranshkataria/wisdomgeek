@@ -1,6 +1,6 @@
 ---
 title: 'How to setup Typescript with Babel and Webpack'
-description: 'After seeing a lot of projects making the move to Typescript, I recently started to give it a shot as well.'
+description: 'Typescript has started gaining popularity among web developers but there are a lot of ways to set it up. We talk about the setup using babel-loader in this post.'
 pubDate: 'Feb 12, 2019'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.jpg'

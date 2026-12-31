@@ -1,6 +1,6 @@
 ---
 title: 'JavaScript Proxy: What and Why?'
-description: 'EcmaScript 2015 introduced yet another feature that has not been used widely yet. A JavaScript proxy allows us to wrap an existing object with a layer.'
+description: 'ES2015 introduced JavaScript proxy using which we can wrap objecta with a layer giving us the ability to override attributes and methods'
 pubDate: 'Feb 16, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

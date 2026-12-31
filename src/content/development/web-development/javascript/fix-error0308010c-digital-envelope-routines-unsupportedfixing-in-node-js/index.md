@@ -1,5 +1,6 @@
 ---
 title: 'Fix “Error:0308010C:digital envelope routines::unsupportedFixing” in Node.js'
+seoTitle: 'Fix “Error:0308010C:digital envelope routines::unsupportedFixing” in Node.js'
 description: 'Node 17 introduced OpenSSL v3.0, which brought in some breaking changes, and the “Error: error:0308010C:digital envelope routines::unsupported” is a result of…'
 pubDate: 'Oct 17, 2023'
 updatedDate: 'Oct 23, 2023'

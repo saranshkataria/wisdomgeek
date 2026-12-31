@@ -1,6 +1,6 @@
 ---
 title: 'Opening a Browser with DevTools Open by Default'
-description: 'While automating some parts of my development workflow, I was wondering if there was a way of opening a browser with DevTools open by default.'
+description: 'An ease way of opening a browser with DevTools open by default saves a few clicks and small tweaks like this are always helpful.'
 pubDate: 'Oct 10, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

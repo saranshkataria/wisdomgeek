@@ -1,6 +1,6 @@
 ---
 title: 'SARIMA Using Python – Forecast Seasonal Data'
-description: 'In this article, we explore the world of time series and how to implement the SARIMA model to forecast seasonal data using python.'
+description: 'In this article, we explore the world of time series and how to implement the SARIMA model to forecast seasonal data using python. SARIMA is a widely used…'
 pubDate: 'Jul 20, 2020'
 updatedDate: 'Oct 11, 2023'
 heroImage: './hero.jpg'

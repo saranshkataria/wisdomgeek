@@ -1,6 +1,6 @@
 ---
 title: 'Using async/await in ExpressJs'
-description: 'If you have not been living under a rock for the past few years, you probably have heard of async/await.'
+description: 'Using async/await in Expressjs can be a little tricky when it comes to error handling. We discuss the right way to do it in this post.'
 pubDate: 'Aug 06, 2020'
 updatedDate: 'Oct 11, 2023'
 heroImage: './hero.jpeg'

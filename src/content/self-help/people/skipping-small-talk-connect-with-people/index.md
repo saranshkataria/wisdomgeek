@@ -1,6 +1,6 @@
 ---
 title: 'Skipping small talk to connect with people'
-description: 'We are living in a width world and not a depth world, mostly having shallow conversations with everyone around us.'
+description: 'Instead of making small talk with people,we should try having meaningful & deep conversations about things that really matter.Here’s how you can do that.'
 pubDate: 'Sep 08, 2016'
 updatedDate: 'Sep 08, 2016'
 heroImage: './hero.jpg'

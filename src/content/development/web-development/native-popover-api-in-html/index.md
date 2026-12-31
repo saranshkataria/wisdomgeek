@@ -1,6 +1,6 @@
 ---
 title: 'Native popover API in HTML'
-description: 'Popovers have been a problem that was typically solved by using a third-party solution. But that is no longer the case.'
+description: 'Popovers have been a problem that was typically solved by using a third-party solution. But that is no longer the case. We now have a native popover API in HTML…'
 pubDate: 'Apr 18, 2024'
 updatedDate: 'Apr 18, 2024'
 heroImage: './hero.png'

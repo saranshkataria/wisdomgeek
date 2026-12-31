@@ -1,6 +1,6 @@
 ---
 title: 'Load balancing and its different types'
-description: 'As our application scales to multiple users, we need to start thinking about scaling our servers and applications with it.'
+description: 'Load balancing refers to effectively distributing traffic load across multiple servers to build highly available applications. Let us explore its various types.'
 pubDate: 'Jan 26, 2021'
 updatedDate: 'Jan 26, 2021'
 heroImage: './hero.png'

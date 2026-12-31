@@ -1,6 +1,6 @@
 ---
 title: '5 Community Management Tips For Effective Moderation'
-description: 'I have already written a detailed post about my experiences as a community manager in the past. It was a generic one containing some interesting insights life…'
+description: 'There are some common misconceptions about community management by some people running them. This post tries to break those stereotypes about community management.'
 pubDate: 'Jan 08, 2019'
 updatedDate: 'Jan 08, 2019'
 heroImage: './hero.jpg'

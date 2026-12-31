@@ -1,6 +1,6 @@
 ---
 title: 'Install Hyper-V and HAXM on the same machine'
-description: 'If you are into mobile application development and wanted to install both Hyper-V (Microsoft’s hardware virtualization component) and HAXM (Intel’s Hardware…'
+description: 'This post explains how to fix the HAXM cannot be installed error on a windows machine enabling you to run both Hyper-v and HAXM at the same time.'
 pubDate: 'Jul 19, 2015'
 updatedDate: 'Jul 19, 2015'
 heroImage: './hero.png'

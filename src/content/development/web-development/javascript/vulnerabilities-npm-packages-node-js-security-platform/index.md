@@ -1,6 +1,6 @@
 ---
 title: 'Finding vulnerabilities in NPM packages using node.js security platform'
-description: 'Since npm is an open platform, anyone can publish packages to it. And thus the security impact of using npm in an application can make some people paranoid.'
+description: 'More and more projects are using node for development today. Hence scanning for node.js security vulnerabilities becomes an important part of workflow.'
 pubDate: 'Apr 04, 2017'
 updatedDate: 'Apr 04, 2017'
 heroImage: './hero.jpg'

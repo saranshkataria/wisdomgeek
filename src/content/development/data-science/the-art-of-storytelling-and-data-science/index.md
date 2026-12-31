@@ -1,6 +1,6 @@
 ---
 title: 'The art of Storytelling and Data Science'
-description: 'Data Science and storytelling are inseparable. And the bridge between the two is data. I had talked about storytelling in my article about Business…'
+description: 'Being a data scientist is a highly technical role but an important part of it is being a good at storytelling too. We discuss why?'
 pubDate: 'Aug 11, 2020'
 updatedDate: 'Aug 11, 2020'
 heroImage: './hero.jpg'

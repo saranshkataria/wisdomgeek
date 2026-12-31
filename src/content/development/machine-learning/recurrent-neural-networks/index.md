@@ -1,6 +1,6 @@
 ---
 title: 'Recurrent Neural Networks'
-description: 'In this article, we will explore recurrent neural networks. For all the readers who are not versed with the concept of neural networks, I will recommend that…'
+description: 'In this article, we will explore recurrent neural networks, the shortcomings of classic neural networks and how rnn’s improve on them.'
 pubDate: 'Oct 27, 2020'
 updatedDate: 'Oct 27, 2020'
 heroImage: './hero.jpg'

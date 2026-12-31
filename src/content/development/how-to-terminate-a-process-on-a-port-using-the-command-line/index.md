@@ -1,6 +1,6 @@
 ---
 title: 'How to kill a process on a port using the command line'
-description: 'Zombie processes are usually a pain to figure out. More often than not, I end up googling about how to kill a process on a port using the command line.'
+description: 'It is easy to forget how to kill a process on a port using the command line. In this post, we discuss an npm package that helps us do so.'
 pubDate: 'Mar 10, 2022'
 updatedDate: 'Oct 25, 2023'
 heroImage: './hero.png'

@@ -1,6 +1,6 @@
 ---
 title: 'Webpack: An Introduction'
-description: 'Before coming to the discussion about Webpack, let us first discuss how web development has evolved over the past few years and why we even need a build tool…'
+description: 'Webpack is one of the favorite javascript module bundlers for front end development. An introduction on getting started and a basic configuration for it.'
 pubDate: 'Jan 12, 2017'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.png'

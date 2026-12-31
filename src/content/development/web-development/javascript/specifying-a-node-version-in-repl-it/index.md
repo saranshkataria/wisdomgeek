@@ -1,6 +1,6 @@
 ---
 title: 'Specifying a node version in Repl.it'
-description: 'I was recently trying to use a later version of Node on Repl.it. I wanted to use a package that supported ES Modules, and the default version did not have…'
+description: 'Simply specifying a node.js version in Repl.it is not a possibility. But we can set a custom node version in repl.it. Let us see how.'
 pubDate: 'Sep 13, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

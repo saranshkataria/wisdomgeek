@@ -1,6 +1,6 @@
 ---
 title: 'Getting started with Flask: a Python microframework'
-description: 'Flask is a python framework for writing web applications. It is a microframework, which as the name suggests, is a small, clean, and simple to use framework.'
+description: 'Flask is a python framework for writing web applications. Let us see how we can build a web development server and run it using Flask.'
 pubDate: 'Feb 25, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

@@ -1,6 +1,6 @@
 ---
 title: 'Why does React state need a new object/array?'
-description: 'If you have been using React for a while, you are familiar with how state update works. There are a lot of internal optimizations that React makes for faster…'
+description: 'Let us understand why react state needs a new object or array to update the user interface and why it does not work if updated directly.'
 pubDate: 'May 25, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

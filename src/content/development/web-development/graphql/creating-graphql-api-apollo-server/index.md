@@ -1,6 +1,6 @@
 ---
 title: 'Creating a GraphQL API with Apollo Server'
-description: 'One of the many complaints about the GraphQL ecosystem is that there is a lot of indirection around what packages to use to create a GraphQL application.'
+description: 'Apollo Server is one of the easiest ways of creating a GraphQL API Server. Let us create one in this post and understand how it works.'
 pubDate: 'Dec 02, 2020'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

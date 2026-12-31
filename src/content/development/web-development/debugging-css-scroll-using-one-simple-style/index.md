@@ -1,6 +1,6 @@
 ---
 title: 'Debugging CSS scroll using one simple style'
-description: 'I have been doing a lot of complicated front-end work off lately and that always brings me back to the class conundrum of which element was adding a…'
+description: 'Debugging CSS scroll to find which element is adding a horizontal/vertical scroll to the page/elements can be done quickly with this simple line of CSS'
 pubDate: 'Nov 18, 2022'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.webp'

@@ -1,6 +1,6 @@
 ---
 title: 'Numeric Separators in JavaScript'
-description: 'Writing performant code is not enough as a developer. We need to ensure that it is readable as well.'
+description: 'Numeric Separators provide a way to write cleaner way of writing numbers in JavaScript that is way more readable than before.'
 pubDate: 'Jun 16, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpg'

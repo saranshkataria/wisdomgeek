@@ -1,6 +1,6 @@
 ---
 title: 'JavaScript: fix “SyntaxError: cannot use import statement outside a module”'
-description: 'I recently was working with a third-party library. I ran into the error “Uncaught SyntaxError: cannot use import statement outside a module” when I tried to…'
+description: 'Let us look at what causes the “Uncaught SyntaxError: cannot use import statement outside a module” error in JavaScript and how to fix it.'
 pubDate: 'Oct 09, 2023'
 updatedDate: 'Oct 12, 2023'
 heroImage: './hero.png'

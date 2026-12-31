@@ -1,6 +1,6 @@
 ---
 title: 'How to develop your curiosity for a better self?'
-description: 'Curiosity is the reason why most of the breakthrough discoveries and remarkable inventions have happened throughout history.'
+description: 'Curiosity can be cultivated intentionally. Let us discover how to develop curiosity by applying simple tips to our daily routine.'
 pubDate: 'Dec 29, 2020'
 updatedDate: 'Dec 29, 2020'
 heroImage: './hero.png'

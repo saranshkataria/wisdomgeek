@@ -1,6 +1,6 @@
 ---
 title: 'Copy/Pasting output from the terminal'
-description: 'Manually copy-pasting the output of a terminal command with a mouse/trackpad feels tedious. It is more convenient to use commands to do so.'
+description: 'Manually copy-pasting the output of a terminal command with a mouse/trackpad feels tedious. It is more convenient to use commands to do so. And we can save the…'
 pubDate: 'May 15, 2024'
 updatedDate: 'May 15, 2024'
 heroImage: './hero.png'

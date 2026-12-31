@@ -1,6 +1,6 @@
 ---
 title: 'Parsing JSON in Android Tutorial'
-description: 'Note: If you are interested in seeing the implementation of this using retrofit, refer to our other post about Using Retrofit 2 for parsing JSON in Android.'
+description: 'Parsing JSON is usually the first step after fetching data from a Restful API.This post discusse JSON parsing in android without using any external library'
 pubDate: 'Mar 02, 2017'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.jpg'

@@ -1,6 +1,6 @@
 ---
 title: 'Using React.memo() in React 16.6'
-description: 'React 16.6 was released a couple of days and and it brings a couple of new features. One of these is React.lazy() which is something that requires a separate…'
+description: 'Everything you need to know about React.memo which was announced in React 16.6 from the why to the usage and possible customisations'
 pubDate: 'Oct 26, 2018'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.png'

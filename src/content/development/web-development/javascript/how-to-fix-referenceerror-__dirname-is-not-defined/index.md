@@ -1,6 +1,6 @@
 ---
 title: 'How To Fix ReferenceError: __dirname is not defined'
-description: 'I recently tried to use __dirname inside a ES module. It turns out, that I cannot. It throws an error.'
+description: 'I recently tried to use inside a ES module. It turns out, that I cannot. It throws an error. So let us see how To Fix ReferenceError: __dirname is not defined.'
 pubDate: 'Feb 15, 2024'
 updatedDate: 'Feb 15, 2024'
 heroImage: './hero.jpg'

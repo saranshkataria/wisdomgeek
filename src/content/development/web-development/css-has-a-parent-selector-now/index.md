@@ -1,6 +1,6 @@
 ---
 title: 'CSS :has a parent selector now'
-description: 'CSS now includes a :has selector that allows us to apply styles on the basis of what is happening inside an element.'
+description: 'CSS now includes a :has selector that allows us to apply styles on the basis of what is happening inside an element. Let us take a look at this parent selector.'
 pubDate: 'Nov 12, 2022'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'
