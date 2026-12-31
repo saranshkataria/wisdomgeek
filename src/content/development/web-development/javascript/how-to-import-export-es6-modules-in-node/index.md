@@ -56,7 +56,3 @@ If you are looking to get some more insights about esm and it’s internals, thi
 Even if you don’t watch it, you are not missing on much. You don’t need to understand the implementation details and can easily keep using import/export for your ES6 modules in node if you followed the steps that I had mentioned above. So go ahead and remove dependencies to babel in your node project now and enjoy writing the future modules today\!
 
 Share this post with other fellow node developers to help them avoid the hassle of using commonjs in their node projects.
-
-### Sponsored:
-
-Take a small step towards being a professional web developer by migrating your web development/designing environment tools onto the cloud Hosted Citrix vdi at an affordable [citrix xendesktop pricing](https://www.clouddesktoponline.com/citrix-xen-desktop/) from CloudDesktopOnline. from CloudDesktopOnline. Learn more about [QuickBooks Hosting](https://www.apps4rent.com/quickbooks-cloud-hosting/) and Office 365 [Enterprise E1](https://www.o365cloudexperts.com/office-365-e1/) suite by visiting Apps4Rent.

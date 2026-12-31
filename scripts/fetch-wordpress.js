@@ -336,7 +336,17 @@ async function localizeImages(markdown, postDir, heroImage) {
 }
 
 function convertHtmlToMarkdown(html) {
-  return turndownService.turndown(removeShortcodes(html));
+  return turndownService.turndown(
+    removeSponsoredSections(removeShortcodes(html))
+  );
+}
+
+// Paid sections are not migrated: a "Sponsored:" heading and the paragraph after it
+function removeSponsoredSections(html) {
+  return html.replace(
+    /<h(\d)\b[^>]*>\s*Sponsored:?\s*<\/h\1>\s*<p\b[^>]*>[\s\S]*?<\/p>/gi,
+    ""
+  );
 }
 
 const hasClass = (node, name) =>
@@ -504,6 +514,27 @@ turndownService.addRule("emphasis", {
 turndownService.addRule("strong", {
   filter: ["strong", "b"],
   replacement: emphasis("**", "strong"),
+});
+
+// Amazon Associates links: amzn.to short links, or links with a partner tag
+function isAffiliateLink(href) {
+  try {
+    const { hostname, searchParams } = new URL(href);
+    return (
+      hostname === "amzn.to" ||
+      (/(^|\.)amazon\./.test(hostname) && searchParams.has("tag"))
+    );
+  } catch {
+    return false;
+  }
+}
+
+// Search engines want paid links marked, which takes HTML: Markdown links have no rel
+turndownService.addRule("affiliateLink", {
+  filter: (node) =>
+    node.nodeName === "A" && isAffiliateLink(node.getAttribute("href")),
+  replacement: (content, node) =>
+    `<a href="${node.getAttribute("href").replace(/&/g, "&amp;")}" rel="sponsored nofollow">${content}</a>`,
 });
 
 // Row breaks between [gallery] items
