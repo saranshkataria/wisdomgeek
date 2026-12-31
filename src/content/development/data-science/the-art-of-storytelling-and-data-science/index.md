@@ -3,6 +3,8 @@ title: 'The art of Storytelling and Data Science'
 description: 'Being a data scientist is a highly technical role but an important part of it is being a good at storytelling too. We discuss why?'
 pubDate: 'Aug 11, 2020'
 updatedDate: 'Aug 11, 2020'
+pubTime: '2020-08-11T15:31:33Z'
+updatedTime: '2020-08-11T15:31:33Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Data Science"]

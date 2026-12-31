@@ -3,6 +3,8 @@ title: 'Object initialization shorthand notations in JavaScript'
 description: 'Javascript now has 3 new object initialization shorthands that allow us to initialize objects in a concise manner.'
 pubDate: 'Feb 02, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-02-02T16:05:38Z'
+updatedTime: '2023-10-11T03:08:49Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

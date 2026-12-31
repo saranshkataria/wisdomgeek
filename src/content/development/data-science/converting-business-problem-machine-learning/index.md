@@ -3,6 +3,8 @@ title: 'Converting a business problem to a machine learning problem'
 description: 'Converting a business problem to a machine learning problem can be difficult. Gathering requirements, translating them into measurable metrics, and formulating the business outcome requires complex thinking.'
 pubDate: 'Jan 05, 2021'
 updatedDate: 'Jan 05, 2021'
+pubTime: '2021-01-05T15:22:31Z'
+updatedTime: '2021-01-05T15:22:31Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Data Science","Machine Learning"]

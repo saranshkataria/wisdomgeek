@@ -3,6 +3,8 @@ title: 'Biggest mistake I made as a blogger using keyword research tools'
 description: 'There are many mistakes one makes when using keyword tools. This post describes one of the biggest mistakes I made as a blogger when doing keyword research.'
 pubDate: 'Jun 02, 2016'
 updatedDate: 'Jun 02, 2016'
+pubTime: '2016-06-02T08:20:10Z'
+updatedTime: '2016-06-02T08:20:10Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Blogging"]

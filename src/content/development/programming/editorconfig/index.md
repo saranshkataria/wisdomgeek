@@ -3,6 +3,8 @@ title: 'Why you should be using an EditorConfig file in your project'
 description: 'An EditorConfig file helps maintain code consistency across multiple editors.It’s a simple drop-in file in your project & all editors obey the rules defined'
 pubDate: 'Mar 14, 2017'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2017-03-14T15:10:57Z'
+updatedTime: '2023-10-15T23:47:42Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Programming"]

@@ -3,6 +3,8 @@ title: 'Common Data Distributions for Data Science'
 description: 'Data distributions lie at the heart of all the data science techniques. In this article, we will understand different data distributions and their impact on the subsequent analysis.'
 pubDate: 'Oct 13, 2020'
 updatedDate: 'Oct 13, 2020'
+pubTime: '2020-10-13T16:27:47Z'
+updatedTime: '2020-10-13T16:27:47Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Data Science","Machine Learning"]

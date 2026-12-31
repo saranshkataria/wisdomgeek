@@ -3,6 +3,8 @@ title: 'GraphQL Basics: Types, Queries, Mutations, and Schema'
 description: 'Before diving into GraphQL, we need to know about the GraphQL basics: types, queries, mutations, and schema. Let us get an understanding of these.'
 pubDate: 'Jul 15, 2020'
 updatedDate: 'Oct 11, 2023'
+pubTime: '2020-07-15T14:47:17Z'
+updatedTime: '2023-10-11T17:22:58Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["GraphQL"]

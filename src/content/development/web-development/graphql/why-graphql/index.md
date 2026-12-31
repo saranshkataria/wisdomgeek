@@ -3,6 +3,8 @@ title: 'Why GraphQL?'
 description: 'GraphQL has evolved over the years as a replacement for REST, but what makes it different? Why GraphQL? What are the advantages/disadvantages?'
 pubDate: 'Jun 02, 2020'
 updatedDate: 'Jun 02, 2020'
+pubTime: '2020-06-02T14:20:00Z'
+updatedTime: '2020-06-02T14:20:00Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["GraphQL"]

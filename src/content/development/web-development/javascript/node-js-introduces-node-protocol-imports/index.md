@@ -3,6 +3,8 @@ title: 'Node.js introduces node: protocol imports'
 description: 'Node.js recently introduced a node: protocol for built-in modules. Built-in node modules can now be imported by prefixing the node: protocol prefix. So…'
 pubDate: 'Dec 23, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-12-23T19:39:39Z'
+updatedTime: '2023-10-10T23:38:08Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

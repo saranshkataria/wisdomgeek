@@ -3,6 +3,8 @@ title: 'What is end to end encryption?'
 description: 'End to end encryption is a form of encryption wherein only people who are communicating have keys to decrypt the messages.'
 pubDate: 'Apr 07, 2016'
 updatedDate: 'Apr 07, 2016'
+pubTime: '2016-04-07T16:06:00Z'
+updatedTime: '2016-04-07T16:06:00Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["Privacy"]

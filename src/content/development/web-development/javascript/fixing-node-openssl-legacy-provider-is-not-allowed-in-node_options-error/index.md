@@ -4,6 +4,8 @@ seoTitle: 'Fixing “node: –openssl-legacy-provider is not allowed in node_opt
 description: 'I recently ran into the “node: –openssl-legacy-provider is not allowed in node_options” error while working with Node 17. It occurs when the environment…'
 pubDate: 'Oct 13, 2023'
 updatedDate: 'Oct 17, 2023'
+pubTime: '2023-10-14T04:30:52Z'
+updatedTime: '2023-10-18T00:18:03Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

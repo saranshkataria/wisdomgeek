@@ -3,6 +3,8 @@ title: 'Fix Cannot find module ‘fs’ or its corresponding type declarations.t
 description: 'I recently ran into the error “” while I was using VSCode and I was searching for a fix. Turns out all I needed to do was to add the definition file for node…'
 pubDate: 'Jan 24, 2024'
 updatedDate: 'Jan 24, 2024'
+pubTime: '2024-01-24T21:43:41Z'
+updatedTime: '2024-01-24T21:44:18Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["TypeScript"]

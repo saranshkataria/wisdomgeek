@@ -3,6 +3,8 @@ title: 'Open-Source AI Tools'
 description: 'Want to start your ML journey but do not know the right tools? Here are some of the most commonly used open-source AI tools. Read this article to know more.'
 pubDate: 'Dec 22, 2020'
 updatedDate: 'Dec 22, 2020'
+pubTime: '2020-12-22T16:42:55Z'
+updatedTime: '2020-12-22T16:42:55Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Machine Learning"]

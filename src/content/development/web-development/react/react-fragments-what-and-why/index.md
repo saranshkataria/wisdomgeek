@@ -3,6 +3,8 @@ title: 'React fragments: What and Why'
 description: 'React fragments provide a way of grouping elements in a react component. Let us discuss all the scenarios where they are useful.'
 pubDate: 'Jul 15, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-07-16T03:28:32Z'
+updatedTime: '2023-10-11T01:00:42Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["React"]

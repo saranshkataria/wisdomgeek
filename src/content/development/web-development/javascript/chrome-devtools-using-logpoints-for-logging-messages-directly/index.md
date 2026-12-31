@@ -3,6 +3,8 @@ title: 'Chrome devtools: Using logpoints for logging messages directly'
 description: 'Logpoints provide us with a breakpoint-like mechanism that logs variables without halting the execution. Let’s see how to use them in chrome devtools'
 pubDate: 'Mar 24, 2022'
 updatedDate: 'Mar 24, 2022'
+pubTime: '2022-03-24T15:06:14Z'
+updatedTime: '2022-03-24T15:06:15Z'
 heroImage: './hero.webp'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

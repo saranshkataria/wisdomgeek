@@ -3,6 +3,8 @@ title: 'Hello World!'
 description: 'Hello World, this post marks the start of a new journey, of blogging about technology and some bits of philosophy as well.'
 pubDate: 'Apr 06, 2015'
 updatedDate: 'Apr 06, 2015'
+pubTime: '2015-04-06T17:03:04Z'
+updatedTime: '2015-04-06T17:03:04Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["General"]

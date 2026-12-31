@@ -3,6 +3,8 @@ title: 'Enforcing coding standards using husky pre-commit hooks'
 description: 'Husky is an npm package that can be used to enforce coding standards across your project by making use of pre-commit hooks in Git'
 pubDate: 'Jun 05, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-06-05T23:42:09Z'
+updatedTime: '2023-10-11T01:11:29Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

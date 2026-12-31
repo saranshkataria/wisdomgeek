@@ -3,6 +3,8 @@ title: 'Printing JavaScript stack traces using console.trace'
 description: 'The console object in JavaScript has a lot more useful functions than the most frequently used console.log method. Debugging errors and finding execution flow…'
 pubDate: 'Jan 26, 2022'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2022-01-26T17:21:37Z'
+updatedTime: '2023-10-10T23:30:31Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

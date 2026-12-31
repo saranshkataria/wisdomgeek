@@ -3,6 +3,8 @@ title: 'Using counters in CSS to number elements automatically'
 description: 'Counters in CSS allow us to number elements automatically and also provide styling to them without much hassle. Let’s explore how.'
 pubDate: 'Aug 31, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-09-01T02:41:02Z'
+updatedTime: '2023-10-10T23:53:35Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

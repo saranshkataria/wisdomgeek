@@ -3,6 +3,8 @@ title: 'React TypeScript: Simplify Imports with Path Aliases'
 description: 'As codebases grow larger and more complex in structure, imports can become unmanageable. As more directories are added, imports become intricately long and…'
 pubDate: 'Jan 27, 2024'
 updatedDate: 'Jan 27, 2024'
+pubTime: '2024-01-27T09:45:49Z'
+updatedTime: '2024-01-27T09:45:51Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["TypeScript"]

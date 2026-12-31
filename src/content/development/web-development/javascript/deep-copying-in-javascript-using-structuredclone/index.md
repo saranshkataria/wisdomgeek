@@ -3,6 +3,8 @@ title: 'Deep copying in JavaScript using structuredClone'
 description: 'It is now possible to do deep copying in JavaScript using structuredClone and we no longer need JSON.parse or Lodash to achieve it'
 pubDate: 'Aug 23, 2022'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2022-08-23T13:45:09Z'
+updatedTime: '2023-10-10T23:23:12Z'
 heroImage: './hero.webp'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

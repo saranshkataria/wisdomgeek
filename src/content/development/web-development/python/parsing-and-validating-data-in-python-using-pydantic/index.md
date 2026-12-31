@@ -3,6 +3,8 @@ title: 'Parsing and validating data in Python using Pydantic'
 description: 'Pydantic enables parsing and validation of data in Python data classes, enforcing type hints and also providing a lot of features related to mapping data to Python classes.'
 pubDate: 'Mar 23, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-03-23T14:13:35Z'
+updatedTime: '2023-10-11T01:30:50Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Python"]

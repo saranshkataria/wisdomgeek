@@ -3,6 +3,8 @@ title: 'Load balancing and its different types'
 description: 'Load balancing refers to effectively distributing traffic load across multiple servers to build highly available applications. Let us explore its various types.'
 pubDate: 'Jan 26, 2021'
 updatedDate: 'Jan 26, 2021'
+pubTime: '2021-01-26T14:22:39Z'
+updatedTime: '2021-01-26T14:22:39Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Software Architecture"]

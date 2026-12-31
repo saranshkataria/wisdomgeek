@@ -3,6 +3,8 @@ title: 'How to create your own WiFi booster'
 description: 'A do it yourself method to help create your own WiFi booster to extend the strength of your WiFi signals.'
 pubDate: 'May 31, 2015'
 updatedDate: 'May 31, 2015'
+pubTime: '2015-05-31T07:24:23Z'
+updatedTime: '2015-05-31T07:24:23Z'
 heroImage: ''
 author: 'Saransh Kataria'
 categories: ["Internet"]

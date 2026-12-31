@@ -22,6 +22,7 @@ export async function GET(context) {
 		site: context.site,
 		items: posts.map((post) => ({
 			...post.data,
+			pubDate: post.data.pubTime ?? post.data.pubDate,
 			link: `/${post.id}/`,
 			customData: guid(wordpressIds[post.id]),
 		})),

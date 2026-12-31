@@ -3,6 +3,8 @@ title: 'Recurrent Neural Networks'
 description: 'In this article, we will explore recurrent neural networks, the shortcomings of classic neural networks and how rnn’s improve on them.'
 pubDate: 'Oct 27, 2020'
 updatedDate: 'Oct 27, 2020'
+pubTime: '2020-10-27T16:37:07Z'
+updatedTime: '2020-10-27T16:37:07Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Machine Learning"]

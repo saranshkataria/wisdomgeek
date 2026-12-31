@@ -3,6 +3,8 @@ title: 'Provide callback to useState hook like setState'
 description: 'Let us implement a callback like functionality for functional component using useState react hook similar to setState in class components.'
 pubDate: 'Dec 15, 2020'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2020-12-15T16:35:09Z'
+updatedTime: '2023-10-11T03:19:47Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["React"]

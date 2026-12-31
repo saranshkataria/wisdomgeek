@@ -3,6 +3,8 @@ title: 'Detecting element causing CSS overflow'
 description: 'Detecting element causing CSS overflow usually involves visual inspection using devtools but there is a programmatic way to make it easier.'
 pubDate: 'Oct 13, 2021'
 updatedDate: 'Feb 10, 2025'
+pubTime: '2021-10-13T20:13:08Z'
+updatedTime: '2025-02-11T00:34:51Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

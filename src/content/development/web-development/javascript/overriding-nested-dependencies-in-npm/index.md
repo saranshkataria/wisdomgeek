@@ -3,6 +3,8 @@ title: 'Overriding nested dependencies in NPM'
 description: 'Whenever we install a particular package, it is common to come across a problem with a dependency’s dependency. With the release of npm 8.3…'
 pubDate: 'Jan 18, 2022'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2022-01-18T15:37:11Z'
+updatedTime: '2023-10-10T23:32:17Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

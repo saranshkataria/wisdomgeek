@@ -3,6 +3,8 @@ title: 'Do not keep waiting for the opportune moment'
 description: 'When in doubt, just begin. Everything will fall in place once you start. Do not keep waiting for the opportune moment to arrive and everything to be perfect'
 pubDate: 'May 09, 2015'
 updatedDate: 'Nov 01, 2022'
+pubTime: '2015-05-09T16:40:45Z'
+updatedTime: '2022-11-02T03:27:32Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Motivation"]

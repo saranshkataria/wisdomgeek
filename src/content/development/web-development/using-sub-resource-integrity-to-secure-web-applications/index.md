@@ -3,6 +3,8 @@ title: 'Using Sub Resource Integrity to secure web applications'
 description: 'Sub Resource Integrity (SRI) is a security feature that can be used to validate that the resources that the browser is fetching have not been manipulated.'
 pubDate: 'Jul 08, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-07-08T17:31:14Z'
+updatedTime: '2023-10-11T01:02:53Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

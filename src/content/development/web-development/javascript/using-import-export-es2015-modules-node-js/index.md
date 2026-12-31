@@ -3,6 +3,8 @@ title: 'Using Babel to import/export ES2015 modules in Node.js'
 description: 'Currently, you cannot import/export ES2015 modules in Node.js directly, so you need to use Babel to transpile your code in order to do so.'
 pubDate: 'Aug 15, 2017'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2017-08-16T00:37:05Z'
+updatedTime: '2023-10-15T23:51:37Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

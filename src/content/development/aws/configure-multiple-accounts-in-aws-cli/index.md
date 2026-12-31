@@ -3,6 +3,8 @@ title: 'Configure multiple accounts in AWS CLI'
 description: 'We can configure multiple accounts in AWS CLI using named profiles. Let us see how to do so and the ways to access these accounts.'
 pubDate: 'Feb 19, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-02-20T02:59:04Z'
+updatedTime: '2023-10-11T02:58:59Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["AWS"]

@@ -3,6 +3,8 @@ title: 'My career decision: choosing passion over money'
 description: 'My thought process while making a career decision and how I ended up choosing passion over money after considering a lot of things.'
 pubDate: 'Mar 25, 2021'
 updatedDate: 'Mar 25, 2021'
+pubTime: '2021-03-25T15:05:20Z'
+updatedTime: '2021-03-25T15:05:20Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Life Tips"]

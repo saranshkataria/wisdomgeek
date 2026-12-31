@@ -3,6 +3,8 @@ title: 'Using GroupBy on an array of objects in JavaScript'
 description: 'Grouping an Array of objects by key in JavaScript required a custom implementation until GroupBy became a built-in function. Let us see how to use it.'
 pubDate: 'Dec 29, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-12-29T15:38:07Z'
+updatedTime: '2023-10-11T00:16:07Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

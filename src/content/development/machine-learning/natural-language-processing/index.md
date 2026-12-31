@@ -3,6 +3,8 @@ title: 'Natural Language Processing – A 30,000 feet view'
 description: 'Natural Language Processing has gained a lot of popularity owing to an exponential increase in unstructured data generation. Let us dive into what it actually is.'
 pubDate: 'Nov 24, 2020'
 updatedDate: 'Jan 18, 2022'
+pubTime: '2020-11-24T15:42:50Z'
+updatedTime: '2022-01-19T07:22:57Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Data Science","Machine Learning"]

@@ -3,6 +3,8 @@ title: 'How to clear the global npx cache'
 description: 'I have been using npx a lot lately, especially whenever I want to use a CLI tool. It is an excellent alternative to installing packages globally since it…'
 pubDate: 'Jun 02, 2024'
 updatedDate: 'Jun 02, 2024'
+pubTime: '2024-06-03T01:20:28Z'
+updatedTime: '2024-06-03T01:20:29Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

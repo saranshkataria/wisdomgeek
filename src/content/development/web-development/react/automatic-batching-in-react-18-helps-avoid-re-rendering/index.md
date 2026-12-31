@@ -3,6 +3,8 @@ title: 'Automatic batching in React 18 helps avoid re-rendering'
 description: 'Remember the earlier versions of React that used to batch multiple state updates inside event handlers such as click or change to avoid multiple re-renders?'
 pubDate: 'Jan 13, 2022'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2022-01-13T15:21:45Z'
+updatedTime: '2023-10-10T23:34:15Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["React"]

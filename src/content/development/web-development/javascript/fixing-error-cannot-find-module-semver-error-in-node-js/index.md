@@ -4,6 +4,8 @@ seoTitle: 'Fixing “error: cannot find module semver” error in Node.js'
 description: 'When installing a package using npm, you might encounter the “error: cannot find module semver” error. Bash The error is caused because of a corrupted package…'
 pubDate: 'Oct 19, 2023'
 updatedDate: 'Oct 23, 2023'
+pubTime: '2023-10-20T00:17:16Z'
+updatedTime: '2023-10-24T03:49:48Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

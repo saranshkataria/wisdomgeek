@@ -3,6 +3,8 @@ title: 'Progressive JPEG: what and how they help improve web performance'
 description: 'Progressive JPEG images appear to load faster in the browser because of the way they are encoded and fetched. Let us see how it improves website performance'
 pubDate: 'Jul 31, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-07-31T23:12:37Z'
+updatedTime: '2023-10-10T23:57:37Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

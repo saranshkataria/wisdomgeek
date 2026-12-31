@@ -3,6 +3,8 @@ title: 'How to format a Number as Currency using ES2015'
 description: 'The process to format a number as currency can be a tedious task. It can be achieved easily using the new itnernationalization API available in ES2015.'
 pubDate: 'Mar 04, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-03-05T05:17:31Z'
+updatedTime: '2023-10-11T01:50:55Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

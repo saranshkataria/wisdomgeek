@@ -3,6 +3,8 @@ title: 'Writing better conditional expressions in JavaScript'
 description: 'Writing better conditional expressions can lead to cleaner and maintainable code. Let us explore the multiple ways of doing so.'
 pubDate: 'Mar 30, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-03-30T15:01:06Z'
+updatedTime: '2023-10-11T01:25:51Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

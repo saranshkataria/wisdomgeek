@@ -3,6 +3,8 @@ title: 'Mutant: An open-source, cross-platform, encrypted programming language'
 description: 'Mutant is an open-source, cross-platform, encrypted programming language that wants to make secure programming and security research more accessible.'
 pubDate: 'Apr 01, 2021'
 updatedDate: 'Apr 01, 2021'
+pubTime: '2021-04-02T01:53:46Z'
+updatedTime: '2021-04-02T01:53:46Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["Programming"]

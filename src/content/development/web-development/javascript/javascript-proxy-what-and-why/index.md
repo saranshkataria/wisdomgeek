@@ -3,6 +3,8 @@ title: 'JavaScript Proxy: What and Why?'
 description: 'ES2015 introduced JavaScript proxy using which we can wrap objecta with a layer giving us the ability to override attributes and methods'
 pubDate: 'Feb 16, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-02-16T16:10:12Z'
+updatedTime: '2023-10-11T03:01:35Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

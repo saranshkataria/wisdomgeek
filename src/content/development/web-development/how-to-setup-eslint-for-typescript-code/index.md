@@ -3,6 +3,8 @@ title: 'How to setup ESLint for Typescript code'
 description: 'ESLint has become the defacto linting tool for linting JavaScript as well as is the way TypeScript team is moving towards. We discuss how to configure ESLint for TypeScript projects.'
 pubDate: 'Mar 19, 2019'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2019-03-19T13:46:03Z'
+updatedTime: '2023-10-16T00:02:32Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

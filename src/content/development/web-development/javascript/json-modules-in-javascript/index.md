@@ -3,6 +3,8 @@ title: 'JSON Modules in JavaScript'
 description: 'It is now possible to import and export JSON Modules in JavaScript by using import assertations. Let us see how we can do that.'
 pubDate: 'Dec 08, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-12-08T17:33:53Z'
+updatedTime: '2023-10-10T23:39:28Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

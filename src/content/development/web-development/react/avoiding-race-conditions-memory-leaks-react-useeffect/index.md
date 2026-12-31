@@ -3,6 +3,8 @@ title: 'Avoiding race conditions and memory leaks in React useEffect'
 description: 'When making API calls, it is possible to run into race conditions using useEffect. To fix it, we need to cancel all asynchronous tasks in the cleanup function.'
 pubDate: 'Feb 08, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-02-08T13:17:16Z'
+updatedTime: '2023-10-11T03:06:24Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["React"]

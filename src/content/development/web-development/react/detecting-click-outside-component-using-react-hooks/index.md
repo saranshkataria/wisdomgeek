@@ -3,6 +3,8 @@ title: 'Detecting click outside component using React hooks'
 description: 'We will learn about detecting click outside component using react hooks (useRef). This can be useful to close current component when clicked outside it.'
 pubDate: 'Nov 10, 2020'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2020-11-10T16:58:20Z'
+updatedTime: '2023-10-11T03:29:00Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["React"]

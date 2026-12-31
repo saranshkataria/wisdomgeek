@@ -3,6 +3,8 @@ title: 'Skipping small talk to connect with people'
 description: 'Instead of making small talk with people,we should try having meaningful & deep conversations about things that really matter.Here’s how you can do that.'
 pubDate: 'Sep 08, 2016'
 updatedDate: 'Sep 08, 2016'
+pubTime: '2016-09-08T13:34:31Z'
+updatedTime: '2016-09-08T13:34:31Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["People"]

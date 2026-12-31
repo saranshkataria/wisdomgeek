@@ -4,6 +4,8 @@ seoTitle: 'Fixing cookies are blocked for a website with shields down on Brave'
 description: 'I recently switched completely to the Brave browser and have set ad blocking to aggressive mode because ads were still showing on some websites. This however…'
 pubDate: 'Jul 14, 2024'
 updatedDate: 'Aug 17, 2024'
+pubTime: '2024-07-14T18:59:25Z'
+updatedTime: '2024-08-17T17:31:17Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["General"]

@@ -3,6 +3,8 @@ title: 'How to disable Xposed Framework on boot'
 description: 'How to disable Xposed Framework on android stuck on bootloop. If stuck on android loading after installing a new module you can disable the xposed installer'
 pubDate: 'Apr 26, 2015'
 updatedDate: 'Apr 26, 2015'
+pubTime: '2015-04-26T08:52:53Z'
+updatedTime: '2015-04-26T08:52:53Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Android"]

@@ -3,6 +3,8 @@ title: 'Goodbye Tech4every1'
 description: 'Time to pull the plug on Tech4every1. It has been a wonderful journey and just wanted to thank a few people before ending the saga.'
 pubDate: 'Aug 17, 2015'
 updatedDate: 'Aug 17, 2015'
+pubTime: '2015-08-17T15:47:46Z'
+updatedTime: '2015-08-17T15:47:46Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Blogging"]

@@ -3,6 +3,8 @@ title: '5 tips to help you stay fit in a corporate lifestyle'
 description: 'Fitness often takes a back seat when one is working in a corporate and is often neglected.Here are tips to help improve fitness even in sedentary lifestyle'
 pubDate: 'Mar 17, 2016'
 updatedDate: 'Mar 17, 2016'
+pubTime: '2016-03-17T17:27:13Z'
+updatedTime: '2016-03-17T17:27:13Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Fitness","Life Tips","Motivation"]

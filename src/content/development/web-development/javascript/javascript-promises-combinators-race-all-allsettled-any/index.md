@@ -4,6 +4,8 @@ seoTitle: 'JavaScript Promise combinators: race, all, allSettled, any'
 description: 'JavaScript promise combinators like race, all, allSettled and any have been a great addition to the JavaScript specification. Let’s learn about these in detail.'
 pubDate: 'Dec 03, 2019'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2019-12-03T15:11:22Z'
+updatedTime: '2023-10-15T23:40:19Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

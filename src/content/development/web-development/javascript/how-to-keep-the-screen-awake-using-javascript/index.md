@@ -3,6 +3,8 @@ title: 'How to keep the screen awake using JavaScript'
 description: 'Some new features in JavaScript are great to see, and the wake lock API is one of those. It allows us to interact with the host system and can help the…'
 pubDate: 'Mar 05, 2024'
 updatedDate: 'Mar 05, 2024'
+pubTime: '2024-03-06T00:51:32Z'
+updatedTime: '2024-03-06T00:56:51Z'
 heroImage: './hero.webp'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

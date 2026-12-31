@@ -3,6 +3,8 @@ title: 'Getting started with Gulp'
 description: 'Gulp, a javascript task runner, which allows you to automate your build process. In this post, you learn about its 4 API’s and how to get use gulp.'
 pubDate: 'Feb 10, 2016'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2016-02-11T05:00:36Z'
+updatedTime: '2023-10-15T23:43:10Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

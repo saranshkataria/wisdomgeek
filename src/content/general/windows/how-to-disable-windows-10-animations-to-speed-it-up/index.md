@@ -3,6 +3,8 @@ title: 'How to disable Windows 10’s animations to speed it up'
 description: 'Animations look nice but if they slow your system, you really do not want them. You can turn a few of them off to speed up your windows 10 device.'
 pubDate: 'Oct 26, 2015'
 updatedDate: 'Oct 26, 2015'
+pubTime: '2015-10-26T07:04:38Z'
+updatedTime: '2015-10-26T07:04:38Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Windows"]

@@ -3,6 +3,8 @@ title: 'Beating JSON performance using Protocol Buffers'
 description: 'Protocol buffers or Protobuf are a method of serializing data that transferred among services. Let us look at how it is more performant than JSON.'
 pubDate: 'Oct 20, 2020'
 updatedDate: 'Oct 11, 2023'
+pubTime: '2020-10-20T15:33:26Z'
+updatedTime: '2023-10-11T15:33:16Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

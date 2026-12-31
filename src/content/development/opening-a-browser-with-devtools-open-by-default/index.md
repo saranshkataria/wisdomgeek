@@ -3,6 +3,8 @@ title: 'Opening a Browser with DevTools Open by Default'
 description: 'An ease way of opening a browser with DevTools open by default saves a few clicks and small tweaks like this are always helpful.'
 pubDate: 'Oct 10, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-10-11T02:53:24Z'
+updatedTime: '2023-10-11T00:23:31Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Development"]

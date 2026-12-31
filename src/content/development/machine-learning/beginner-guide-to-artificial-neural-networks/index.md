@@ -3,6 +3,8 @@ title: 'A Beginner’s Guide to Artificial Neural Networks'
 description: 'In this article, We would like to talk to you about artificial neural networks. Yes, you read it right. We will try and understand what are artificial neural…'
 pubDate: 'Jun 06, 2020'
 updatedDate: 'Jun 06, 2020'
+pubTime: '2020-06-07T06:32:33Z'
+updatedTime: '2020-06-07T06:32:33Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Machine Learning"]

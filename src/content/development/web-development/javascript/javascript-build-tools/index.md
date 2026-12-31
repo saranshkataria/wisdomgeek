@@ -3,6 +3,8 @@ title: 'Javascript build tools: Why do we need one?'
 description: 'Javascript build tools are becoming a necessity with the development & enhancements in javascript. Here is why you should be using them in your build system'
 pubDate: 'Jul 28, 2016'
 updatedDate: 'Jul 28, 2016'
+pubTime: '2016-07-29T04:47:53Z'
+updatedTime: '2016-07-29T04:47:53Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

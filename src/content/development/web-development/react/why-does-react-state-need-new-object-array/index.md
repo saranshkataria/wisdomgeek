@@ -3,6 +3,8 @@ title: 'Why does React state need a new object/array?'
 description: 'Let us understand why react state needs a new object or array to update the user interface and why it does not work if updated directly.'
 pubDate: 'May 25, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-05-25T15:14:02Z'
+updatedTime: '2023-10-11T01:14:38Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["React"]

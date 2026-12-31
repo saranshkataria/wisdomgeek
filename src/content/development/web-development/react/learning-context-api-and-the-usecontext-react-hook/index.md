@@ -3,6 +3,8 @@ title: 'Learning context API and the useContext React hook'
 description: 'useContext is a hook used to connect context API and react hooks. Let us learn how to use context API and useContext in a react application.'
 pubDate: 'Sep 15, 2020'
 updatedDate: 'Oct 11, 2023'
+pubTime: '2020-09-15T15:16:31Z'
+updatedTime: '2023-10-11T15:40:13Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["React"]

@@ -3,6 +3,8 @@ title: 'How to remove a property from a JavaScript object'
 description: 'There are 2 ways to remove a property from a JavaScript object: delete keyword and object destructuring. Let us see the differences between the two.'
 pubDate: 'Aug 29, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-08-29T20:39:58Z'
+updatedTime: '2023-10-10T23:55:28Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

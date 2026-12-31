@@ -3,6 +3,8 @@ title: 'Machine Learning Misconceptions That Software Developers Have'
 description: 'As artificial intelligence has gained popularity, a lot of machine learning misconceptions have begun to become popular among software developers. Let us bust those in this post.'
 pubDate: 'Sep 09, 2020'
 updatedDate: 'Sep 09, 2020'
+pubTime: '2020-09-09T16:33:13Z'
+updatedTime: '2020-09-09T16:33:13Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Development","Machine Learning"]

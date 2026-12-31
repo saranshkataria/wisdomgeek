@@ -3,6 +3,8 @@ title: 'Motivation Needs Help'
 description: 'People often say that motivation doesn’t last. Well, neither does bathing - that’s why we recommend it daily - Zig Ziglar'
 pubDate: 'Aug 28, 2017'
 updatedDate: 'Aug 28, 2017'
+pubTime: '2017-08-28T15:05:53Z'
+updatedTime: '2017-08-28T15:05:53Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Motivation"]

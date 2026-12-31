@@ -3,6 +3,8 @@ title: 'Why should we not use index as key in React Lists'
 description: 'When working with React, developers often come across the need to render lists of items efficiently. Every item in a list needs to have a key prop assigned to…'
 pubDate: 'Jan 22, 2024'
 updatedDate: 'Jul 14, 2024'
+pubTime: '2024-01-23T03:03:18Z'
+updatedTime: '2024-07-14T18:46:14Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["React"]

@@ -3,6 +3,8 @@ title: 'Use redux-like middleware for useReducer in React'
 description: 'With useReducer becoming a commonly used react hook, we will replicate the concept of middleware for useReducer hook and implement it as a custom react hook.'
 pubDate: 'Jan 14, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-01-14T15:00:46Z'
+updatedTime: '2023-10-11T03:14:45Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["React"]

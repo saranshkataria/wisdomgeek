@@ -3,6 +3,8 @@ title: 'The Beginner Syndrome'
 description: 'We call ourselves impostors starting out but in reality we are just facing beginner syndrome and we can overcome it with persistence and practice.'
 pubDate: 'Jun 24, 2021'
 updatedDate: 'Jun 24, 2021'
+pubTime: '2021-06-24T15:31:11Z'
+updatedTime: '2021-06-24T15:31:12Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Life Tips"]

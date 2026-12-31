@@ -3,6 +3,8 @@ title: 'Understanding the useReducer hook in React'
 description: 'useReducer hook is one of the popular react hooks. Let us learn what reducers are and how to use the useReducer hook in this post.'
 pubDate: 'Sep 01, 2020'
 updatedDate: 'Oct 11, 2023'
+pubTime: '2020-09-01T16:01:44Z'
+updatedTime: '2023-10-11T15:43:05Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["React"]

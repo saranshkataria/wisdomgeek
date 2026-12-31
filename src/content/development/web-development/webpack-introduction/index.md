@@ -3,6 +3,8 @@ title: 'Webpack: An Introduction'
 description: 'Webpack is one of the favorite javascript module bundlers for front end development. An introduction on getting started and a basic configuration for it.'
 pubDate: 'Jan 12, 2017'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2017-01-12T16:09:21Z'
+updatedTime: '2023-10-15T23:45:11Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

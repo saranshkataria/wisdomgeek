@@ -3,6 +3,8 @@ title: 'Getting started with Flask: a Python microframework'
 description: 'Flask is a python framework for writing web applications. Let us see how we can build a web development server and run it using Flask.'
 pubDate: 'Feb 25, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-02-25T14:47:34Z'
+updatedTime: '2023-10-11T02:01:21Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Flask"]

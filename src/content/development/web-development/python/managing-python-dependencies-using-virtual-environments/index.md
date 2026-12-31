@@ -3,6 +3,8 @@ title: 'Managing Python dependencies using Virtual Environments'
 description: 'When we start building a complex Python project we need to start managing dependencies. Let us see how virtual environments can help us do that.'
 pubDate: 'Feb 23, 2021'
 updatedDate: 'Feb 23, 2021'
+pubTime: '2021-02-23T16:55:49Z'
+updatedTime: '2021-02-23T16:55:49Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Python"]

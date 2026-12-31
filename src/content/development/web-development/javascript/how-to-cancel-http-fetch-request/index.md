@@ -3,6 +3,8 @@ title: 'How to cancel an HTTP fetch request'
 description: 'It has never been easier to cancel an HTTP fetch request. The AbortController API allows us to programmatically abort a request when needed.'
 pubDate: 'Jan 19, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-01-19T16:07:49Z'
+updatedTime: '2023-10-11T03:12:38Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

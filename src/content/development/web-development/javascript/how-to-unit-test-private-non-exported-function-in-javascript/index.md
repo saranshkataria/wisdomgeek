@@ -3,6 +3,8 @@ title: 'How to unit-test a private (non-exported) function in JavaScript'
 description: 'Writing unit-tests for a private function that is not exported from a module in JavaScript. Let us see how it can be done without refactoring.'
 pubDate: 'Nov 19, 2020'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2020-11-19T15:10:38Z'
+updatedTime: '2023-10-11T03:28:00Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

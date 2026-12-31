@@ -3,6 +3,8 @@ title: 'Overcoming Procrastination and The Akrasia Effect'
 description: 'Procrastination is not a curse or a flaw in our character. It’s a choice which our mind tricks us into. Let us overcome it together.'
 pubDate: 'Sep 22, 2020'
 updatedDate: 'Sep 22, 2020'
+pubTime: '2020-09-22T16:08:42Z'
+updatedTime: '2020-09-22T16:08:42Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Productivity"]
