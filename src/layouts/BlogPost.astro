@@ -430,7 +430,7 @@ const searchThumbnail =
         {heroImage ? (
           <div class="hero-card-image-wrapper">
             <div class="hero-card-image">
-              <Image width={920} height={518} src={heroImage} alt="" data-pagefind-meta={searchThumbnail && `image:${searchThumbnail.src}`} />
+              <Image width={920} height={518} src={heroImage} alt={title} priority data-pagefind-meta={searchThumbnail && `image:${searchThumbnail.src}`} />
               <div class="hero-overlay">
                 <h1 data-pagefind-meta="title">{title}</h1>
                 <div class="share-row" data-pagefind-ignore="all">
@@ -478,7 +478,7 @@ const searchThumbnail =
             <span class="meta-sep">|</span>
             <span class="meta-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-              <a href="/author/saranshkataria">{displayAuthor}</a>
+              <a href="/author/saranshkataria/">{displayAuthor}</a>
             </span>
             {categories && categories.length > 0 && (
               <a href={categoryHref(categoryToSlug(categories[0]))} class="category-badge" style="color: var(--pill-text); text-decoration: none;">

@@ -146,8 +146,9 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
-      // The search page is noindex
-      filter: (page) => new URL(page).pathname !== "/search/",
+      // The home page, pages, posts and categories. Tag, author and further list
+      // pages only repeat posts, and the search page is noindex
+      filter: (page) => !/^\/(?:search|tag|author)\/|\/page\/\d+\/$/.test(new URL(page).pathname),
       serialize(item) {
         // Extract path from full URL
         const url = new URL(item.url);

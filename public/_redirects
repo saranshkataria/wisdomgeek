@@ -205,6 +205,66 @@
 /windows/install-hyper-v-and-haxm-on-the-same-machine /general/windows/install-hyper-v-and-haxm-on-the-same-machine/ 301
 /windows/install-hyper-v-and-haxm-on-the-same-machine/ /general/windows/install-hyper-v-and-haxm-on-the-same-machine/ 301
 
+# Short category addresses, which WordPress also answered to
+/algorithms-and-data-structures /development/algorithms-and-data-structures/ 301
+/algorithms-and-data-structures/ /development/algorithms-and-data-structures/ 301
+/android-development /development/android-development/ 301
+/android-development/ /development/android-development/ 301
+/android /general/android/ 301
+/android/ /general/android/ 301
+/aws /development/aws/ 301
+/aws/ /development/aws/ 301
+/data-science /development/data-science/ 301
+/data-science/ /development/data-science/ 301
+/email /general/email/ 301
+/email/ /general/email/ 301
+/facebook /general/facebook/ 301
+/facebook/ /general/facebook/ 301
+/fitness /self-help/fitness/ 301
+/fitness/ /self-help/fitness/ 301
+/flask /development/web-development/flask/ 301
+/flask/ /development/web-development/flask/ 301
+/game-review /general/game-review/ 301
+/game-review/ /general/game-review/ 301
+/graphql /development/web-development/graphql/ 301
+/graphql/ /development/web-development/graphql/ 301
+/hackathons /development/hackathons/ 301
+/hackathons/ /development/hackathons/ 301
+/internet /general/internet/ 301
+/internet/ /general/internet/ 301
+/javascript /development/web-development/javascript/ 301
+/javascript/ /development/web-development/javascript/ 301
+/life-tips /self-help/life-tips/ 301
+/life-tips/ /self-help/life-tips/ 301
+/machine-learning /development/machine-learning/ 301
+/machine-learning/ /development/machine-learning/ 301
+/motivation /self-help/motivation/ 301
+/motivation/ /self-help/motivation/ 301
+/people /self-help/people/ 301
+/people/ /self-help/people/ 301
+/privacy /general/privacy/ 301
+/privacy/ /general/privacy/ 301
+/productivity /self-help/productivity/ 301
+/productivity/ /self-help/productivity/ 301
+/programming /development/programming/ 301
+/programming/ /development/programming/ 301
+/python /development/web-development/python/ 301
+/python/ /development/web-development/python/ 301
+/react /development/web-development/react/ 301
+/react/ /development/web-development/react/ 301
+/software-architecture /development/software-architecture/ 301
+/software-architecture/ /development/software-architecture/ 301
+/twitter /general/twitter/ 301
+/twitter/ /general/twitter/ 301
+/typescript /development/web-development/typescript/ 301
+/typescript/ /development/web-development/typescript/ 301
+/vs-code /development/vs-code/ 301
+/vs-code/ /development/vs-code/ 301
+/web-development /development/web-development/ 301
+/web-development/ /development/web-development/ 301
+/windows /general/windows/ 301
+/windows/ /general/windows/ 301
+
 # Image pages: WordPress gave every image its own. These are the Doom gallery's; for the
 # rest there is a pattern below
 /bljejhp /general/game-review/doom-4-2016/ 301
