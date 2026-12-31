@@ -4,6 +4,7 @@ import type { CollectionEntry } from "astro:content";
 import AuthorBio from "../components/AuthorBio.astro";
 import BaseHead from "../components/BaseHead.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
+import CategoryPills from "../components/CategoryPills.astro";
 import Footer from "../components/Footer.astro";
 import FormattedDate from "../components/FormattedDate.astro";
 import Header from "../components/Header.astro";
@@ -29,6 +30,7 @@ const {
   heroImage,
   author,
   categories,
+  categoryPaths,
   categoryHierarchy,
   tags,
   prevPost,
@@ -41,22 +43,12 @@ const authorData = authors.find((a) => a.name === displayAuthor);
 
 // Category levels of the post's URL, e.g. development/web-development/javascript
 const urlCategorySlugs = Astro.url.pathname.split("/").filter(Boolean).slice(0, -1);
-const hierarchySlugs = (categoryHierarchy ?? []).map(categoryToSlug);
 
 // Name from categories (WordPress's names) first, then categoryHierarchy for parent levels
 const categoryName = (slug: string) =>
   [...(categories ?? []), ...(categoryHierarchy ?? [])].find(
     (name) => categoryToSlug(name) === slug,
   ) ?? slugToTitle(slug);
-
-// Nested category archive, e.g. /development/web-development/javascript/
-const categoryHref = (slug: string) => {
-  for (const slugs of [urlCategorySlugs, hierarchySlugs]) {
-    const index = slugs.indexOf(slug);
-    if (index !== -1) return `/${slugs.slice(0, index + 1).join("/")}/`;
-  }
-  return `/${slug}/`;
-};
 
 const breadcrumbs = [
   ...urlCategorySlugs.map((slug, index) => ({
@@ -240,21 +232,7 @@ const searchThumbnail =
         margin: 0 0.15em;
         color: rgb(var(--gray-light));
       }
-      .category-badge {
-        display: inline-block;
-        padding: 0.35em 1em;
-        background: var(--surface);
-        border: none;
-        border-radius: 999px;
-        font-size: 0.85rem;
-        font-weight: 700;
-        margin-left: auto;
-        transition: background 0.15s;
-        box-shadow: 0 1px 4px rgba(0,0,0,0.08);
-      }
-      .category-badge:hover {
-        background: var(--pill-hover);
-      }
+      .post-categories { margin-left: auto; }
       .last-updated-on { font-style: italic; }
 
       /* ── Prose ── */
@@ -409,7 +387,7 @@ const searchThumbnail =
           padding: 1em 1em 1.75em;
         }
         .share-btn svg { width: 20px; height: 20px; }
-        .category-badge { margin-left: 0; }
+        .post-categories { margin-left: 0; }
         /* The meta row wraps on phones, where a separator would start a line */
         .meta-sep { display: none; }
       }
@@ -481,11 +459,7 @@ const searchThumbnail =
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
               <a href="/author/saranshkataria/">{displayAuthor}</a>
             </span>
-            {categories && categories.length > 0 && (
-              <a href={categoryHref(categoryToSlug(categories[0]))} class="category-badge" style="color: var(--pill-text); text-decoration: none;">
-                {categories[0]}
-              </a>
-            )}
+            <CategoryPills categories={categories} paths={categoryPaths} class="post-categories" />
           </div>
         </div>
         </div>
