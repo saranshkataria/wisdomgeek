@@ -10,7 +10,6 @@ import {
 	getArchiveTitle,
 	getCategoryArchives,
 	getCategoryNames,
-	getFlatCategoryPaths,
 	paginate,
 } from '../lib/utils';
 
@@ -21,7 +20,7 @@ export const getStaticPaths = (async () => {
 	const categoryNames = getCategoryNames(posts);
 
 	// /<category path>/ and /<category path>/page/<n>/, as on the live site
-	const archivePages = [...getCategoryArchives(posts)].flatMap(([categoryPath, archivePosts]) =>
+	return [...getCategoryArchives(posts)].flatMap(([categoryPath, archivePosts]) =>
 		paginate(archivePosts, `/${categoryPath}/`).map((page) => ({
 			params: {
 				category: page.currentPage === 1 ? categoryPath : `${categoryPath}/page/${page.currentPage}`,
@@ -32,25 +31,11 @@ export const getStaticPaths = (async () => {
 			},
 		})),
 	);
-
-	// Flat URLs such as /javascript/ duplicate a category archive (here
-	// /development/web-development/javascript/). They render that archive, so
-	// their canonical URL is the archive's.
-	const flatPages = [...getFlatCategoryPaths(posts)].map(([slug, categoryPath]) => ({
-		params: { category: slug },
-		props: { rewrite: `/${categoryPath}/` },
-	}));
-
-	return [...archivePages, ...flatPages];
 }) satisfies GetStaticPaths;
 
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
-const props = Astro.props;
-if ('rewrite' in props) {
-	return Astro.rewrite(props.rewrite);
-}
-const { categoryName, page } = props;
+const { categoryName, page } = Astro.props;
 const title = getArchiveTitle(categoryName, page.currentPage);
 const description = `All blog posts categorized under ${categoryName}`;
 ---

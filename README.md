@@ -35,7 +35,10 @@ Frontmatter fields:
 - `heroImage`: optional; image path relative to the post's folder.
 - `author`: optional; matched by name against `src/config/authors.json`. Defaults to Saransh Kataria (`SITE_AUTHOR`).
 - `categories`: optional; the post's category names.
-- `categoryHierarchy`: optional; the post's category path, top level first. Category archive pages are built from it.
+- `categoryPaths`: optional; the address of each category in `categories`, in the same order. Category pages are built from it, and category links use it.
+- `categoryHierarchy`: optional; the name of the post's deepest category, after those of the categories above it.
+
+Mark paid or affiliate links for search engines. That takes HTML, as Markdown links have no `rel`: `<a href="…" rel="sponsored nofollow">text</a>`. The import does this for Amazon affiliate links.
 
 A blockquote that links to a tweet (`https://x.com/<user>/status/<id>`, or the same on `twitter.com`) is shown as a tweet card, with its last paragraph as the author line. This is only CSS (`src/styles/global.css`): the text comes from the post, and nothing is loaded from X.
 
@@ -59,7 +62,7 @@ yarn build && yarn preview
 The site runs on [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/) as static files, without any Worker code. Cloudflare builds and deploys it from GitHub on every push to `main`, with `yarn build` as the build command and `npx wrangler deploy` as the deploy command (both set in the Cloudflare dashboard).
 
 - `wrangler.jsonc` has the Worker's name, which must match the one in the dashboard, and the folder to serve. It lists no domain yet, so deploys only reach the test address, `wisdomgeek.<account>.workers.dev`, while www.wisdomgeek.com stays on WordPress.
-- `public/_redirects` sends WordPress addresses to their new ones: feeds, AMP pages, older post addresses and former author pages. Add a line there when a page moves. Redirects win over pages, so the old address must no longer be a page.
+- `public/_redirects` sends WordPress addresses to their new ones: feeds, AMP pages, short category addresses, older post addresses and former author pages. Add a line there when a page moves. Redirects win over pages, so the old address must no longer be a page.
 - `public/_headers` lets browsers keep fonts and hashed files, and keeps the test address out of search results.
 - `packageManager` in `package.json` makes Cloudflare use Yarn 1. Its default, Yarn 4, can't use this lockfile.
 
@@ -74,7 +77,7 @@ yarn build && npx wrangler dev
 ## Project structure
 
 ```text
-├── astro.config.mjs        # site URL; MDX and sitemap integrations (the sitemap index is also copied to WordPress's /sitemap.xml and /sitemap_index.xml); code block highlighting, top bar and labels
+├── astro.config.mjs        # site URL; MDX and sitemap integrations (the sitemap leaves out tag, author and further list pages; its index is also copied to WordPress's /sitemap.xml and /sitemap_index.xml); code block highlighting, top bar and labels
 ├── public/                 # static files served as-is: favicon, fonts, robots.txt; Cloudflare's _redirects and _headers (see Deployment)
 ├── wrangler.jsonc          # Cloudflare Workers settings (see Deployment)
 ├── scripts/
@@ -103,7 +106,7 @@ Routes in `src/pages/`:
 | `index.astro`                 | `/`                       | Home: carousel and latest posts                           |
 | `page/[page].astro`           | `/page/<n>/`              | Home pagination                                           |
 | `[...slug].astro`             | `/<path>/<slug>/`         | Posts                                                     |
-| `[...category].astro`         | `/<category path>/`       | Category archives, for every level of `categoryHierarchy` |
+| `[...category].astro`         | `/<category path>/`       | Category archives, for every level of `categoryPaths` |
 | `author/saranshkataria.astro` | `/author/saranshkataria/` | Author page with Saransh's posts                          |
 | `about.astro`                 | `/about/`                 | About                                                     |
 | `contact.astro`               | `/contact/`               | Contact                                                   |

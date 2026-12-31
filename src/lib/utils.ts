@@ -128,22 +128,6 @@ export function getCategoryArchives(posts: Post[]): Map<string, Post[]> {
 	return archives;
 }
 
-// Flat category URLs that cards link to (categoryToSlug of a category name, e.g.
-// "javascript"), mapped to the archive path of that category. Top-level
-// categories such as "featured" are archives themselves and are left out.
-export function getFlatCategoryPaths(posts: Post[]): Map<string, string> {
-	const archives = getCategoryArchives(posts);
-	const flatPaths = new Map<string, string>();
-	for (const post of posts) {
-		const { categories = [], categoryPaths = [] } = post.data;
-		categories.forEach((name, i) => {
-			const slug = categoryToSlug(name);
-			if (categoryPaths[i] && !archives.has(slug)) flatPaths.set(slug, categoryPaths[i]);
-		});
-	}
-	return flatPaths;
-}
-
 // Posts of every tag archive by tag slug, in the order of `posts`
 export function getTagArchives(posts: Post[]): Map<string, { name: string; posts: Post[] }> {
 	const archives = new Map<string, { name: string; posts: Post[] }>();

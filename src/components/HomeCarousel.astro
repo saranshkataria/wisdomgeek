@@ -1,7 +1,6 @@
 ---
 import { Image } from 'astro:assets';
 import FormattedDate from './FormattedDate.astro';
-import { categoryToSlug } from '../lib/utils';
 import { SITE_AUTHOR } from '../consts';
 import authors from '../config/authors.json';
 
@@ -47,7 +46,7 @@ const slides = posts.slice(0, 4);
 								<a href={`/${post.id}/`} class="carousel-card-link" aria-label={post.data.title}>
 									{post.data.heroImage ? (
 										<div class="carousel-card-image">
-											<Image width={1280} height={620} src={post.data.heroImage} alt="" />
+											<Image width={1280} height={620} src={post.data.heroImage} alt="" priority={i === 0} />
 											<div class="carousel-card-overlay">
 												<h2>{post.data.title}</h2>
 											</div>
@@ -76,9 +75,9 @@ const slides = posts.slice(0, 4);
 											</svg>
 											<FormattedDate date={post.data.pubDate} />
 										</span>
-										{post.data.categories && post.data.categories.length > 0 && (
+										{post.data.categories?.[0] && post.data.categoryPaths?.[0] && (
 											<a
-												href={`/${categoryToSlug(post.data.categories[0])}/`}
+												href={`/${post.data.categoryPaths[0]}/`}
 												class="carousel-category"
 											>
 												{post.data.categories[0]}

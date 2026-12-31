@@ -21,7 +21,7 @@ Payments would probably be built into it at some point in the future I would ima
 
 ## Getting started
 
-You’ll need NFC tags to get started. There is no Chrome dev tools support to emulate NFC yet. You can get the NFC tag [stickers](https://amzn.to/3CrJPms) from Amazon. You will also need an Android device that supports NFC. The next one is easy: Chrome v86+.
+You’ll need NFC tags to get started. There is no Chrome dev tools support to emulate NFC yet. You can get the NFC tag <a href="https://amzn.to/3CrJPms" rel="sponsored nofollow">stickers</a> from Amazon. You will also need an Android device that supports NFC. The next one is easy: Chrome v86+.
 
 ## Writing to a tag
 

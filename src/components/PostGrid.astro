@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import FormattedDate from './FormattedDate.astro';
-import { categoryToSlug, decodeHtmlEntities, getExcerpt } from '../lib/utils';
+import { decodeHtmlEntities, getExcerpt } from '../lib/utils';
 import { SITE_AUTHOR } from '../consts';
 import authors from '../config/authors.json';
 
@@ -49,8 +49,8 @@ const { posts } = Astro.props;
 								<FormattedDate date={post.data.pubDate} />
 							</p>
 							{excerpt && <p class="post-card-description">{excerpt}</p>}
-							{post.data.categories && post.data.categories.length > 0 && (
-								<a href={`/${categoryToSlug(post.data.categories[0])}/`} class="post-card-category">
+							{post.data.categories?.[0] && post.data.categoryPaths?.[0] && (
+								<a href={`/${post.data.categoryPaths[0]}/`} class="post-card-category">
 									{post.data.categories[0]}
 								</a>
 							)}
