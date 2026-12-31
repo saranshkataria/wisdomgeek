@@ -1,6 +1,6 @@
 ---
 title: 'Detecting click outside component using React hooks'
-description: 'If you have tried developing your own dropdown, modal, or popover in React, you would have come across this.'
+description: 'We will learn about detecting click outside component using react hooks (useRef). This can be useful to close current component when clicked outside it.'
 pubDate: 'Nov 10, 2020'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpg'

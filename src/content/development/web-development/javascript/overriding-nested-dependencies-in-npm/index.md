@@ -1,6 +1,6 @@
 ---
 title: 'Overriding nested dependencies in NPM'
-description: 'Whenever we install a particular package, it is common to come across a problem with a dependency’s dependency.'
+description: 'Whenever we install a particular package, it is common to come across a problem with a dependency’s dependency. With the release of npm 8.3…'
 pubDate: 'Jan 18, 2022'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpeg'

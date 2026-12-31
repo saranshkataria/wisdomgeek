@@ -1,6 +1,6 @@
 ---
 title: 'How to easily build good habits: 4 tips backed by research'
-description: 'The best way to move forward towards achieving our dreams is to commit to them. And habits are the compound interest of self-improvement.'
+description: 'How to build good habits and make them stick? We need some assistance from researchers since we are bad at it. Let us dive deeper and learn from an expert.'
 pubDate: 'Feb 04, 2021'
 updatedDate: 'Feb 04, 2021'
 heroImage: './hero.jpg'

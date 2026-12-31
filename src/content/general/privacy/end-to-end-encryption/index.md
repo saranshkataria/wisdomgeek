@@ -1,6 +1,6 @@
 ---
 title: 'What is end to end encryption?'
-description: 'With the recent roll out of end to end encryption by Whatsapp, the largest messaging service, everyone has been talking about it.'
+description: 'End to end encryption is a form of encryption wherein only people who are communicating have keys to decrypt the messages.'
 pubDate: 'Apr 07, 2016'
 updatedDate: 'Apr 07, 2016'
 heroImage: './hero.jpeg'

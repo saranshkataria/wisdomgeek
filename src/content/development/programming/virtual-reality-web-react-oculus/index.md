@@ -1,6 +1,7 @@
 ---
 title: 'Virtual Reality comes closer to the Web with React VR'
-description: 'At Oculus Connect 3, Oculus, the virtual reality giant, announced that they are working on something pretty awesome regarding virtual reality!'
+seoTitle: 'Virtual Reality comes closer to the Web with Oculus - Find more here!'
+description: 'How can I use Javascript to make Virtual Reality on my browser? Oculus just announced ReactJS, their answer for Web VR, a great step by Facebook.'
 pubDate: 'Jan 03, 2017'
 updatedDate: 'Jan 03, 2017'
 heroImage: './hero.jpg'

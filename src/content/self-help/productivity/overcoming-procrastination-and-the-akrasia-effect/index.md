@@ -1,6 +1,6 @@
 ---
 title: 'Overcoming Procrastination and The Akrasia Effect'
-description: 'We all know what we should be doing right now. But we don’t want to! That is procrastination in a nutshell. Everything will be fine. I’ll finish it tomorrow.'
+description: 'Procrastination is not a curse or a flaw in our character. It’s a choice which our mind tricks us into. Let us overcome it together.'
 pubDate: 'Sep 22, 2020'
 updatedDate: 'Sep 22, 2020'
 heroImage: './hero.jpg'

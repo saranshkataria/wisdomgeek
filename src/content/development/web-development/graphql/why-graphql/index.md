@@ -1,6 +1,6 @@
 ---
 title: 'Why GraphQL?'
-description: 'Developing APIs for the web has never been an easy task for developers. REST has been the defacto standard for designing web APIs for the last decade.'
+description: 'GraphQL has evolved over the years as a replacement for REST, but what makes it different? Why GraphQL? What are the advantages/disadvantages?'
 pubDate: 'Jun 02, 2020'
 updatedDate: 'Jun 02, 2020'
 heroImage: './hero.png'

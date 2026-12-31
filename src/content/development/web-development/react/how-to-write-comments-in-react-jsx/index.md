@@ -1,6 +1,6 @@
 ---
 title: 'How to write comments in React (JSX)?'
-description: 'I was recently trying to comment out some logic inside my JSX to add context about what a potentially complex logic.'
+description: 'I was recently trying to comment out some logic inside my JSX to add context about what a potentially complex logic. I then realized that comments in JSX are…'
 pubDate: 'Oct 15, 2022'
 updatedDate: 'Oct 25, 2023'
 heroImage: './hero.png'

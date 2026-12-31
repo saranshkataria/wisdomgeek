@@ -1,6 +1,6 @@
 ---
 title: 'Visual Studio Code Snippets: Boost productivity with shortcuts'
-description: 'As developers, we always want to be more productive. And who does not like to write more code using a lesser number of keystrokes?'
+description: 'Visual Studio Code snippets allow us to use keyboard shortcuts to paste commonly used code as well as make it dynamic using various transforms.'
 pubDate: 'Feb 11, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpg'

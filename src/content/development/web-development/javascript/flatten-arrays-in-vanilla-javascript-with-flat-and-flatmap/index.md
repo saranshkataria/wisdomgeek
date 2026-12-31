@@ -1,6 +1,6 @@
 ---
 title: 'Flatten Arrays in Vanilla JavaScript with flat() and flatMap()'
-description: 'ES2019 introduced two methods on the array prototype that would make life so much simpler for developers.'
+description: 'ES2019 introduced two methods on the array prototype that would make life so much simpler for developers. These are flat() and flatmap() which help in flattening arrays.'
 pubDate: 'Jan 05, 2022'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpeg'

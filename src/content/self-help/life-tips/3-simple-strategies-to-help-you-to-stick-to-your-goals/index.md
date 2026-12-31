@@ -1,6 +1,6 @@
 ---
 title: '3 Simple strategies to help you to stick to your goals'
-description: 'Whenever we start thinking of making fresh starts, we tend to prepare a list of short-term goals that we want to achieve.'
+description: 'Setting goals is relativley easier than knowing how to stick to your goals. This post talks about 3 starategies that help you stick to your goals so that you can reach them.'
 pubDate: 'Dec 18, 2018'
 updatedDate: 'Dec 18, 2018'
 heroImage: './hero.jpg'

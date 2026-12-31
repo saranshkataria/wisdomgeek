@@ -22,6 +22,7 @@ type Props = CollectionEntry<"blog">["data"] & {
 
 const {
   title,
+  seoTitle,
   description,
   pubDate,
   updatedDate,
@@ -83,6 +84,7 @@ const searchThumbnail =
   <head>
     <BaseHead
       title={title}
+      seoTitle={seoTitle}
       description={description}
       image={heroImage}
       article={true}

@@ -1,6 +1,6 @@
 ---
 title: 'Hackulture: A new beginning'
-description: 'There are times when you have an idea and you go crazy thinking about it, you wish to implement it but you have no clue on how to proceed.'
+description: 'Hackulture, a community that aims to build an ecosystem around hackathons which thrives to implement ideas. The aim is to promote hackathons across India'
 pubDate: 'Jun 21, 2015'
 updatedDate: 'Jun 21, 2015'
 heroImage: ''

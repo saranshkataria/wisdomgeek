@@ -1,6 +1,6 @@
 ---
 title: 'GraphQL Basics: Types, Queries, Mutations, and Schema'
-description: 'Once you get a grasp of what GraphQL is, and why it is important, you also realize that it is a different design process.'
+description: 'Before diving into GraphQL, we need to know about the GraphQL basics: types, queries, mutations, and schema. Let us get an understanding of these.'
 pubDate: 'Jul 15, 2020'
 updatedDate: 'Oct 11, 2023'
 heroImage: './hero.jpg'

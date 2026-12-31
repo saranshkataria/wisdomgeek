@@ -1,6 +1,6 @@
 ---
 title: 'Writing conditionals in CSS: when/else'
-description: 'CSS already has had conditionals in the form of @media queries or @support queries to selectively apply styling to the document.'
+description: 'There is a new proposal called when/else in CSS that allows us to apply styling selectively to the document. Let us explore how we can write these conditionals'
 pubDate: 'Nov 24, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpeg'

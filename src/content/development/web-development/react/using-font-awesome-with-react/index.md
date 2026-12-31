@@ -1,6 +1,6 @@
 ---
 title: 'Using Font Awesome with React'
-description: 'Font Awesome is a great resource to use various types of icons in your project including well-known social media icons and a lot more.'
+description: 'Using font awesome with react, we can add a variety of icons to our project very quickly. Let us take a look at how to import them.'
 pubDate: 'Oct 22, 2022'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.webp'

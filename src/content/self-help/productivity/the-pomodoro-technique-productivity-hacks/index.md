@@ -1,6 +1,6 @@
 ---
 title: 'The Pomodoro Technique: Productivity hacks'
-description: 'The irony of time management productivity tips is that the people who need them the most do not realize that they do.'
+description: 'The Pomodoro Technique is a great way to effectively manage time. Let us see how it works and why it helps boost productivity.'
 pubDate: 'Jul 21, 2021'
 updatedDate: 'Jul 21, 2021'
 heroImage: './hero.jpg'

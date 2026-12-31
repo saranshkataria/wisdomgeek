@@ -1,6 +1,6 @@
 ---
 title: 'How to disable Xposed Framework on boot'
-description: 'I recently installed an Xposed module on my One Plus One running Lollipop only to figure out that it went into a bootloop.'
+description: 'How to disable Xposed Framework on android stuck on bootloop. If stuck on android loading after installing a new module you can disable the xposed installer'
 pubDate: 'Apr 26, 2015'
 updatedDate: 'Apr 26, 2015'
 heroImage: './hero.png'

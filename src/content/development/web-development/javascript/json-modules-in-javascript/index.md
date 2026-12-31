@@ -1,6 +1,6 @@
 ---
 title: 'JSON Modules in JavaScript'
-description: 'ES Modules were introduced in ES2015. The import and export keywords by default are only applicable to JavaScript code.'
+description: 'It is now possible to import and export JSON Modules in JavaScript by using import assertations. Let us see how we can do that.'
 pubDate: 'Dec 08, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

@@ -1,6 +1,6 @@
 ---
 title: 'Installing Intel-based packages using Homebrew on the M1 Mac'
-description: 'I recently got the new Apple Silicon Mac (aka the M1 mac), which means having to deal with the pain points of buying the first generation of something product.'
+description: 'Installing Intel-based packages using Homebrew on the M1 mac is not straightforward. You need to install brew for both the architectures.'
 pubDate: 'Mar 03, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpg'

@@ -1,6 +1,6 @@
 ---
 title: 'Beating JSON performance using Protocol Buffers'
-description: 'Protocol buffers or Protobuf, is a binary format that was created by Google to serialize structured data that is transferred among services.'
+description: 'Protocol buffers or Protobuf are a method of serializing data that transferred among services. Let us look at how it is more performant than JSON.'
 pubDate: 'Oct 20, 2020'
 updatedDate: 'Oct 11, 2023'
 heroImage: './hero.png'

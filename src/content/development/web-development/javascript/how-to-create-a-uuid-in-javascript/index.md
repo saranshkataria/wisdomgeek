@@ -1,6 +1,6 @@
 ---
 title: 'How to create a UUID in JavaScript'
-description: 'Creating a globally unique identifier has always been a necessity in all programming languages and for some reason, JavaScript never had a way of doing it in…'
+description: 'There is a new crypto API to create a UUID in JavaScript. Let us see how to use it to generate globally unique identifiers in JavaScript.'
 pubDate: 'Sep 30, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

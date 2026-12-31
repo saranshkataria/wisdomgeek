@@ -1,6 +1,6 @@
 ---
 title: 'Introduction to CSS Grid'
-description: 'Building advanced layout designs using CSS is a troublesome process. Anyone who has ever worked on CSS has faced this challenge.'
+description: 'CSS Grid is a layout technique that has been derived from the need to create complex layouts, which change dynamically as the screen size changes. It allows developers to control item flow in two dimensions.'
 pubDate: 'Dec 11, 2017'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.jpg'

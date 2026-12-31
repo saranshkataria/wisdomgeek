@@ -1,6 +1,6 @@
 ---
 title: 'Measuring JavaScript execution time'
-description: 'When it comes to performance of applications, measuring performance becomes important. For anything to be optimized, it must be measured first, optimized, and…'
+description: 'Measuring JavaScript execution time is important to improve the performance of an application. Let us see how it can be done.'
 pubDate: 'Jul 01, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpg'

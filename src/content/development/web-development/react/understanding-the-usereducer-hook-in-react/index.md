@@ -1,6 +1,6 @@
 ---
 title: 'Understanding the useReducer hook in React'
-description: 'Building upon our React hooks introduction from our previous post on understanding React hooks (useState and useEffect), we will look at the useReducer hook in…'
+description: 'useReducer hook is one of the popular react hooks. Let us learn what reducers are and how to use the useReducer hook in this post.'
 pubDate: 'Sep 01, 2020'
 updatedDate: 'Oct 11, 2023'
 heroImage: './hero.png'

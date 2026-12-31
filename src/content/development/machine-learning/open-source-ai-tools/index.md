@@ -1,6 +1,6 @@
 ---
 title: 'Open-Source AI Tools'
-description: 'In this article, we will go through some of the most commonly used open-source AI tools available in the market. This is not an exhaustive list.'
+description: 'Want to start your ML journey but do not know the right tools? Here are some of the most commonly used open-source AI tools. Read this article to know more.'
 pubDate: 'Dec 22, 2020'
 updatedDate: 'Dec 22, 2020'
 heroImage: './hero.jpg'

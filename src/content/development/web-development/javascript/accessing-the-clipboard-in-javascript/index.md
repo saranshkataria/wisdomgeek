@@ -1,6 +1,6 @@
 ---
 title: 'Accessing the clipboard in JavaScript'
-description: 'Developers are probably the laziest people on the planet. And of all the things, copy-paste is our favorite keyboard shortcut.'
+description: 'Copying content of the clipboard is now possible using an asynchronous version of the clipboard API in JavaScript.'
 pubDate: 'Sep 08, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

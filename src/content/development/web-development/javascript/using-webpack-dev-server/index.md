@@ -1,6 +1,6 @@
 ---
 title: 'Using Webpack Dev Server'
-description: 'If you have been doing front-end development recently, the chances are that you would have heard about Webpack multiple times.'
+description: 'Webpack dev server is a node server with additional functionalities. This post gives a brief overview of a basic setup of using it for front end development'
 pubDate: 'Jul 04, 2017'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.jpg'

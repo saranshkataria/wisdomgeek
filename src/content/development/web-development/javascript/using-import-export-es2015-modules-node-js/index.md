@@ -1,6 +1,6 @@
 ---
 title: 'Using Babel to import/export ES2015 modules in Node.js'
-description: 'Using “require” statements (commonJS syntax) in your server side code while writing “import” and “export” statements (ES2015 syntax) for your front end makes…'
+description: 'Currently, you cannot import/export ES2015 modules in Node.js directly, so you need to use Babel to transpile your code in order to do so.'
 pubDate: 'Aug 15, 2017'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.png'

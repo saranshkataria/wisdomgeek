@@ -1,6 +1,6 @@
 ---
 title: '5 tips to help you stay fit in a corporate lifestyle'
-description: 'Do you feel that every day of your corporate life turns out to be a misery? At the end of the day, when you get to bed, you feel terrible about your life…'
+description: 'Fitness often takes a back seat when one is working in a corporate and is often neglected.Here are tips to help improve fitness even in sedentary lifestyle'
 pubDate: 'Mar 17, 2016'
 updatedDate: 'Mar 17, 2016'
 heroImage: './hero.jpg'

@@ -1,6 +1,6 @@
 ---
 title: 'Using utility types for transforming TypeScript types'
-description: 'TypeScript provides some built-in utility types that help facilitate transformations of types from one form to another. These utilities are available globally.'
+description: 'TypeScript provides some built-in utility types that help facilitate transformations of types from one form to another. Let us learn more about them.'
 pubDate: 'May 20, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpg'

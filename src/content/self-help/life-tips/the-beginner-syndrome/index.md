@@ -1,6 +1,6 @@
 ---
 title: 'The Beginner Syndrome'
-description: 'Someone recently reached out to me and asked how am I able to write consistently. Her exact words were: “how do you even begin to write if you don’t mind me…'
+description: 'We call ourselves impostors starting out but in reality we are just facing beginner syndrome and we can overcome it with persistence and practice.'
 pubDate: 'Jun 24, 2021'
 updatedDate: 'Jun 24, 2021'
 heroImage: './hero.jpg'

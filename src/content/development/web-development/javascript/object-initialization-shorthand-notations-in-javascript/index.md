@@ -1,6 +1,6 @@
 ---
 title: 'Object initialization shorthand notations in JavaScript'
-description: 'I was recently working on a project in which I was trying to use a shorthand notation for destructuring assignment of a variable.'
+description: 'Javascript now has 3 new object initialization shorthands that allow us to initialize objects in a concise manner.'
 pubDate: 'Feb 02, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

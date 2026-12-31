@@ -1,6 +1,6 @@
 ---
 title: 'Motivation Needs Help'
-description: '“Not today, I will do it tomorrow.” Sounds familiar? More often than not, we all find ourselves stuck in this situation.'
+description: 'People often say that motivation doesn’t last. Well, neither does bathing - that’s why we recommend it daily - Zig Ziglar'
 pubDate: 'Aug 28, 2017'
 updatedDate: 'Aug 28, 2017'
 heroImage: './hero.jpg'

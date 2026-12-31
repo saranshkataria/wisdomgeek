@@ -1,6 +1,6 @@
 ---
 title: 'How to format a Number as Currency using ES2015'
-description: 'The process to format a number as currency can be a tedious task. It feels like a small task, but the number of lines and the edge cases can keep on increasing…'
+description: 'The process to format a number as currency can be a tedious task. It can be achieved easily using the new itnernationalization API available in ES2015.'
 pubDate: 'Mar 04, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpg'

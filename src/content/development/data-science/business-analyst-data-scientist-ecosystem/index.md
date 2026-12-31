@@ -1,6 +1,6 @@
 ---
 title: 'Business Analyst/Data Scientist Ecosystem – My 2 Cents'
-description: 'Confused between business analyst or data scientist? Does a business analyst build machine learning models? How much should a data scientist know?'
+description: 'Confused between business analyst or data scientist? Does a business analyst build machine learning models? How much should a data scientist know? In this article, we try to find the answer and end this mystery.'
 pubDate: 'May 25, 2020'
 updatedDate: 'May 25, 2020'
 heroImage: './hero.png'

@@ -1,6 +1,6 @@
 ---
 title: 'Using the useCallback React hook'
-description: 'The useCallback React hook is a useful hook that can help in optimizing the rendering performance of our functional React components.'
+description: 'The useCallback React hook is useful in helping optimize rendering performance of our functional React components by using memoization.'
 pubDate: 'Jan 28, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

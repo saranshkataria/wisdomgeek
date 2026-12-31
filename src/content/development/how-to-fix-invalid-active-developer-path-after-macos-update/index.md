@@ -1,6 +1,7 @@
 ---
 title: 'How to fix “xcrun: error: invalid active developer path” after MacOS update'
-description: 'If you are here, then you are getting an “invalid active developer path” error on running commands in the terminal after a MacOS update.'
+seoTitle: 'How to fix “xcrun: error: invalid active developer path” after MacOS update'
+description: 'Fixing an “invalid active developer path” error on running commands in the terminal after a MacOS update is fairly easy, let us see how.'
 pubDate: 'Nov 01, 2022'
 updatedDate: 'Oct 19, 2023'
 heroImage: './hero.png'

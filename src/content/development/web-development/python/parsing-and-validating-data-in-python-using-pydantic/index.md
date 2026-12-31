@@ -1,6 +1,6 @@
 ---
 title: 'Parsing and validating data in Python using Pydantic'
-description: 'The introduction of type hinting opened the gates for many great new features in Python. And data validation and parsing became easier to do with the use of…'
+description: 'Pydantic enables parsing and validation of data in Python data classes, enforcing type hints and also providing a lot of features related to mapping data to Python classes.'
 pubDate: 'Mar 23, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

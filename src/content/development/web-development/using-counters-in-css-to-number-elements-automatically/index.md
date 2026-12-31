@@ -1,6 +1,6 @@
 ---
 title: 'Using counters in CSS to number elements automatically'
-description: 'Ordered lists have been an important part of web design for quite a while now. If we needed more control over the appearance of numbers, we had to add more…'
+description: 'Counters in CSS allow us to number elements automatically and also provide styling to them without much hassle. Let’s explore how.'
 pubDate: 'Aug 31, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpeg'

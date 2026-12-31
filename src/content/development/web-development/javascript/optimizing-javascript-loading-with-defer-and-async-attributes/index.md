@@ -1,6 +1,6 @@
 ---
 title: 'Optimizing JavaScript loading with defer and async attributes'
-description: 'We are all used to using the script tag to load external JavaScript files in our HTML. Traditionally, the only workaround for having the scripts load after the…'
+description: 'Defer and async are script tag attributes that can help optimize loading of Javascript. Let us see how and why use one over the other.'
 pubDate: 'Aug 15, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

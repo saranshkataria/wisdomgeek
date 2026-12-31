@@ -1,6 +1,6 @@
 ---
 title: 'How to use a Service Worker to create Progressive Web Applications?'
-description: 'The web is and probably always be an ever-evolving platform. Even though most of us have a decent internet connection these days, it is not the case for…'
+description: 'Service worker is a programmable network proxy that allows you to create a progressive web application that gives a mobile app like experience to the user.'
 pubDate: 'Jun 18, 2019'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.jpeg'

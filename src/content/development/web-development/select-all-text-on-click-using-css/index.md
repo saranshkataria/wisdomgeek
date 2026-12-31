@@ -1,6 +1,6 @@
 ---
 title: 'Select all text on click using CSS'
-description: 'When a user has to select some text on a website, they have to drag and hold their mouse, or use double-click it.'
+description: 'The user-select CSS property allows us to give the user the ability to select all text on clicking. Let us see how to use it.'
 pubDate: 'Oct 22, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

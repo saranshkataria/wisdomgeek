@@ -1,6 +1,6 @@
 ---
 title: 'Hello GraphQL using Express'
-description: 'GraphQL is a query language and a runtime for data querying over an API. It is something that you put in between your front-end application and a backend data…'
+description: 'A brief introduction to GraphQL and how to get started with GraphQL using Express, node.js and graphql.js'
 pubDate: 'Jun 09, 2017'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.png'

@@ -1,6 +1,6 @@
 ---
 title: 'The first follower'
-description: 'Sometimes in life, you sit down with yourself and introspect on all that has happened in the past. And you get to the realization that a lot of what has been…'
+description: 'The first follower is an under appreciated person. They risk more than the leader and make things possible. Here’s a post thanking all of them'
 pubDate: 'Feb 27, 2016'
 updatedDate: 'Feb 27, 2016'
 heroImage: './hero.jpg'

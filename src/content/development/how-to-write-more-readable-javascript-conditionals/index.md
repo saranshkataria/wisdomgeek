@@ -1,6 +1,6 @@
 ---
 title: 'How to write more readable JavaScript conditionals'
-description: 'One of the practices of clean code is to make it more readable. And a fairly common use case in code bases is conditionals.'
+description: 'Logical OR conditionals can be replaced by more readable JavaScript conditionals by making use of the includes method. Let us see how.'
 pubDate: 'Oct 04, 2022'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

@@ -1,6 +1,6 @@
 ---
 title: 'Configure multiple accounts in AWS CLI'
-description: 'AWS CLI is a great tool for doing anything related to AWS. We can configure our access key for an account using an access key ID and a secret access key.'
+description: 'We can configure multiple accounts in AWS CLI using named profiles. Let us see how to do so and the ways to access these accounts.'
 pubDate: 'Feb 19, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

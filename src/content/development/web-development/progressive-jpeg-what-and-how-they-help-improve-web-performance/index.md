@@ -1,6 +1,6 @@
 ---
 title: 'Progressive JPEG: what and how they help improve web performance'
-description: 'A progressive JPEG image is a JPEG image that is encoded in a different manner than a baseline JPEG. It loads in waves until a clear picture is loaded.'
+description: 'Progressive JPEG images appear to load faster in the browser because of the way they are encoded and fetched. Let us see how it improves website performance'
 pubDate: 'Jul 31, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpg'

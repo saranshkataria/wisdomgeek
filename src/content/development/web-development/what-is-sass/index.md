@@ -1,6 +1,6 @@
 ---
 title: 'What is SASS and why you should use it'
-description: 'I have been playing a lot with CSS these days, and then I came across the concepts of using variables inside it.'
+description: 'SASS is a css-preprocessor used to write maintainable css. This post talks about what is SASS and the benefits of using SASS in your web application.'
 pubDate: 'Sep 02, 2015'
 updatedDate: 'Sep 02, 2015'
 heroImage: './hero.png'

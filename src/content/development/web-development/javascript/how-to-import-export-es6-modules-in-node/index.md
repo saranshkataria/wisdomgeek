@@ -1,6 +1,6 @@
 ---
 title: 'How to import/export ES6 modules in Node'
-description: 'If you have been following the javascript ecosystem for a while, you already know that even though ES6 modules are a thing, you still cannot import/export ES6…'
+description: 'This post describes different techniques to import/export ES6 modules in Node. You can choose from node experimental flag, Babel or ESM to do so.'
 pubDate: 'Jun 19, 2018'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.jpg'

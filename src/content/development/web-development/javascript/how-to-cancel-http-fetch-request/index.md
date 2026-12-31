@@ -1,6 +1,6 @@
 ---
 title: 'How to cancel an HTTP fetch request'
-description: 'JavaScript promises have been a huge catalyst for asynchronous coding in the language. They have vastly improved the performance and experience for web…'
+description: 'It has never been easier to cancel an HTTP fetch request. The AbortController API allows us to programmatically abort a request when needed.'
 pubDate: 'Jan 19, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpg'

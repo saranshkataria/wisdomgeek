@@ -1,6 +1,6 @@
 ---
 title: 'Machine Learning Misconceptions That Software Developers Have'
-description: 'There has been a rapid advancement in technology and machine learning in the past decade. This has been accompanied by accelerated and innovative growth in the…'
+description: 'As artificial intelligence has gained popularity, a lot of machine learning misconceptions have begun to become popular among software developers. Let us bust those in this post.'
 pubDate: 'Sep 09, 2020'
 updatedDate: 'Sep 09, 2020'
 heroImage: './hero.jpg'

@@ -1,6 +1,6 @@
 ---
 title: 'Retrieving content value of ::after or ::before in JavaScript'
-description: 'Let us suppose we had an HTML element which had an ::after property assigned to it. We are going to be retrieving the content value of ::after or ::before of…'
+description: 'It is possible to retrieve the content value of ::after or ::before in JavaScript using special selectors. Let us learn more about these.'
 pubDate: 'Nov 21, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

@@ -1,6 +1,6 @@
 ---
 title: 'JavaScript: Split string and keep the separators'
-description: 'String.prototype.split() is a valuable method to split strings based on a delimiter. There often comes a scenario when we want to split a string and keep the…'
+description: 'When using the split() method on a string in JavaScript, sometimes we want to include the separators in the output. Let us see how to do that.'
 pubDate: 'Feb 01, 2022'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

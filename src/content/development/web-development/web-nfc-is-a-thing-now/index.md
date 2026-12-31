@@ -1,6 +1,6 @@
 ---
 title: 'Web NFC is a thing now'
-description: 'NFC or Near Field Communication is a short-range wireless technology that allows devices at a distance of less than 10cm to communicate.'
+description: 'Reading and writing to NFC tags is now possible using web NFC. Let us dive into how to do it using plain JavaScript.'
 pubDate: 'Aug 06, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

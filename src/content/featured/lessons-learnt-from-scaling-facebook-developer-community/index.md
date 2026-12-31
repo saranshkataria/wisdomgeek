@@ -1,6 +1,6 @@
 ---
 title: '25 lessons learned from 2.5 years of scaling a Facebook Developer Community to 15000 members'
-description: 'I have been running Facebook Developer Circle Delhi, NCR for the past 2.5 years. We have 15,000 members in the group as of today.'
+description: 'Community management tips and lessons learned from scaling a developer community supported by Facebook, building from scratch to 15000 members.'
 pubDate: 'Sep 11, 2018'
 updatedDate: 'Sep 11, 2018'
 heroImage: './hero.jpg'

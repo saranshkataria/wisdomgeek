@@ -1,6 +1,6 @@
 ---
 title: 'Writing better conditional expressions in JavaScript'
-description: 'Writing conditional expressions is pretty easy to do. But there is room for improvement in the way we have been doing it.'
+description: 'Writing better conditional expressions can lead to cleaner and maintainable code. Let us explore the multiple ways of doing so.'
 pubDate: 'Mar 30, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.png'

@@ -1,6 +1,7 @@
 ---
 title: 'JavaScript Promise combinators: race, all, allSettled, any'
-description: 'Promises have not been a new concept in the javascript community. They have existed in the ecosystem for a long time.'
+seoTitle: 'JavaScript Promise combinators: race, all, allSettled, any'
+description: 'JavaScript promise combinators like race, all, allSettled and any have been a great addition to the JavaScript specification. Let’s learn about these in detail.'
 pubDate: 'Dec 03, 2019'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.jpeg'

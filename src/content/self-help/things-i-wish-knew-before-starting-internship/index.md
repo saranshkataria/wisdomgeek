@@ -1,6 +1,6 @@
 ---
 title: '4 Things I Wish I Knew Before Starting My Internship'
-description: 'Hello readers, it has been a long time since I last wrote anything. My last article about motivation was written 1 year, 8 months, and 5 days to be precise.'
+description: 'Internship forms a crucial part of many courses and can be an important stepping stone for one’s career. Hence, proper guidance (or its lack thereof) can play a pivotal role. In this 2 part series, I will share with you my learnings during my internship, the pitfalls, and possible solutions to them.'
 pubDate: 'May 19, 2020'
 updatedDate: 'May 19, 2020'
 heroImage: './hero.png'

@@ -1,6 +1,6 @@
 ---
 title: 'Chrome devtools: Using logpoints for logging messages directly'
-description: 'When it comes to debugging JavaScript in Chrome devtools, there are two different camps: the console.log fans and the debugger/breakpoint maximalist.'
+description: 'Logpoints provide us with a breakpoint-like mechanism that logs variables without halting the execution. Let’s see how to use them in chrome devtools'
 pubDate: 'Mar 24, 2022'
 updatedDate: 'Mar 24, 2022'
 heroImage: './hero.webp'

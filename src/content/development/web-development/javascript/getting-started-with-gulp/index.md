@@ -1,6 +1,6 @@
 ---
 title: 'Getting started with Gulp'
-description: 'After I made my choice from the Grunt Vs Gulp Vs npm confusion I had, Gulp turned out to be my task runner for a project.'
+description: 'Gulp, a javascript task runner, which allows you to automate your build process. In this post, you learn about its 4 API’s and how to get use gulp.'
 pubDate: 'Feb 10, 2016'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.png'

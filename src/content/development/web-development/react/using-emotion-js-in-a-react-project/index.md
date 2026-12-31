@@ -1,6 +1,6 @@
 ---
 title: 'Using Emotion js in a react project'
-description: 'CSS in JS is a fairly controversial topic depending on who you talk to. What it gives you is the ability to do is write all your styling in javascript instead…'
+description: 'Emotion js is one of the popular frameworks for implementing CSS in JS and in this post we discuss about how to use it in a react project.'
 pubDate: 'Jul 02, 2019'
 updatedDate: 'Oct 15, 2023'
 heroImage: './hero.png'

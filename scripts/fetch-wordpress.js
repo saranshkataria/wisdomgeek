@@ -9,6 +9,7 @@ import { gfm } from "@joplin/turndown-plugin-gfm";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const SITE_URL = "https://www.wisdomgeek.com";
+const SITE_TITLE = "Wisdom Geek";
 const PER_PAGE = 100;
 // Every post is credited to Saransh, whoever published it on WordPress
 const POST_AUTHOR = "Saransh Kataria";
@@ -795,9 +796,13 @@ async function fetchWordPressPosts() {
         fs.mkdirSync(postDir, { recursive: true });
       }
 
-      // Get featured image if available and download it
+      const liveMeta = await fetchLiveMeta(post.link);
+
+      // Get featured image if available and download it. The API refuses some
+      // images (HTTP 401) that the live page still shows
       const remoteImageUrl =
-        post._embedded?.["wp:featuredmedia"]?.[0]?.source_url || "";
+        post._embedded?.["wp:featuredmedia"]?.[0]?.source_url ||
+        (post.featured_media ? liveMeta.image : "");
       let heroImage = "";
 
       if (remoteImageUrl) {
@@ -845,7 +850,9 @@ async function fetchWordPressPosts() {
       });
 
       const title = htmlToText(post.title.rendered);
-      const description = buildDescription(post.excerpt.rendered);
+      const seoTitle = getSeoTitle(liveMeta.title, title);
+      const description =
+        liveMeta.description || buildDescription(post.excerpt.rendered);
 
       // Get tags (name + slug, so tag pages can reproduce the live /tag/<slug>/ URLs).
       // _embed returns at most 10 terms per taxonomy, so fetch the full list when needed.
@@ -870,7 +877,7 @@ async function fetchWordPressPosts() {
 
       // Create markdown content
       const markdown = `---
-title: '${title.replace(/'/g, "''")}'
+title: '${title.replace(/'/g, "''")}'${seoTitle ? `\nseoTitle: '${seoTitle.replace(/'/g, "''")}'` : ""}
 description: '${description.replace(/'/g, "''")}'
 pubDate: '${formattedDate}'
 updatedDate: '${formattedModifiedDate}'
@@ -1114,6 +1121,31 @@ function htmlToText(html) {
     .replace(/<\/?(?:p|br|div|li|h[1-6]|blockquote|pre)\b[^>]*>/gi, " ")
     .replace(/<[^>]*>/g, "");
   return decodeHtmlEntities(text).replace(/\s+/g, " ").trim();
+}
+
+// The title, description and share image in the <head> of a post's live page.
+// Titles and descriptions set in the SEO plugin are only there, not in the REST API
+async function fetchLiveMeta(link) {
+  const response = await fetch(link);
+  if (!response.ok) {
+    throw new Error(`Failed to fetch ${link}: ${response.statusText}`);
+  }
+  const html = await response.text();
+  const text = (pattern) => htmlToText(html.match(pattern)?.[1] ?? "");
+  return {
+    title: text(/<title>([^<]*)</),
+    description: text(/<meta name="description" content="([^"]*)"/),
+    image: text(/<meta property="og:image" content="([^"]*)"/),
+  };
+}
+
+// The live page title, unless it is the usual "<post title> - Wisdom Geek".
+// The SEO plugin writes dashes as hyphens, which doesn't make a title different
+function getSeoTitle(liveTitle, title) {
+  const hyphenate = (value) => value.replace(/[–—]/g, "-");
+  return hyphenate(liveTitle) === hyphenate(`${title} - ${SITE_TITLE}`)
+    ? ""
+    : liveTitle;
 }
 
 // Builds a meta description from the excerpt: plain text of at most

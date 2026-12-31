@@ -1,6 +1,6 @@
 ---
 title: 'React fragments: What and Why'
-description: 'React fragments were a feature released in React 16.2. They have been around for a while now but have been a relatively lesser used feature.'
+description: 'React fragments provide a way of grouping elements in a react component. Let us discuss all the scenarios where they are useful.'
 pubDate: 'Jul 15, 2021'
 updatedDate: 'Oct 10, 2023'
 heroImage: './hero.jpg'
