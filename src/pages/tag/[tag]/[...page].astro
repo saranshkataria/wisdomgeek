@@ -28,7 +28,12 @@ const { name, page } = Astro.props;
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title={getArchiveTitle(name, page.currentPage)} description={`All blog posts tagged ${name}`} />
+		<BaseHead
+			title={getArchiveTitle(name, page.currentPage)}
+			description={`All blog posts tagged ${name}`}
+			pageType="CollectionPage"
+			breadcrumbs={[{ name }]}
+		/>
 	</head>
 	<body>
 		<PageLayout>

@@ -9,6 +9,7 @@ import Pagination from '../components/Pagination.astro';
 import {
 	getArchiveTitle,
 	getCategoryArchives,
+	getCategoryCrumbs,
 	getCategoryNames,
 	paginate,
 } from '../lib/utils';
@@ -27,6 +28,7 @@ export const getStaticPaths = (async () => {
 			},
 			props: {
 				categoryName: categoryNames.get(categoryPath) ?? categoryPath,
+				breadcrumbs: getCategoryCrumbs(categoryPath, categoryNames),
 				page,
 			},
 		})),
@@ -35,14 +37,14 @@ export const getStaticPaths = (async () => {
 
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
-const { categoryName, page } = Astro.props;
+const { categoryName, breadcrumbs, page } = Astro.props;
 const title = getArchiveTitle(categoryName, page.currentPage);
 const description = `All blog posts categorized under ${categoryName}`;
 ---
 
 <html lang="en">
 	<head>
-		<BaseHead title={title} description={description} />
+		<BaseHead title={title} description={description} pageType="CollectionPage" breadcrumbs={breadcrumbs} />
 	</head>
 	<body>
 		<PageLayout>

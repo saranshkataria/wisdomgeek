@@ -4,13 +4,18 @@ import { SITE_TITLE, SOCIAL_LINKS } from "../consts";
 import HeaderLink from "./HeaderLink.astro";
 import ThemeToggle from "./ThemeToggle.astro";
 import logo from "../assets/logo.png";
+
+// The site name is the heading of the home page and its further pages; other
+// pages have their own
+const isHome = /^\/(?:page\/\d+\/)?$/.test(Astro.url.pathname);
+const LogoText = isHome ? "h1" : "span";
 ---
 
 <header>
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Wisdom Geek Home">
       <Image src={logo} alt="" width={60} height={60} densities={[1, 2]} loading="eager" />
-      <span class="logo-text">{SITE_TITLE}</span>
+      <LogoText class="logo-text">{SITE_TITLE}</LogoText>
     </a>
 
     <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
@@ -118,8 +123,10 @@ import logo from "../assets/logo.png";
   }
 
   .logo-text {
+    margin: 0;
     font-weight: 700;
     font-size: 1.3rem;
+    line-height: inherit;
     letter-spacing: -0.02em;
   }
 

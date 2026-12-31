@@ -1,5 +1,6 @@
 import type { Page } from 'astro';
 import type { CollectionEntry } from 'astro:content';
+import { SITE_TITLE, SITE_URL } from '../consts';
 
 type Post = CollectionEntry<'blog'>;
 
@@ -126,6 +127,36 @@ export function getCategoryArchives(posts: Post[]): Map<string, Post[]> {
 		}
 	}
 	return archives;
+}
+
+export interface Crumb {
+	name: string;
+	href?: string;
+}
+
+// Breadcrumb trail of a category archive, e.g. Development > Web Development >
+// React. The last crumb is the current page and is not linked
+export function getCategoryCrumbs(path: string, names: Map<string, string>): Crumb[] {
+	const segments = path.split('/');
+	return segments.map((_, i) => {
+		const ancestor = segments.slice(0, i + 1).join('/');
+		const name = names.get(ancestor) ?? ancestor;
+		return i < segments.length - 1 ? { name, href: `/${ancestor}/` } : { name };
+	});
+}
+
+// Structured data of a breadcrumb trail. It starts at the home page, named after
+// the site as on the live site
+export function getBreadcrumbList(crumbs: Crumb[]) {
+	return {
+		'@type': 'BreadcrumbList',
+		itemListElement: [{ name: SITE_TITLE, href: '/' }, ...crumbs].map(({ name, href }, i) => ({
+			'@type': 'ListItem',
+			position: i + 1,
+			name,
+			...(href ? { item: new URL(href, SITE_URL).href } : {}),
+		})),
+	};
 }
 
 // Posts of every tag archive by tag slug, in the order of `posts`
