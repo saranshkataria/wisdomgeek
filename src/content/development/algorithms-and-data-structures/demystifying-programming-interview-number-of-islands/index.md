@@ -3,6 +3,8 @@ title: 'Number of Islands: Demystifying Programming Interview'
 description: 'Let us walk through the solution for the Number of Islands programming interview problem on LeetCode using the Breadth-First Search algorithm.'
 pubDate: 'Nov 02, 2020'
 updatedDate: 'Oct 11, 2023'
+pubTime: '2020-11-02T15:56:00Z'
+updatedTime: '2023-10-11T15:31:11Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Algorithms and Data Structures"]

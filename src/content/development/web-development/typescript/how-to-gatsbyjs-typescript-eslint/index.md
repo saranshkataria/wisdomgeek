@@ -4,6 +4,8 @@ seoTitle: 'How to setup GatsbyJS starter with TypeScript and ESLint'
 description: 'Gatsby is a static site generator based on React and GraphQL. We will be configuring it to use it with TypeScript and set up ESLint for type checking.'
 pubDate: 'May 10, 2020'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2020-05-11T04:59:31Z'
+updatedTime: '2023-10-15T23:38:44Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["TypeScript"]

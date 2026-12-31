@@ -3,6 +3,8 @@ title: 'Installing Intel-based packages using Homebrew on the M1 Mac'
 description: 'Installing Intel-based packages using Homebrew on the M1 mac is not straightforward. You need to install brew for both the architectures.'
 pubDate: 'Mar 03, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-03-03T15:42:23Z'
+updatedTime: '2023-10-11T01:57:34Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Development"]

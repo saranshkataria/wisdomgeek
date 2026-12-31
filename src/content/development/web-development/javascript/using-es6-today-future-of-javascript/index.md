@@ -3,6 +3,8 @@ title: 'Using ES6 today: The future of javascript has arrived'
 description: 'ES6 is the latest specification for javascript which brings new features to the language.This post discusses about how you can start using it today.'
 pubDate: 'May 12, 2016'
 updatedDate: 'May 12, 2016'
+pubTime: '2016-05-13T00:50:45Z'
+updatedTime: '2016-05-13T00:50:45Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

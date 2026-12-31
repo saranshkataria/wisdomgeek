@@ -1,12 +1,14 @@
 ---
 interface Props {
 	date: Date;
+	// The exact moment, if known; not shown
+	time?: Date;
 }
 
-const { date } = Astro.props;
+const { date, time = date } = Astro.props;
 ---
 
-<time datetime={date.toISOString()}>
+<time datetime={time.toISOString()}>
 	{
 		date.toLocaleDateString('en-US', {
 			year: 'numeric',

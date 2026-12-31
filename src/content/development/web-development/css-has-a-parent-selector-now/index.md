@@ -3,6 +3,8 @@ title: 'CSS :has a parent selector now'
 description: 'CSS now includes a :has selector that allows us to apply styles on the basis of what is happening inside an element. Let us take a look at this parent selector.'
 pubDate: 'Nov 12, 2022'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2022-11-12T23:04:24Z'
+updatedTime: '2023-10-10T23:11:11Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

@@ -3,6 +3,8 @@ title: 'Understanding the useRef React hook'
 description: 'useRef react hook can be used to access DOM nodes/React elements and store a mutable variable across re-renders. Let us see how to do so.'
 pubDate: 'Jan 21, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-01-21T16:49:51Z'
+updatedTime: '2023-10-11T03:11:26Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["React"]

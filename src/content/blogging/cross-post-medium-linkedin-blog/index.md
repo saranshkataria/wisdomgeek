@@ -3,6 +3,8 @@ title: 'Should I cross post between Medium, LinkedIn and my website?'
 description: 'Cross posting between medium, linkedin and your website has no cons to it. It can bring in more traffic, and also help in making your content go viral.'
 pubDate: 'Apr 21, 2016'
 updatedDate: 'Apr 21, 2016'
+pubTime: '2016-04-21T16:03:11Z'
+updatedTime: '2016-04-21T16:03:11Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Blogging"]

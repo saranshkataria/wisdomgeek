@@ -3,6 +3,8 @@ title: 'Numeric Separators in JavaScript'
 description: 'Numeric Separators provide a way to write cleaner way of writing numbers in JavaScript that is way more readable than before.'
 pubDate: 'Jun 16, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-06-17T03:25:10Z'
+updatedTime: '2023-10-11T01:05:38Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

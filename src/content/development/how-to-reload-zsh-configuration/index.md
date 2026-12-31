@@ -3,6 +3,8 @@ title: 'How to reload zsh configuration'
 description: 'There are now two ways to reload zsh configuration and the omz default might be a better alternative. Let’s look at the 2 commands.'
 pubDate: 'Sep 26, 2023'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2023-09-26T12:19:53Z'
+updatedTime: '2023-10-11T00:02:52Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Development"]

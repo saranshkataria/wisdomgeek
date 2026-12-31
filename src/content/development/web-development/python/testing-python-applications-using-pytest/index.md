@@ -3,6 +3,8 @@ title: 'Testing Python applications using Pytest'
 description: 'Pytest is a testing framework for Python which helps write tests faster. Let us get started with testing Python applications using Pytest.'
 pubDate: 'Mar 09, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-03-09T15:05:32Z'
+updatedTime: '2023-10-11T01:48:18Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Python"]

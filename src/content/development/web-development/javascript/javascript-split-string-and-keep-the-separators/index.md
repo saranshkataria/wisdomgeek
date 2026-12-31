@@ -3,6 +3,8 @@ title: 'JavaScript: Split string and keep the separators'
 description: 'When using the split() method on a string in JavaScript, sometimes we want to include the separators in the output. Let us see how to do that.'
 pubDate: 'Feb 01, 2022'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2022-02-01T15:10:19Z'
+updatedTime: '2023-10-10T23:29:24Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

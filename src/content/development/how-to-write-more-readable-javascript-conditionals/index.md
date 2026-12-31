@@ -3,6 +3,8 @@ title: 'How to write more readable JavaScript conditionals'
 description: 'Logical OR conditionals can be replaced by more readable JavaScript conditionals by making use of the includes method. Let us see how.'
 pubDate: 'Oct 04, 2022'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2022-10-04T13:21:16Z'
+updatedTime: '2023-10-10T23:19:08Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Development"]

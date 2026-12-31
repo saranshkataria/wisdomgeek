@@ -4,6 +4,8 @@ seoTitle: 'Fix: Hydration failed because the initial UI does not match what was 
 description: 'Learn possible causes and fixes for the “Hydration failed because the initial UI does not match what was rendered on the server” error in React and Next.js'
 pubDate: 'Mar 12, 2024'
 updatedDate: 'Mar 12, 2024'
+pubTime: '2024-03-13T01:03:52Z'
+updatedTime: '2024-03-13T01:03:54Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["React"]

@@ -3,6 +3,8 @@ title: 'Writing conditionals in CSS: when/else'
 description: 'There is a new proposal called when/else in CSS that allows us to apply styling selectively to the document. Let us explore how we can write these conditionals'
 pubDate: 'Nov 24, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-11-24T17:39:18Z'
+updatedTime: '2023-10-11T00:19:54Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

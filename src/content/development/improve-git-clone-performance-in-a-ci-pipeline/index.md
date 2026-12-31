@@ -3,6 +3,8 @@ title: 'Improve git clone performance in a CI pipeline'
 description: 'Let us take a look at a simple but powerful technique to significantly improve git clone performance.'
 pubDate: 'Mar 19, 2024'
 updatedDate: 'Mar 19, 2024'
+pubTime: '2024-03-19T13:25:13Z'
+updatedTime: '2024-03-19T13:30:02Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Development"]

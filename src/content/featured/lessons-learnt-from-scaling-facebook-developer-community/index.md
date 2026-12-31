@@ -3,6 +3,8 @@ title: '25 lessons learned from 2.5 years of scaling a Facebook Developer Commun
 description: 'Community management tips and lessons learned from scaling a developer community supported by Facebook, building from scratch to 15000 members.'
 pubDate: 'Sep 11, 2018'
 updatedDate: 'Sep 11, 2018'
+pubTime: '2018-09-11T04:40:55Z'
+updatedTime: '2018-09-11T04:40:55Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Community Management","Featured"]

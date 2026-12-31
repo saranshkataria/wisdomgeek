@@ -3,6 +3,8 @@ title: 'How to setup Jest in a TypeScript, Babel and Webpack project'
 description: 'When setting up Jest for a TypesScript project using Babel and Webpack, you need to do some configuration to help Jest understand Typescript. This post talks about those configs.'
 pubDate: 'Apr 09, 2019'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2019-04-09T13:53:17Z'
+updatedTime: '2023-10-16T00:08:45Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

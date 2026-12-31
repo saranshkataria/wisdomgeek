@@ -3,6 +3,8 @@ title: 'Statically type checking Python code using Pyright'
 description: 'Pyright is a tool by Microsoft for statically type checking Python code. It is faster and more efficient than the alternatives.'
 pubDate: 'Mar 16, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-03-16T15:25:17Z'
+updatedTime: '2023-10-11T01:39:02Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Python"]

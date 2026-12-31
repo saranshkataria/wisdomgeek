@@ -4,6 +4,8 @@ seoTitle: 'Creating new TypeScript types using template literal types'
 description: 'TypeScript is way more powerful than I give it credit for. I recently learned about creating new TypeScript types using template literal types, and I was pretty…'
 pubDate: 'Feb 05, 2024'
 updatedDate: 'Feb 05, 2024'
+pubTime: '2024-02-05T16:12:59Z'
+updatedTime: '2024-02-05T16:13:03Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["TypeScript"]

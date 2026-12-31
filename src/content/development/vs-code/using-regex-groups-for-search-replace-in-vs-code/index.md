@@ -3,6 +3,8 @@ title: 'Using RegEx groups for Search & replace in VS Code'
 description: 'VS Code has a nifty tool for doing search and replace using RegEx, which I prefer using whenever doing bulk updates. It has saved me quite a few times while…'
 pubDate: 'Feb 29, 2024'
 updatedDate: 'Feb 29, 2024'
+pubTime: '2024-03-01T05:18:12Z'
+updatedTime: '2024-03-01T05:26:42Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["VS Code"]

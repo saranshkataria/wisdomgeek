@@ -3,6 +3,8 @@ title: 'The first follower'
 description: 'The first follower is an under appreciated person. They risk more than the leader and make things possible. Here’s a post thanking all of them'
 pubDate: 'Feb 27, 2016'
 updatedDate: 'Feb 27, 2016'
+pubTime: '2016-02-27T14:16:06Z'
+updatedTime: '2016-02-27T14:16:06Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["People"]

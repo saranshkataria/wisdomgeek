@@ -3,6 +3,8 @@ title: '5 Community Management Tips For Effective Moderation'
 description: 'There are some common misconceptions about community management by some people running them. This post tries to break those stereotypes about community management.'
 pubDate: 'Jan 08, 2019'
 updatedDate: 'Jan 08, 2019'
+pubTime: '2019-01-08T15:48:19Z'
+updatedTime: '2019-01-08T15:48:19Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Community Management"]

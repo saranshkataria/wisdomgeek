@@ -14,6 +14,10 @@ const blog = defineCollection({
 		description: z.string(),
 		pubDate: z.coerce.date(),
 		updatedDate: z.coerce.date().optional(),
+		// Exact moments, in UTC, for search engines and the feed. The dates above are
+		// what readers see: the day it was for the author, in several time zones over the years
+		pubTime: z.coerce.date().optional(),
+		updatedTime: z.coerce.date().optional(),
 		heroImage: image().optional(),
 		author: z.string().optional(),
 		categories: z.array(z.string()).optional(),

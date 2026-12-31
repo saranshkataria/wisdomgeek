@@ -3,6 +3,8 @@ title: 'How React, Relay, and GraphQL fit together'
 description: 'The React, Relay, and GraphQL stack has started becoming very popular. We discuss the ideology behind the technologies and why this architecture style is being adopted by many developers across the world.'
 pubDate: 'Mar 21, 2018'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2018-03-21T21:34:26Z'
+updatedTime: '2023-10-15T23:57:52Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["GraphQL"]

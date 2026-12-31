@@ -3,6 +3,8 @@ title: 'Finding vulnerabilities in NPM packages using node.js security platform'
 description: 'More and more projects are using node for development today. Hence scanning for node.js security vulnerabilities becomes an important part of workflow.'
 pubDate: 'Apr 04, 2017'
 updatedDate: 'Apr 04, 2017'
+pubTime: '2017-04-05T03:49:06Z'
+updatedTime: '2017-04-05T03:49:06Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

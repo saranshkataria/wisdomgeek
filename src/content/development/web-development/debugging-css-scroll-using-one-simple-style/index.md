@@ -3,6 +3,8 @@ title: 'Debugging CSS scroll using one simple style'
 description: 'Debugging CSS scroll to find which element is adding a horizontal/vertical scroll to the page/elements can be done quickly with this simple line of CSS'
 pubDate: 'Nov 18, 2022'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2022-11-18T14:45:20Z'
+updatedTime: '2023-10-10T23:09:01Z'
 heroImage: './hero.webp'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

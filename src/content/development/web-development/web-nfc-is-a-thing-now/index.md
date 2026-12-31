@@ -3,6 +3,8 @@ title: 'Web NFC is a thing now'
 description: 'Reading and writing to NFC tags is now possible using web NFC. Let us dive into how to do it using plain JavaScript.'
 pubDate: 'Aug 06, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-08-07T05:56:19Z'
+updatedTime: '2023-10-10T23:57:03Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

@@ -3,6 +3,8 @@ title: 'The power of yes or no in a conversation'
 description: 'A simple yes or no can be a life changing event considering the context it is used in.Using them wisely & choosing people to talk to on this basis is an art'
 pubDate: 'May 20, 2015'
 updatedDate: 'May 20, 2015'
+pubTime: '2015-05-20T17:36:03Z'
+updatedTime: '2015-05-20T17:36:03Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Featured","People"]

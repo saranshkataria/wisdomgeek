@@ -3,6 +3,8 @@ title: 'Script to change Zoom virtual background every day'
 description: 'We all get confused about which Zoom virtual background looks best, but why to pick one? Let’s create a script to randomly pick one every day for us.'
 pubDate: 'Aug 17, 2021'
 updatedDate: 'Oct 09, 2023'
+pubTime: '2021-08-17T15:49:06Z'
+updatedTime: '2023-10-09T21:59:30Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["General"]

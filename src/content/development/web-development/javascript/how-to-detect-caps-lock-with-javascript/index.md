@@ -4,6 +4,8 @@ seoTitle: 'How to detect caps lock with JavaScript'
 description: 'The need to verify and notify the user if the Caps Lock key is on is fairly common. It is particularly significant when constructing password inputs because…'
 pubDate: 'Feb 11, 2024'
 updatedDate: 'Feb 11, 2024'
+pubTime: '2024-02-11T11:25:55Z'
+updatedTime: '2024-02-11T11:25:56Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

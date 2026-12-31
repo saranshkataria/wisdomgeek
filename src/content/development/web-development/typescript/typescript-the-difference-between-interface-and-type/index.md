@@ -3,6 +3,8 @@ title: 'TypeScript: the difference between interface and type'
 description: 'There are a lot of subtle differences between interface and type in TypeScript. Knowing them helps us decide which to choose when.'
 pubDate: 'May 13, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-05-13T15:04:01Z'
+updatedTime: '2023-10-11T01:21:42Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["TypeScript"]

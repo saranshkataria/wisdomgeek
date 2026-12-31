@@ -3,6 +3,8 @@ title: 'How to convert a React component to an image'
 description: 'To convert a React component to an image, we use a library called html2canvas. Let us take a look at the implementation and how to do it.'
 pubDate: 'Sep 27, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-09-28T03:07:25Z'
+updatedTime: '2023-10-11T00:24:13Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["React"]

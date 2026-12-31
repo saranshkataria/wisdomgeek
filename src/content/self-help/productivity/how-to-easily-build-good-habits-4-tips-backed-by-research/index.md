@@ -3,6 +3,8 @@ title: 'How to easily build good habits: 4 tips backed by research'
 description: 'How to build good habits and make them stick? We need some assistance from researchers since we are bad at it. Let us dive deeper and learn from an expert.'
 pubDate: 'Feb 04, 2021'
 updatedDate: 'Feb 04, 2021'
+pubTime: '2021-02-05T03:12:28Z'
+updatedTime: '2021-02-05T03:12:28Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Productivity"]

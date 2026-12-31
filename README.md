@@ -32,6 +32,7 @@ Frontmatter fields:
 - `title`, `description`, `pubDate`: required. `description` is the search description, taken from the post's live page.
 - `seoTitle`: optional; the exact page title (`<title>` and social previews). Only set for posts whose live page title isn't "`title` - Wisdom Geek".
 - `updatedDate`: optional; also used as the post's `lastmod` in the sitemap.
+- `pubTime`, `updatedTime`: optional; the exact moments behind those dates, in UTC. Only for search engines and the feed, which otherwise get midnight.
 - `heroImage`: optional; image path relative to the post's folder.
 - `author`: optional; matched by name against `src/config/authors.json`. Defaults to Saransh Kataria (`SITE_AUTHOR`).
 - `categories`: optional; the post's category names.

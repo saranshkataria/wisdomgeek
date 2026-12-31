@@ -3,6 +3,8 @@ title: 'Running specific test cases in Jasmine or Mocha'
 description: 'Running specific test cases in Jasmine for debugging purposes is a very common scenario one comes across. There is a very easy way to achieve that.'
 pubDate: 'Nov 20, 2017'
 updatedDate: 'Oct 25, 2023'
+pubTime: '2017-11-21T04:54:29Z'
+updatedTime: '2023-10-25T21:32:14Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

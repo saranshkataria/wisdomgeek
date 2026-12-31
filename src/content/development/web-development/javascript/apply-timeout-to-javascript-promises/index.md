@@ -3,6 +3,8 @@ title: 'Apply timeout to JavaScript Promises'
 description: 'There is no built-in way to apply a timeout to JavaScript Promises. In this post, we discuss how we can add one and what all we need to keep in mind.'
 pubDate: 'Jun 10, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-06-10T16:11:35Z'
+updatedTime: '2023-10-11T01:08:59Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

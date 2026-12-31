@@ -3,6 +3,8 @@ title: 'Using Font Awesome with React'
 description: 'Using font awesome with react, we can add a variety of icons to our project very quickly. Let us take a look at how to import them.'
 pubDate: 'Oct 22, 2022'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2022-10-22T16:51:02Z'
+updatedTime: '2023-10-10T23:14:50Z'
 heroImage: './hero.webp'
 author: 'Saransh Kataria'
 categories: ["React"]

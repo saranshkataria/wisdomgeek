@@ -3,6 +3,8 @@ title: 'How To Get The Hash of A File In Node.js'
 description: 'While working on a project, I wanted to do an integrity check of a file that I was referencing. So, I needed to know how to get the hash of a file in Node.js.'
 pubDate: 'Apr 25, 2024'
 updatedDate: 'Jul 14, 2024'
+pubTime: '2024-04-26T01:14:13Z'
+updatedTime: '2024-07-14T18:40:27Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

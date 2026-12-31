@@ -4,6 +4,8 @@ seoTitle: 'DOOM 4 (2016) Game Review'
 description: 'A review of the new DOOM 4 released on May 13th 2016. See what is new in this game, what all it has to offer and the secrets about the Doom reboot.'
 pubDate: 'Jun 15, 2016'
 updatedDate: 'Jun 15, 2016'
+pubTime: '2016-06-15T06:57:03Z'
+updatedTime: '2016-06-15T06:57:03Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Game Review"]

@@ -3,6 +3,8 @@ title: 'How to prevent npm install for unsupported Node.js versions'
 description: 'It is possible to prevent npm install for unsupported Node.js versions by specifying a couple of configuration properties. Let’s see how.'
 pubDate: 'Mar 17, 2022'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2022-03-17T19:05:58Z'
+updatedTime: '2023-10-10T23:25:47Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

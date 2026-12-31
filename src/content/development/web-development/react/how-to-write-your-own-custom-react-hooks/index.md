@@ -3,6 +3,8 @@ title: 'How to write your own custom React hooks'
 description: 'Let us explore how you can write your own custom react hooks that allows you to share common logic across multiple functional components in react.'
 pubDate: 'Jan 12, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-01-12T16:15:56Z'
+updatedTime: '2023-10-11T03:16:30Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["React"]

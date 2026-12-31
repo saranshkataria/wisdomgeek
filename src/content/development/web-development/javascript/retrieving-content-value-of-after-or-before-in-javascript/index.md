@@ -3,6 +3,8 @@ title: 'Retrieving content value of ::after or ::before in JavaScript'
 description: 'It is possible to retrieve the content value of ::after or ::before in JavaScript using special selectors. Let us learn more about these.'
 pubDate: 'Nov 21, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-11-21T08:41:51Z'
+updatedTime: '2023-10-10T23:44:36Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

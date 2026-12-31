@@ -3,6 +3,8 @@ title: 'Accessing the clipboard in JavaScript'
 description: 'Copying content of the clipboard is now possible using an asynchronous version of the clipboard API in JavaScript.'
 pubDate: 'Sep 08, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-09-09T01:37:27Z'
+updatedTime: '2023-10-11T00:26:48Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

@@ -3,6 +3,8 @@ title: 'Measuring JavaScript execution time'
 description: 'Measuring JavaScript execution time is important to improve the performance of an application. Let us see how it can be done.'
 pubDate: 'Jul 01, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-07-01T16:38:28Z'
+updatedTime: '2023-10-11T01:04:53Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

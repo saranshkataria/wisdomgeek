@@ -3,6 +3,8 @@ title: 'Detecting dark mode preference using JavaScript'
 description: 'We can initialize our website’s theme according to a user’s dark mode preferences set at the operating system level.'
 pubDate: 'Mar 02, 2022'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2022-03-02T15:08:41Z'
+updatedTime: '2023-10-10T23:28:17Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

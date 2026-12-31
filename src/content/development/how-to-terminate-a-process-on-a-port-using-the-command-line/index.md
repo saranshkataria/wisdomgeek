@@ -3,6 +3,8 @@ title: 'How to kill a process on a port using the command line'
 description: 'It is easy to forget how to kill a process on a port using the command line. In this post, we discuss an npm package that helps us do so.'
 pubDate: 'Mar 10, 2022'
 updatedDate: 'Oct 25, 2023'
+pubTime: '2022-03-10T12:56:02Z'
+updatedTime: '2023-10-25T12:26:03Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Development"]

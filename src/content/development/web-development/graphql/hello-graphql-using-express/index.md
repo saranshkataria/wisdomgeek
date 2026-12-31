@@ -3,6 +3,8 @@ title: 'Hello GraphQL using Express'
 description: 'A brief introduction to GraphQL and how to get started with GraphQL using Express, node.js and graphql.js'
 pubDate: 'Jun 09, 2017'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2017-06-10T04:22:31Z'
+updatedTime: '2023-10-15T23:49:33Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["GraphQL"]

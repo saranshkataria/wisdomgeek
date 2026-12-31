@@ -3,6 +3,8 @@ title: 'Resolving nested queries in GraphQL'
 description: 'Relational data can be returned in queries by resolving nested queries in GraphQL and returning complex data structures. Let us take a look at how to do it.'
 pubDate: 'Dec 08, 2020'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2020-12-09T02:10:54Z'
+updatedTime: '2023-10-11T03:23:54Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["GraphQL"]

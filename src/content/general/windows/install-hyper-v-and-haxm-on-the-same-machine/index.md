@@ -3,6 +3,8 @@ title: 'Install Hyper-V and HAXM on the same machine'
 description: 'This post explains how to fix the HAXM cannot be installed error on a windows machine enabling you to run both Hyper-v and HAXM at the same time.'
 pubDate: 'Jul 19, 2015'
 updatedDate: 'Jul 19, 2015'
+pubTime: '2015-07-19T12:22:41Z'
+updatedTime: '2015-07-19T12:22:41Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Windows"]

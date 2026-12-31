@@ -3,6 +3,8 @@ title: 'Using the optional chaining operator in JavaScript'
 description: 'The optional chaining operator in JavaScript allows easy access to nested properties without writing a lot of boilerplate code. Let us explore how.'
 pubDate: 'Mar 18, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-03-18T14:08:02Z'
+updatedTime: '2023-10-11T01:33:19Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

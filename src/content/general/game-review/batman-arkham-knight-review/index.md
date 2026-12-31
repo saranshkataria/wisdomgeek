@@ -3,6 +3,8 @@ title: 'Batman Arkham Knight Review'
 description: 'Review of the game Batman Arkham Knight, the last installment in the batman arkham trilogy'
 pubDate: 'Sep 06, 2015'
 updatedDate: 'Sep 06, 2015'
+pubTime: '2015-09-06T13:55:19Z'
+updatedTime: '2015-09-06T13:55:19Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Game Review"]

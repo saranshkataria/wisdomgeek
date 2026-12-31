@@ -3,6 +3,8 @@ title: 'How to debug better using $ sign shortcuts in Chrome devtools'
 description: 'Chrome devtools has quite a few shorthands that can be used to make debugging easier. Let us look at these $ sign shortcuts and how to use them.'
 pubDate: 'Sep 08, 2022'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2022-09-08T14:23:02Z'
+updatedTime: '2023-10-11T00:08:18Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["Web Development"]

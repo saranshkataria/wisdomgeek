@@ -3,6 +3,8 @@ title: 'How to groupby using reduce in JavaScript'
 description: 'Let us write our own implementation of groupBy method using vanilla javascript by making use of the array.reduce() method and no external libraries.'
 pubDate: 'Oct 01, 2020'
 updatedDate: 'Oct 11, 2023'
+pubTime: '2020-10-01T15:51:31Z'
+updatedTime: '2023-10-11T15:37:15Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

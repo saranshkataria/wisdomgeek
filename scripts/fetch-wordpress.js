@@ -912,6 +912,8 @@ title: '${title.replace(/'/g, "''")}'${seoTitle ? `\nseoTitle: '${seoTitle.repla
 description: '${description.replace(/'/g, "''")}'
 pubDate: '${formattedDate}'
 updatedDate: '${formattedModifiedDate}'
+pubTime: '${post.date_gmt}Z'
+updatedTime: '${post.modified_gmt}Z'
 heroImage: '${heroImage}'
 author: '${POST_AUTHOR.replace(/'/g, "''")}'
 categories: ${JSON.stringify(categoryNames)}

@@ -3,6 +3,8 @@ title: 'How to develop your curiosity for a better self?'
 description: 'Curiosity can be cultivated intentionally. Let us discover how to develop curiosity by applying simple tips to our daily routine.'
 pubDate: 'Dec 29, 2020'
 updatedDate: 'Dec 29, 2020'
+pubTime: '2020-12-29T15:32:43Z'
+updatedTime: '2020-12-29T15:32:43Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Life Tips"]

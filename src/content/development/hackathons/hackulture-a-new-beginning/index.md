@@ -3,6 +3,8 @@ title: 'Hackulture: A new beginning'
 description: 'Hackulture, a community that aims to build an ecosystem around hackathons which thrives to implement ideas. The aim is to promote hackathons across India'
 pubDate: 'Jun 21, 2015'
 updatedDate: 'Jun 21, 2015'
+pubTime: '2015-06-21T18:22:09Z'
+updatedTime: '2015-06-21T18:22:09Z'
 heroImage: ''
 author: 'Saransh Kataria'
 categories: ["Hackathons"]

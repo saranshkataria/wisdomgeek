@@ -3,6 +3,8 @@ title: 'How to remove yourself from someone’s twitter list'
 description: 'Sometimes people can wrongfully add you to a twitter list you do not feel like being a part of. Know how you can remove yourself from other people’s list'
 pubDate: 'Nov 30, 2015'
 updatedDate: 'Nov 30, 2015'
+pubTime: '2015-11-30T15:38:54Z'
+updatedTime: '2015-11-30T15:38:54Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Twitter"]

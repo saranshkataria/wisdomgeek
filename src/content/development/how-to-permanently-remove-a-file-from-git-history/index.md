@@ -3,6 +3,8 @@ title: 'How to permanently remove a file from Git history'
 description: 'To permanently remove a file from Git history, we need to do a couple of steps to ensure it is removed. This post covers these steps.'
 pubDate: 'Nov 12, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-11-12T11:16:34Z'
+updatedTime: '2023-10-10T23:45:38Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Development"]

@@ -3,6 +3,8 @@ title: 'Parsing JSON in Android Tutorial'
 description: 'Parsing JSON is usually the first step after fetching data from a Restful API.This post discusse JSON parsing in android without using any external library'
 pubDate: 'Mar 02, 2017'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2017-03-02T14:50:48Z'
+updatedTime: '2023-10-15T23:46:25Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Android Development"]

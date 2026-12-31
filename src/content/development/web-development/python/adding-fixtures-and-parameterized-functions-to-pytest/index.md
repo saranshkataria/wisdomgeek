@@ -3,6 +3,8 @@ title: 'Adding fixtures and parameterized functions to PyTest'
 description: 'Pytest has inbuilt fixtures which allow reuse of test setup code and parameterized functions which help write succint tests. Let us explore how.'
 pubDate: 'Mar 11, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-03-11T15:43:49Z'
+updatedTime: '2023-10-11T01:44:29Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Python"]

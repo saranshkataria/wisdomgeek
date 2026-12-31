@@ -3,6 +3,8 @@ title: 'The Pomodoro Technique: Productivity hacks'
 description: 'The Pomodoro Technique is a great way to effectively manage time. Let us see how it works and why it helps boost productivity.'
 pubDate: 'Jul 21, 2021'
 updatedDate: 'Jul 21, 2021'
+pubTime: '2021-07-21T17:03:11Z'
+updatedTime: '2021-07-21T17:07:14Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Productivity"]

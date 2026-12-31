@@ -3,6 +3,8 @@ title: 'Delete git branches that do not exist on remote'
 description: 'After working on a project for a while, there will come a time when we will end up with a lot of local branches that have been merged on remote but still exist…'
 pubDate: 'Dec 23, 2023'
 updatedDate: 'Dec 23, 2023'
+pubTime: '2023-12-23T23:08:18Z'
+updatedTime: '2023-12-23T23:08:19Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Development"]

@@ -3,6 +3,8 @@ title: 'Grunt Vs Gulp Vs npm: Javascript build wars'
 description: 'Many build tools exist to automate build process.Grunt vs Gulp Vs npm is a never ending discussion,choosing 1 out of these boils down to personal preference'
 pubDate: 'Jan 12, 2016'
 updatedDate: 'Jan 12, 2016'
+pubTime: '2016-01-13T04:13:59Z'
+updatedTime: '2016-01-13T04:13:59Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

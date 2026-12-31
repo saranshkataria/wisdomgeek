@@ -3,6 +3,8 @@ title: 'Moving to BCC: an email etiquette you must know'
 description: 'The BCC field can be very useful if used appropriately. This post talks about how a simple moving to BCC email can reduce unwanted mails for other people.'
 pubDate: 'Oct 20, 2016'
 updatedDate: 'Oct 20, 2016'
+pubTime: '2016-10-20T14:58:51Z'
+updatedTime: '2016-10-20T14:58:51Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Email"]

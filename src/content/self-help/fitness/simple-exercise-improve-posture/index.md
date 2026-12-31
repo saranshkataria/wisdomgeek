@@ -3,6 +3,8 @@ title: 'A few minutes of this exercise can help improve your posture'
 description: 'Body posture is an important part of our health and we tend to ignore it. A 3 minute exercise to help you improve posture and be more fit,'
 pubDate: 'Jul 01, 2016'
 updatedDate: 'Jul 01, 2016'
+pubTime: '2016-07-01T04:20:04Z'
+updatedTime: '2016-07-01T04:20:04Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Fitness"]

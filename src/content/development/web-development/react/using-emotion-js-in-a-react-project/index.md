@@ -3,6 +3,8 @@ title: 'Using Emotion js in a react project'
 description: 'Emotion js is one of the popular frameworks for implementing CSS in JS and in this post we discuss about how to use it in a react project.'
 pubDate: 'Jul 02, 2019'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2019-07-02T14:15:58Z'
+updatedTime: '2023-10-16T00:07:21Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["React"]

@@ -3,6 +3,8 @@ title: 'The new Logical Assignment Operators in JavaScript'
 description: 'The latest version of ECMAScript has added 3 new Logical Assignment Operators to JavaScript (logical nullish, AND and OR operators). Let us explore these.'
 pubDate: 'Oct 08, 2020'
 updatedDate: 'Oct 11, 2023'
+pubTime: '2020-10-08T16:32:53Z'
+updatedTime: '2023-10-11T15:35:35Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]

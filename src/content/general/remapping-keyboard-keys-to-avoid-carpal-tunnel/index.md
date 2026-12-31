@@ -3,6 +3,8 @@ title: 'Remapping keyboard keys to avoid Carpal Tunnel'
 description: 'I am terrible at optimizing my keyboard layout for anything. But off lately, my little finger has started hurting a little and I have been spent some time to…'
 pubDate: 'Nov 10, 2024'
 updatedDate: 'Nov 10, 2024'
+pubTime: '2024-11-10T21:01:36Z'
+updatedTime: '2024-11-10T21:01:37Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["General"]

@@ -3,6 +3,8 @@ title: 'Palindromic Substrings: Demystifying Programming Interview'
 description: 'Let us walk through an algorithm that counts the number of palindromes in a string and solve the Palindromic Substrings problem on Leetcode.'
 pubDate: 'Jan 07, 2021'
 updatedDate: 'Oct 10, 2023'
+pubTime: '2021-01-07T17:01:18Z'
+updatedTime: '2023-10-11T03:17:38Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Algorithms and Data Structures"]

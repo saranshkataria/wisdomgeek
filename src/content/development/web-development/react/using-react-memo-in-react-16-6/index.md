@@ -3,6 +3,8 @@ title: 'Using React.memo() in React 16.6'
 description: 'Everything you need to know about React.memo which was announced in React 16.6 from the why to the usage and possible customisations'
 pubDate: 'Oct 26, 2018'
 updatedDate: 'Oct 15, 2023'
+pubTime: '2018-10-26T08:22:20Z'
+updatedTime: '2023-10-16T00:00:02Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["React"]

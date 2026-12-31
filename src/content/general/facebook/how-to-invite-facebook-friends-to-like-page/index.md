@@ -3,6 +3,8 @@ title: 'How to invite all Facebook friends to like a page'
 description: 'This article tells you about how you can make use of a script to mass invite Facebook friends to like page.'
 pubDate: 'Apr 25, 2015'
 updatedDate: 'Apr 25, 2015'
+pubTime: '2015-04-25T10:55:44Z'
+updatedTime: '2015-04-25T10:55:44Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Facebook"]

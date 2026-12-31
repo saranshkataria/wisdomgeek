@@ -30,7 +30,9 @@ function getLastModDates() {
 
         if (frontmatterMatch) {
           const frontmatter = frontmatterMatch[1];
-          const updatedDateMatch = frontmatter.match(/updatedDate:\s*['"](.+?)['"]/);
+          const updatedDateMatch =
+            frontmatter.match(/updatedTime:\s*['"](.+?)['"]/) ??
+            frontmatter.match(/updatedDate:\s*['"](.+?)['"]/);
 
           if (updatedDateMatch) {
             const date = new Date(updatedDateMatch[1]);

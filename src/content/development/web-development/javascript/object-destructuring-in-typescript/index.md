@@ -3,6 +3,8 @@ title: 'Object destructuring in TypeScript'
 description: 'Object destructuring is a powerful ES 6 feature that can help developers write cleaner code. It allows us to extract properties from a JavaScript object into…'
 pubDate: 'Mar 28, 2024'
 updatedDate: 'Mar 28, 2024'
+pubTime: '2024-03-28T16:30:56Z'
+updatedTime: '2024-03-28T16:30:58Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]
