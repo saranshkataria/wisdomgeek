@@ -75,16 +75,31 @@ function legacySitemapPaths() {
 // Code block language labels; other languages (and plaintext) get no label
 const codeLanguageLabels = new Map([
   ["bash", "Bash"],
+  ["bat", "Batch"],
   ["cpp", "C++"],
+  ["csharp", "C#"],
   ["css", "CSS"],
+  ["diff", "Diff"],
+  ["docker", "Dockerfile"],
+  ["go", "Go"],
   ["graphql", "GraphQL"],
   ["html", "HTML"],
+  ["ini", "INI"],
   ["java", "Java"],
   ["javascript", "JavaScript"],
   ["json", "JSON"],
+  ["jsx", "JSX"],
+  ["powershell", "PowerShell"],
   ["proto", "Protobuf"],
   ["python", "Python"],
+  ["rust", "Rust"],
+  ["scss", "SCSS"],
+  ["sql", "SQL"],
+  ["toml", "TOML"],
+  ["tsx", "TSX"],
+  ["typescript", "TypeScript"],
   ["xml", "XML"],
+  ["yaml", "YAML"],
 ]);
 
 // Window-style dots in the code block bar, [fill, stroke], as on the WordPress site

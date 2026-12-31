@@ -30,6 +30,7 @@ const {
   pubTime,
   updatedTime,
   heroImage,
+  shareImage,
   author,
   categories,
   categoryPaths,
@@ -80,7 +81,7 @@ const searchThumbnail =
       title={title}
       seoTitle={seoTitle}
       description={description}
-      image={heroImage}
+      image={shareImage ?? heroImage}
       article={true}
       pubDate={pubTime ?? pubDate}
       modDate={updatedTime ?? updatedDate}

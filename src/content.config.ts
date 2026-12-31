@@ -19,6 +19,8 @@ const blog = defineCollection({
 		pubTime: z.coerce.date().optional(),
 		updatedTime: z.coerce.date().optional(),
 		heroImage: image().optional(),
+		// For link previews, if not the top image: the page prints the title on top of that one
+		shareImage: image().optional(),
 		author: z.string().optional(),
 		categories: z.array(z.string()).optional(),
 		// Names of the post's deepest category (in categoryPaths) and its ancestors, top level first

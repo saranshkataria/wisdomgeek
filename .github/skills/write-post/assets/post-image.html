@@ -1,0 +1,96 @@
+<!doctype html>
+<!-- Drawn by post.mjs in a headless browser: the top image of a post (without the
+     title, as the site prints it on top) and, below it, the one for link previews.
+     post.mjs fills in the {{…}} parts and cuts the two images out by their size -->
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<style>
+			@font-face {
+				font-family: "Roboto Slab";
+				src: url("data:font/woff2;base64,{{font}}") format("woff2");
+				font-weight: 100 900;
+			}
+			* {
+				box-sizing: border-box;
+				margin: 0;
+			}
+			body {
+				width: 1600px;
+				font-family: "Roboto Slab", serif;
+			}
+			.image {
+				position: relative;
+				overflow: hidden;
+				isolation: isolate;
+				color: white;
+				background:
+					radial-gradient(circle at 12% 0%, rgba(255, 255, 255, 0.2), transparent 45%),
+					linear-gradient(125deg, {{from}}, {{to}});
+			}
+			/* The logo is drawn in color on white: this makes it white on transparent */
+			.mark {
+				filter: invert(1) grayscale(1) brightness(4);
+				mix-blend-mode: screen;
+			}
+			.watermark {
+				position: absolute;
+				opacity: 0.2;
+			}
+
+			.hero {
+				width: 1600px;
+				height: 900px;
+			}
+			.hero .watermark {
+				right: 40px;
+				top: -10px;
+				height: 900px;
+			}
+
+			.share {
+				width: 1200px;
+				height: 630px;
+				padding: 60px 72px;
+				display: flex;
+				flex-direction: column;
+				justify-content: space-between;
+			}
+			.share .watermark {
+				right: -70px;
+				top: 20px;
+				height: 620px;
+				opacity: 0.14;
+			}
+			.site {
+				display: flex;
+				align-items: center;
+				gap: 20px;
+				font-size: 36px;
+				font-weight: 700;
+			}
+			.site .mark {
+				height: 84px;
+			}
+			.title {
+				max-width: 1000px;
+				font-size: {{titleSize}}px;
+				font-weight: 800;
+				line-height: 1.16;
+				letter-spacing: -0.02em;
+				text-wrap: balance;
+				overflow-wrap: anywhere;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="image hero">
+			<img class="mark watermark" src="data:image/png;base64,{{logo}}" alt="" />
+		</div>
+		<div class="image share">
+			<img class="mark watermark" src="data:image/png;base64,{{logo}}" alt="" />
+			<div class="site"><img class="mark" src="data:image/png;base64,{{logo}}" alt="" />Wisdom Geek</div>
+			<div class="title">{{title}}</div>
+		</div>
+	</body>
+</html>
