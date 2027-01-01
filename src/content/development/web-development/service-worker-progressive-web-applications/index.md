@@ -134,6 +134,6 @@ return fetch(event.request).then(function(response) {
 
 We make the request and then in the callback check if it is a valid response. If it is, then we add it to the cache, else we just return it. We are cloning the response because the response is a stream and it’s body can only be consumed once.
 
-And that is all you need to know about a basic service worker. There is a lot more to service workers than what can be covered in a single post. You can check this [MDN link](http://serviceworke.rs) for more configuration samples and in-depth dive of code samples.
+And that is all you need to know about a basic service worker. There is a lot more to service workers than what can be covered in a single post. You can check this [MDN link](https://github.com/mdn/serviceworker-cookbook) for more configuration samples and in-depth dive of code samples.
 
 Do let us know in comments below if you are planning to implement service workers. Or if you want a blog post about any advanced configurations for a service worker.

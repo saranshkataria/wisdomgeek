@@ -40,7 +40,7 @@ If you want to read more about how the reduce functionality works, we previously
 
 ## Array.prototype.groupBy
 
-Array.groupBy returns an object where each property has the key as the value returned by the arrow function and value as an array of objects matching the criteria.[](https://dmitripavlutin.com/javascript-array-group/#2-arraygroupbytomap)
+Array.groupBy returns an object where each property has the key as the value returned by the arrow function and value as an array of objects matching the criteria.
 
 ```javascript
 const groupedObject = array.groupBy((item, index, array) => {

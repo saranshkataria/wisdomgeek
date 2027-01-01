@@ -53,6 +53,6 @@ The biggest reason it works is that we end up gamifying our productivity and tri
 
 I also tend to get away from my screen during my breaks, take a walk, move around or just stretch and grab a snack.
 
-I use the [Chrome extension](https://chrome.google.com/webstore/detail/marinara-pomodoro%C2%AE-assist/lojgmehidjdhhbmpjfamhpkpodfcodef?hl=en) to track my Pomodoros though a simple timer works too. But the extension gives me analytics on my Pomodoros and makes it easier for me to stick to the Pomodoro technique.
+I use the [Chrome extension](https://github.com/schmich/marinara) to track my Pomodoros though a simple timer works too. But the extension gives me analytics on my Pomodoros and makes it easier for me to stick to the Pomodoro technique.
 
 And that is all there is to know about the Pomodoro technique. If you choose to implement it in your schedule, do let us know how it goes\!

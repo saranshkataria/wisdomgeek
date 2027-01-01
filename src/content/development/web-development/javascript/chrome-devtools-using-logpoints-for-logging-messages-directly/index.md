@@ -23,11 +23,7 @@ When it comes to debugging JavaScript in Chrome devtools, there are two differen
 
 All variables that are present in the current context can be logged using this.
 
-Here’s a video for the steps:
-
-> Logpoints: the best Chrome DevTools feature you aren’t using yet. [pic.twitter.com/m2h7rMknUx](https://t.co/m2h7rMknUx)
-> 
-> — danabra.mov (@dan\_abramov) [April 30, 2020](https://twitter.com/dan_abramov/status/1255692247061929991?ref_src=twsrc%5Etfw)
+The [Chrome DevTools documentation](https://developer.chrome.com/docs/devtools/javascript/breakpoints#log-loc) has these steps in more detail, along with a picture.
 
 This is particularly useful when dealing with third-party scripts which you cannot modify using your source code. Plus it saves a bunch of console.log/debugger cleanup once you are done debugging.
 

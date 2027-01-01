@@ -60,7 +60,7 @@ chmod 755 ~/zoom/zoombg.sh
 
 The script is ready. All we need to do is put it in a cron job which is a built-in time-based job scheduler. We need to decide a schedule for how frequently we want to change the Zoom virtual background. I do mine at 9:55 AM every day since my meetings start at 10 AM.
 
-If you are new to cron jobs, you can use the [generat](https://codebeautify.org/crontab-format)[or](https://corntab.com/) to help you. I use:
+If you are new to cron jobs, you can use the [generator](https://codebeautify.org/crontab-format) to help you. I use:
 
 ```
 55 9 * * 1-5 /Users/saranshkataria/zoom/zoombg.sh > /dev/null 2>&1

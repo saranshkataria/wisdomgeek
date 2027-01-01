@@ -20,11 +20,11 @@ Syntactically Awesome Stylesheets (sounds cool, no?) is a CSS pre-processor, tha
   
 SASS files have the extension .scss and these files are passed through a pre-processor which converts all of it into a .css file. It is to be noted that a css file is also a valid scss file (unless you are using the older version of SASS, which used to have files name by the extension .sass and were indentation based rather than looking similar to css). Otherwise, a scss file can contain a mixture of css and sass things.
 
-I personally use Visual Studio for development purposes and to compile SASS, I have the [Web Essentials](http://vswebessentials.com/) extension installed which automatically converts my files for me every time I hit the save button. If you have Visual Studio 2015 installed, the extension has been split into multiple parts and you need to install the [Web compiler](https://visualstudiogallery.msdn.microsoft.com/3b329021-cd7a-4a01-86fc-714c2d05bb6c) extension for this. For people not using VS, you can
+I personally use Visual Studio for development purposes and to compile SASS, I have the [Web Essentials](http://vswebessentials.com/) extension installed which automatically converts my files for me every time I hit the save button. If you have Visual Studio 2015 installed, the extension has been split into multiple parts and you need to install the [Web compiler](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebCompiler) extension for this. For people not using VS, you can
 
 - Use the Ruby SASS library (gem install sass) and then compile the scss file using sassc sass\_file\_name.scss css\_filename.css
 - Use [libsass](https://github.com/sass/libsass).
-- Use a GUI application, like [Compass](http://compass.kkbox.com/), [Hammer](http://hammerformac.com/) or [Scout](http://mhs.github.com/scout-app/)
+- Use a GUI application, like [Compass](http://compass.kkbox.com/), [Hammer](http://hammerformac.com/) or [Scout](https://scout-app.io/)
 
 The benefits of using SASS are:
 

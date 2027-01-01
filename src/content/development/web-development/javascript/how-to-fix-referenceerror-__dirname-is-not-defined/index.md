@@ -15,7 +15,7 @@ tags: []
 
 I recently tried to use `__dirname` inside a ES module. It turns out, that I cannot. It throws an error. So let us see how To Fix ReferenceError: \_\_dirname is not defined.
 
-For people who do not know what it is, let us first discuss what `__dirname` is.[](https://www.devbabu.com/author/chandan-tudu/)
+For people who do not know what it is, let us first discuss what `__dirname` is.
 
 `__dirname` is a global variable in Node.js that can be used to reference the directory name of the current module.
 
