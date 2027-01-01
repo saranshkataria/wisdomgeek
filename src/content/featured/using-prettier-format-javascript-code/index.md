@@ -2,9 +2,9 @@
 title: 'Using Prettier to format your JavaScript code'
 description: 'Prettier is an opinionated code formatter which makes the life of developers easier by automatically formatting your javascript files for you. This post should help you understand everything you need to know about using prettier in a project.'
 pubDate: 'Feb 15, 2018'
-updatedDate: 'Oct 15, 2023'
+updatedDate: 'Dec 31, 2026'
 pubTime: '2018-02-16T04:19:21Z'
-updatedTime: '2023-10-15T23:55:45Z'
+updatedTime: '2027-01-01T00:01:59Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Featured","JavaScript"]
@@ -76,30 +76,29 @@ You can either specify the options using command line arguments here if you are 
 
 And then you can invoke this as a part of your build step. And this will make all the changes in place.
 
-You can go one more step further and integrate prettier as a pre-commit hook in the project. You will need to install husky for this along with either lint-staged or pretty-quick. (Use lint-staged if you are using other tools on top of prettier like ESLint.) After installing these  packages as dev dependencies from NPM, you can add the following configuration to your package.json file:  
+You can go one more step further and integrate prettier as a pre-commit hook in the project. You will need to install husky for this along with either lint-staged or pretty-quick. (Use lint-staged if you are using other tools on top of prettier like ESLint.) After installing these packages as dev dependencies from NPM, run `npx husky init`. This creates a file called `.husky/pre-commit`, which has the commands that run before every commit. (You can read more about it in my post on [husky and pre-commit hooks](/development/web-development/javascript/enforcing-coding-standards-husky-pre-commit-hooks/).) All you need to do is replace its contents.
+
 For pretty-quick:
 
-```javascript
-"scripts": {
-    "precommit": "pretty-quick --staged"
-  }
+```bash
+npx pretty-quick --staged
 ```
 
 For lint-staged:
 
-```javascript
-"scripts": {
-   "precommit": "lint-staged",
-   "lint-staged": {
-    "*.{ts,js,css,json}": [
-       "prettier --write", 
-       "git add"
-     ]
-  }
+```bash
+npx lint-staged
+```
+
+lint-staged also needs the following configuration in your package.json file:
+
+```json
+"lint-staged": {
+  "*.{ts,js,css,json}": "prettier --write"
 }
 ```
 
-Do note that when you have prettier running as a pre-commit hook, it breaks staging hunks. A workaround (suggested on Reddit by [gocarsno](https://www.reddit.com/r/javascript/comments/7xqvae/using_prettier_to_format_your_javascript_code/dubchuc/)) would be to stashing all unstaged changes before committing (`git stash -k`)
+Do note that pretty-quick breaks staging hunks. If you have staged only a part of a file, it stops the commit. A workaround (suggested on Reddit by [gocarsno](https://www.reddit.com/r/javascript/comments/7xqvae/using_prettier_to_format_your_javascript_code/dubchuc/)) would be stashing all unstaged changes before committing (`git stash -k`). lint-staged does not have this problem.
 
 You can go even further by adding another check in the build step of your project. Facebook does this step and I saw it in one of the employees mention it in a conference talk. You can run prettier on the CI/CD server on the files and if the files output by prettier is different than what is checked in, the server fails the build because of it. It all depends on how aggressively you want to use it.
 
