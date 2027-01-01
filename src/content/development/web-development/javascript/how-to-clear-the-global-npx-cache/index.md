@@ -2,9 +2,9 @@
 title: 'How to clear the global npx cache'
 description: 'I have been using npx a lot lately, especially whenever I want to use a CLI tool. It is an excellent alternative to installing packages globally since it…'
 pubDate: 'Jun 02, 2024'
-updatedDate: 'Jun 02, 2024'
+updatedDate: 'Dec 31, 2026'
 pubTime: '2024-06-03T01:20:28Z'
-updatedTime: '2024-06-03T01:20:29Z'
+updatedTime: '2027-01-01T00:01:49Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]
@@ -15,7 +15,13 @@ tags: []
 
 I have been using npx a lot lately, especially whenever I want to use a CLI tool. It is an excellent alternative to installing packages globally since it installs them in a temporary cache instead.
 
-Even though it is installed in a temporary location, I figured it is a good idea to clear the cache once in a while. To do so, we can run the following command on a Mac:
+Even though it is installed in a temporary location, I figured it is a good idea to clear the cache once in a while. To do so, we can run the following command on any system:
+
+```bash
+npm cache npx rm --force
+```
+
+npm added this command in version 11.2, so it comes with Node.js 24 and newer. If `npm --version` shows an older one, we have to delete the folder ourselves. On a Mac or Linux:
 
 ```bash
 rm -rf ~/.npm/_npx
@@ -23,11 +29,11 @@ rm -rf ~/.npm/_npx
 
 And if we were on a Windows machine:
 
-```bash
-del /q /s %LocalAppData%/npm-cache/_npx
+```bat
+cmd /c rd /s /q "%LocalAppData%\npm-cache\_npx"
 ```
 
-If npx cache is not located at one of these locations and we want to find the exact location for it, we can also use the following command to do so.
+If the npx cache is not located at one of these locations and we want to find the exact location for it, we can also use the following command to do so. The `_npx` folder is inside the one it prints.
 
 ```bash
 npm config get cache
