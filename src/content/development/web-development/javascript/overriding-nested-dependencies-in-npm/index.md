@@ -52,13 +52,13 @@ If we wanted package A to always be 1.0.0, and package B at any depth beyond pac
   "overrides": {
     "package-a": {
       ".": "1.0.0",
-      "package-b": "1.0.0"
+      "package-b": "2.0.0"
     }
   }
 }
 ```
 
-If we wanted package B to be resolved as 2.0..0 when specified as a dependency of Package A at version 1.0.0:
+If we wanted package B to be resolved as 2.0.0 when specified as a dependency of Package A at version 1.0.0:
 
 ```javascript
 {
