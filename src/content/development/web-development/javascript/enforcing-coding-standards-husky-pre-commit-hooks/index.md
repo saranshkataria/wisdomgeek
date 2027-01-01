@@ -56,7 +56,7 @@ npx husky init
 
 This creates a `.husky` folder with a file called `pre-commit` in it. It also adds a `prepare` script to the project’s package.json, which installs the hooks for everyone who runs `npm install` in the project.
 
-Every hook is a file in that folder, named after the git hook. So for a pre-push hook, we would add a file called `pre-push`. The commands in it can be anything we want to run before the corresponding git action.
+Every hook is a file in that folder, named after the git hook. So for a pre-push hook, we would add a file called `pre-push`. These files are plain shell scripts, with one command per line, just like we would type them in the terminal. The commands can be anything we want to run before the corresponding git action.
 
 If we have npm scripts for running prettier and ESLint set up as:
 
@@ -68,17 +68,17 @@ If we have npm scripts for running prettier and ESLint set up as:
   },
 ```
 
-We can configure husky to run those before a commit happens by replacing the contents of `.husky/pre-commit` with:
+We can configure husky to run those before a commit happens. To do so, we open the file `.husky/pre-commit` and replace its contents (`npm test` by default) with:
 
 ```bash
 npm run prettier
 npm run lint
 ```
 
-If one of them fails, the commit is not created. This enforces the coding standards set using ESLint.
+They run one after the other. If one of them fails, husky stops there and the commit is not created. This enforces the coding standards set using ESLint.
 
 There is a catch with the formatting, though. Prettier changes the files on our disk, but git already has the old version of them staged, and that is what gets committed. The package [lint-staged](https://github.com/lint-staged/lint-staged) takes care of this. It runs the commands only on staged files and adds their changes to the commit. This also reduces the time it takes to lint the project.
 
-**Note:** Up to version 4, husky was configured using a husky key in the package.json. The current version ignores that key without any warning, and the hooks do not run. If your project still has one, the husky website explains [how to move to the new setup](https://typicode.github.io/husky/migrate-from-v4.html).
+**Note:** Up to version 4, the hooks were not files, but JSON: they were listed under a husky key in the package.json. The current version ignores that key without any warning, and the hooks do not run. If your project still has one, the husky website explains [how to move to the new setup](https://typicode.github.io/husky/migrate-from-v4.html).
 
 Using husky and git pre-commit hooks, we can thus enforce coding standards across our projects without manual interventions. Let us know in the comments below if you have any questions or other linting tips.

@@ -76,7 +76,7 @@ You can either specify the options using command line arguments here if you are 
 
 And then you can invoke this as a part of your build step. And this will make all the changes in place.
 
-You can go one more step further and integrate prettier as a pre-commit hook in the project. You will need to install husky for this along with either lint-staged or pretty-quick. (Use lint-staged if you are using other tools on top of prettier like ESLint.) After installing these packages as dev dependencies from NPM, run `npx husky init`. This creates a file called `.husky/pre-commit`, which has the commands that run before every commit. (You can read more about it in my post on [husky and pre-commit hooks](/development/web-development/javascript/enforcing-coding-standards-husky-pre-commit-hooks/).) All you need to do is replace its contents.
+You can go one more step further and integrate prettier as a pre-commit hook in the project. You will need to install husky for this along with either lint-staged or pretty-quick. (Use lint-staged if you are using other tools on top of prettier like ESLint.) After installing these packages as dev dependencies from NPM, run `npx husky init`. This creates a file called `.husky/pre-commit`, a shell script with the commands that run before every commit. (You can read more about it in my post on [husky and pre-commit hooks](/development/web-development/javascript/enforcing-coding-standards-husky-pre-commit-hooks/).) All you need to do is open that file and replace its contents.
 
 For pretty-quick:
 
