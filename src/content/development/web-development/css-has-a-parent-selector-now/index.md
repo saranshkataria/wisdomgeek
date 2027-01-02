@@ -1,6 +1,6 @@
 ---
 title: 'CSS :has a parent selector now'
-description: 'CSS now includes a :has selector that allows us to apply styles on the basis of what is happening inside an element. Let us take a look at this parent selector.'
+description: 'The CSS parent selector is :has(). To style a parent based on its child, use it like div:has(img), which only matches a div with an image inside.'
 pubDate: 'Nov 12, 2022'
 updatedDate: 'Oct 10, 2023'
 pubTime: '2022-11-12T23:04:24Z'

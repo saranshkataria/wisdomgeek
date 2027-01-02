@@ -33,7 +33,7 @@ Chrome devtools stores historical references to the last five DOM elements that 
 
 Here is what this looks like:
 
-![](./dollar-sign-debugging.gif)
+![Animation of the Chrome DevTools console. At first, $0 is undefined. After clicking on a few elements in the Elements tab, $0 prints the last one, $1 the one before it and $2 the one before that](./dollar-sign-debugging.gif)
 
 ## $(selector \[, startNode\]) aka alias for the query selector function
 

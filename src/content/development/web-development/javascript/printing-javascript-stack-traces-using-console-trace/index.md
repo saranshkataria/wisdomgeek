@@ -1,6 +1,6 @@
 ---
 title: 'Printing JavaScript stack traces using console.trace'
-description: 'The console object in JavaScript has a lot more useful functions than the most frequently used console.log method. Debugging errors and finding execution flow…'
+description: 'To print a stack trace in JavaScript, call console.trace(), or log error.stack if you have an error. Both show function names, files and line numbers.'
 pubDate: 'Jan 26, 2022'
 updatedDate: 'Oct 10, 2023'
 pubTime: '2022-01-26T17:21:37Z'

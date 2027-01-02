@@ -1,6 +1,6 @@
 ---
 title: 'Node.js introduces node: protocol imports'
-description: 'Node.js recently introduced a node: protocol for built-in modules. Built-in node modules can now be imported by prefixing the node: protocol prefix. So…'
+description: 'The node: prefix in imports such as node:fs/promises loads the built-in Node.js module, never a package from node_modules. It works in require() since Node 16.'
 pubDate: 'Dec 23, 2021'
 updatedDate: 'Oct 10, 2023'
 pubTime: '2021-12-23T19:39:39Z'

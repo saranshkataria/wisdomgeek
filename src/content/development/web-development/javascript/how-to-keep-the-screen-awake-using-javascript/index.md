@@ -1,6 +1,6 @@
 ---
 title: 'How to keep the screen awake using JavaScript'
-description: 'Some new features in JavaScript are great to see, and the wake lock API is one of those. It allows us to interact with the host system and can help the…'
+description: 'To keep the screen awake with JavaScript, call navigator.wakeLock.request(''screen''). Switching tabs releases the lock, so request it again on visibilitychange.'
 pubDate: 'Mar 05, 2024'
 updatedDate: 'Mar 05, 2024'
 pubTime: '2024-03-06T00:51:32Z'

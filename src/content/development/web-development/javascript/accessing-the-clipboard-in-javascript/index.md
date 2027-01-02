@@ -17,7 +17,7 @@ Developers are probably the laziest people on the planet. And of all the things,
 
 You would have probably come across this while copying code off of a website, or an API key, or copying links from Google Drive:  
 
-![](./image.png)
+![The Get link dialog of Google Drive, with a Copy link button](./image.png)
 
 ## The clipboard API
 

@@ -31,7 +31,7 @@ emojiRegex.test('😊'); // true
 
 And it has good browser support as well:
 
-![](./screen-shot-2021-12-01-at-11.14.44-pm.png)
+![The Can I use table for Unicode property escapes in regular expressions. The current versions of Edge, Firefox, Chrome, Safari and Opera support them, which covers 93.91% of all users. Internet Explorer does not](./screen-shot-2021-12-01-at-11.14.44-pm.png)
 
 And if we wanted to do a replace, we can do:
 

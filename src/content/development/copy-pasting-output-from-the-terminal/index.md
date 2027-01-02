@@ -1,6 +1,6 @@
 ---
 title: 'Copy/Pasting output from the terminal'
-description: 'Manually copy-pasting the output of a terminal command with a mouse/trackpad feels tedious. It is more convenient to use commands to do so. And we can save the…'
+description: 'To copy terminal output to the clipboard, put | pbcopy after the command on a Mac, | clip on Windows, or | xsel --clipboard --input on Linux.'
 pubDate: 'May 15, 2024'
 updatedDate: 'May 15, 2024'
 pubTime: '2024-05-15T22:36:23Z'

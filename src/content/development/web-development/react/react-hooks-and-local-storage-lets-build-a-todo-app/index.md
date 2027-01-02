@@ -1,6 +1,6 @@
 ---
 title: 'React Hooks and Local Storage: Let’s build a ToDo app'
-description: 'React hooks have been around for quite some time. They have been widely adopted by the React community since then and have started becoming the defacto for…'
+description: 'To keep a React todo list in local storage, load the saved items as the initial useState value and save them in useEffect whenever they change.'
 pubDate: 'Aug 25, 2020'
 updatedDate: 'Oct 11, 2023'
 pubTime: '2020-08-25T15:41:08Z'

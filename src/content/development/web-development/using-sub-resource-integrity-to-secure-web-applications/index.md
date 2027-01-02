@@ -1,6 +1,6 @@
 ---
 title: 'Using Sub Resource Integrity to secure web applications'
-description: 'Sub Resource Integrity (SRI) is a security feature that can be used to validate that the resources that the browser is fetching have not been manipulated.'
+description: 'To use Subresource Integrity, set the script tag''s integrity attribute to sha384- plus the file''s hash and add crossorigin. Browsers then block a changed file.'
 pubDate: 'Jul 08, 2021'
 updatedDate: 'Oct 10, 2023'
 pubTime: '2021-07-08T17:31:14Z'
@@ -83,6 +83,6 @@ const compiler = webpack({
 
 All major browsers (no, IE is not included in that list) support SRI. It does not break in IE though, so it is definitely a must-have tool to avoid security risks.
 
-![](./image.png)
+![MDN's browser compatibility table for the integrity attribute. Chrome 45, Edge 17, Firefox 43, Opera and Safari 11.1 support it, and so do most mobile browsers. Internet Explorer does not](./image.png)
 
 And that is all you need to know about Sub Resource Integrity and how to use it\!

@@ -1,6 +1,6 @@
 ---
 title: 'How to write comments in React (JSX)?'
-description: 'I was recently trying to comment out some logic inside my JSX to add context about what a potentially complex logic. I then realized that comments in JSX are…'
+description: 'To write comments in React JSX, wrap them in curly braces: {/* comment */}. HTML comments do not work, and after // the closing brace goes on the next line.'
 pubDate: 'Oct 15, 2022'
 updatedDate: 'Oct 25, 2023'
 pubTime: '2022-10-15T20:11:01Z'

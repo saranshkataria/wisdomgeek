@@ -1,7 +1,7 @@
 ---
 title: 'Fixing “node: –openssl-legacy-provider is not allowed in node_options” error'
 seoTitle: 'Fixing “node: –openssl-legacy-provider is not allowed in node_options” error'
-description: 'I recently ran into the “node: –openssl-legacy-provider is not allowed in node_options” error while working with Node 17. It occurs when the environment…'
+description: 'When --openssl-legacy-provider is not allowed in NODE_OPTIONS, run unset NODE_OPTIONS on Mac and Linux, or set NODE_OPTIONS= in the Windows Command Prompt.'
 pubDate: 'Oct 13, 2023'
 updatedDate: 'Oct 17, 2023'
 pubTime: '2023-10-14T04:30:52Z'

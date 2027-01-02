@@ -1,6 +1,6 @@
 ---
 title: 'Using utility types for transforming TypeScript types'
-description: 'TypeScript provides some built-in utility types that help facilitate transformations of types from one form to another. Let us learn more about them.'
+description: 'TypeScript utility types build one type from another. Partial makes all properties optional, Pick keeps only the keys you name, and Omit removes them.'
 pubDate: 'May 20, 2021'
 updatedDate: 'Oct 10, 2023'
 pubTime: '2021-05-20T16:00:03Z'

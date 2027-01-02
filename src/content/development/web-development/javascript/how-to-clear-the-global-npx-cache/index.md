@@ -1,6 +1,6 @@
 ---
 title: 'How to clear the global npx cache'
-description: 'I have been using npx a lot lately, especially whenever I want to use a CLI tool. It is an excellent alternative to installing packages globally since it…'
+description: 'To clear the npx cache, run npm cache npx rm --force. On npm versions before 11.2, delete the _npx folder in ~/.npm instead, or in npm-cache on Windows.'
 pubDate: 'Jun 02, 2024'
 updatedDate: 'Jan 01, 2027'
 pubTime: '2024-06-03T01:20:28Z'

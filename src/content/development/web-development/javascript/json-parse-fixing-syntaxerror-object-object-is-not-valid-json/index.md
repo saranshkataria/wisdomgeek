@@ -1,6 +1,6 @@
 ---
 title: 'JSON.parse(): Fixing ‘SyntaxError: “[object Object]” is not valid JSON’'
-description: 'SyntaxError: “[object Object]” is not valid JSON: usually happens when the value being passed to JSON.parse is not a string value. Let’s see how we can fix it.'
+description: 'The error [object Object] is not valid JSON means JSON.parse() got an object, not a string. Use the object directly, or call JSON.stringify() before saving it.'
 pubDate: 'Oct 22, 2023'
 updatedDate: 'Oct 22, 2023'
 pubTime: '2023-10-22T23:45:44Z'

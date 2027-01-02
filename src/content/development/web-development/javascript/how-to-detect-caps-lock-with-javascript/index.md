@@ -1,7 +1,7 @@
 ---
 title: 'How to detect caps lock with JavaScript'
 seoTitle: 'How to detect caps lock with JavaScript'
-description: 'The need to verify and notify the user if the Caps Lock key is on is fairly common. It is particularly significant when constructing password inputs because…'
+description: 'To detect caps lock with JavaScript, call event.getModifierState(''CapsLock'') in a keyup listener on the password field. It returns true while caps lock is on.'
 pubDate: 'Feb 11, 2024'
 updatedDate: 'Feb 11, 2024'
 pubTime: '2024-02-11T11:25:55Z'

@@ -1,7 +1,7 @@
 ---
 title: 'Creating new TypeScript types using template literal types'
 seoTitle: 'Creating new TypeScript types using template literal types'
-description: 'TypeScript is way more powerful than I give it credit for. I recently learned about creating new TypeScript types using template literal types, and I was pretty…'
+description: 'TypeScript template literal types combine string unions: ${Attribute}-${SubAttribute} in backticks gives every pair, such as margin-top and padding-left.'
 pubDate: 'Feb 05, 2024'
 updatedDate: 'Feb 05, 2024'
 pubTime: '2024-02-05T16:12:59Z'
