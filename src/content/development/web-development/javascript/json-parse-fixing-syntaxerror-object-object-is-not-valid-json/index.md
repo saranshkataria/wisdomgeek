@@ -2,9 +2,9 @@
 title: 'JSON.parse(): Fixing ‘SyntaxError: “[object Object]” is not valid JSON’'
 description: 'The error [object Object] is not valid JSON means JSON.parse() got an object, not a string. Use the object directly, or call JSON.stringify() before saving it.'
 pubDate: 'Oct 22, 2023'
-updatedDate: 'Oct 22, 2023'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2023-10-22T23:45:44Z'
-updatedTime: '2023-10-22T23:45:45Z'
+updatedTime: '2027-01-02T02:26:58Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]
@@ -65,13 +65,13 @@ const response = await fetch("https://dummyjson.com/products/1");
 const text = response.text(); 
 const parsedData = JSON.parse(text);
 
-// Uncaught SyntaxError: "[object Object]" is not valid JSON
+// Uncaught SyntaxError: Unexpected token 'o', "[object Promise]" is not valid JSON
 ```
 
-If we check the type of jsonData:
+If we check the type of text:
 
 ```javascript
-console.log(typeof jsonData);
+console.log(typeof text);
 // object
 ```
 
@@ -82,8 +82,10 @@ const response = await fetch("https://dummyjson.com/products/1");
 const text = await response.text(); 
 const parsedData = JSON.parse(text);
 
-// {id: "1", .... }
+// {id: 1, .... }
 ```
+
+If we use `response.json()` instead of `response.text()`, the data is already parsed for us. Passing it to JSON.parse leads to the “\[object Object\]” error again, so we do not need JSON.parse in that case.
 
 If the value being passed is a string and we still are getting an error, the string might not be a valid JSON:
 
@@ -91,7 +93,7 @@ If the value being passed is a string and we still are getting an error, the str
 // let us assume this is initialized somewhere else
 const objectString = '{ "https://wisdomgeek.com" }';
 
-const parsedObject = JSON.parse(object);
+const parsedObject = JSON.parse(objectString);
 // Uncaught SyntaxError: Expected ':' after property name in JSON at position 27
 ```
 

@@ -2,9 +2,9 @@
 title: 'Partial Matching in Jest'
 description: 'For a partial match in Jest, use expect.objectContaining() for objects and expect.arrayContaining() for arrays, inside toEqual() or toHaveBeenCalledWith().'
 pubDate: 'Oct 25, 2023'
-updatedDate: 'Oct 25, 2023'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2023-10-25T14:26:33Z'
-updatedTime: '2023-10-25T14:26:33Z'
+updatedTime: '2027-01-02T02:27:00Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]
@@ -15,7 +15,7 @@ tags: [{ name: "jest", slug: "jest" }]
 
 Jest has the ability to check for partial matches on arrays and objects. Let us see how to do partial matching in Jest.
 
-`expect` has powerful matcher methods for partial matching, and they can also be combined with the `tohavebeencalledwith` method.
+`expect` has powerful matcher methods for partial matching, and they can also be combined with the `toHaveBeenCalledWith` method.
 
 ## Matching objects partially using `expect.objectContaining`
 
@@ -31,7 +31,7 @@ test('should match website name', () => {
     expect(website).toEqual(expect.objectContaining({
         name: 'Wisdom Geek'
     }));
-d});
+});
 ```
 
 The above test will pass if the name attribute matches in the test. The other key-value pairs in the object have no relevance to the outcome of the test.
@@ -53,10 +53,10 @@ test('should match website attributes', () => {
     };
         
     expect(website).toEqual(expect.objectContaining({
-        name: 'Wisdom Geek'
+        name: 'Wisdom Geek',
         url: 'https://www.wisdomgeek.com',
     }));
-d});
+});
 ```
 
 Is more readable and maintainable than
@@ -82,13 +82,14 @@ test('should match author name in nested object', () => {
         }
     };
 
-    expect(nestedObject).toEqual(
+    expect(website).toEqual(
         expect.objectContaining({
             author: expect.objectContaining({
                 name: 'Saransh Kataria',
             }),
         })
     );
+});
 ```
 
 As long as the author name matches, the above test will always pass.
@@ -130,7 +131,7 @@ This can then be used to check that the array does have all the elements that it
 ```javascript
 test('should contain wisdomgeek in given array', () => {
     const array = [
-        'irrelevant', 
+        'foo', 
         'wisdomgeek',
     ];
 

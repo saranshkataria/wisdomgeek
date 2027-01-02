@@ -1,10 +1,11 @@
 ---
-title: 'How to format a Number as Currency using ES2015'
+title: 'How to format a Number as Currency in JavaScript'
+seoTitle: 'How to format a Number as Currency in JavaScript'
 description: 'To format a number as currency in JavaScript, use new Intl.NumberFormat(''en-US'', { style: ''currency'', currency: ''USD'' }).format(10000). It returns $10,000.00.'
 pubDate: 'Mar 04, 2021'
-updatedDate: 'Oct 10, 2023'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2021-03-05T05:17:31Z'
-updatedTime: '2023-10-11T01:50:55Z'
+updatedTime: '2027-01-02T02:26:57Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]
@@ -13,7 +14,7 @@ categoryPaths: ["development/web-development/javascript"]
 tags: [{ name: "ecmascript", slug: "ecmascript" }, { name: "es2015", slug: "es2015" }, { name: "es6", slug: "es6" }, { name: "javascript", slug: "javascript" }, { name: "number formatting", slug: "number-formatting" }, { name: "string formatting", slug: "string-formatting" }]
 ---
 
-The process to format a number as currency can be a tedious task. It feels like a small task, but the number of lines and the edge cases can keep on increasing when considering factors such as internationalization and different formatting standards. Luckily, ES2015 introduced an internationalization API which can make the process to format a number as currency super easy.
+The process to format a number as currency can be a tedious task. It feels like a small task, but the number of lines and the edge cases can keep on increasing when considering factors such as internationalization and different formatting standards. Luckily, JavaScript has an internationalization API which can make the process to format a number as currency super easy.
 
 ## Writing our own formatting function
 
@@ -21,7 +22,6 @@ We can surely put together a hacky function for this, right?
 
 ```javascript
 let formatCurrency = (val, currency) => {
-    let val;    
     switch (currency) {
         case 'USD':
             val = `$ ${val}`;
@@ -61,18 +61,18 @@ console.log(formatCurrency(1000,'USD'));
 
 The challenges with this approach are:
 
-- There are a bunch of currencies (~300)
-- Some currencies use ‘.’ as the separator between thousands instead of ‘,’
-- Those currencies use ‘,’ as the step separator  
-  “$ 1000.05” would be “€ 1.000,05” in german euros
-- Some currencies have the thousand’s separators at custom positions  
-  1000000 would be ₹10,00,000.00″ instead of $1,000,000.00″
+- There are a bunch of currencies (~180)
+- Some countries use ‘.’ as the separator between thousands instead of ‘,’
+- Those countries use ‘,’ as the decimal separator  
+  “€ 1,000.05” would be “1.000,05 €” in Germany
+- Some countries have the thousand’s separators at custom positions  
+  1000000 would be ₹10,00,000.00 in India instead of ₹1,000,000.00
 
 And so on and so forth. We do not want to be testing across all currencies and across all browsers.
 
 ## Formatting using the locale string (the better way)
 
-Before ES2015 and the internationalization API, we could still format a Number as currency making use of locale and string formatting. A locale is a collection of parameters that allow the developer to specify region specific attributes such as:
+The internationalization API allows us to format a Number as currency making use of locale and string formatting. A locale is a collection of parameters that allow the developer to specify region specific attributes such as:
 
 - Currency format
 - Date-time format
@@ -90,7 +90,7 @@ console.log(
 ); // '$10,000.00'
 ```
 
-This worked fine and was recommended before the ECMAScript internationalization API came into the picture. However, some (older) browsers use the system locale instead of the locale specified as a parameter. Also, since toLocaleString is a method for string manipulation in general, it is not a performant option. Thus, the Intl.NumberFormat specification was brought in, and it is the preferred way to format a number as currency in JavaScript.
+This works fine for a single number. However, toLocaleString looks up the data of the locale every time we call it, so it is not a performant option if we have a lot of numbers. With Intl.NumberFormat, we can create the format once and then reuse it for all of them. Thus, it is the preferred way to format a number as currency in JavaScript.
 
 ## Format a number as currency using Intl.NumberFormat
 

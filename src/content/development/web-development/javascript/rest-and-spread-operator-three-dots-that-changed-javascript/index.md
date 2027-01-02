@@ -2,9 +2,9 @@
 title: 'Rest and Spread operator: Three dots that changed JavaScript'
 description: 'Rest and spread operators in JavaScript are opposites: rest collects values into an array or object, spread unpacks them. {...a, ...b} merges two objects.'
 pubDate: 'Oct 17, 2019'
-updatedDate: 'Oct 15, 2023'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2019-10-17T14:06:00Z'
-updatedTime: '2023-10-16T00:06:03Z'
+updatedTime: '2027-01-02T02:27:01Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Development","JavaScript","Web Development"]
@@ -22,7 +22,7 @@ It is the process of collecting an indefinite number of arguments as an array.
 For example, if we were to write a function that adds all the arguments it is passed, we can use rest parameter like this:
 
 ```javascript
-function sum(…args) {
+function sum(...args) {
   return args.reduce((previousTotal, current) => {
     return previousTotal + current;
   });
@@ -32,9 +32,9 @@ sum(1,2) // prints 3
 sum(1,2,3) // prints 6
 ```
 
-Using the spread operator allowed us to convert the arguments to an array and thus we could use array functions on it even though the sum function was invoked by comma-separated values.
+Using the rest parameter allowed us to get the arguments as an array and thus we could use array functions on it even though the sum function was invoked by comma-separated values.
 
-**Note that** you could have replicated similar behavior by using the `arguments` keyword that exists but arguments provides you with an array-like object and not an array. So using array methods like `map`, `reduce` etc. is not an option there. Another downside is that it cannot be used in arrow functions since there is no concept of `this` when it comes to arrow functions.
+**Note that** you could have replicated similar behavior by using the `arguments` keyword that exists but arguments provides you with an array-like object and not an array. So using array methods like `map`, `reduce` etc. is not an option there. Another downside is that it cannot be used in arrow functions since they do not have an `arguments` object of their own.
 
 #### **Spread operator**
 
@@ -52,7 +52,7 @@ const numbers = [1, 2, 3];
 console.log(sum(...numbers)); // prints 6
 ```
 
-Instead of accessing elements individually like `numbers[0]`, `numbers[1]` and `numbers[2]`, we let the spread operator do that for us. You can apply the spread operator to all iterables such as arrays, objects, sets, maps etc.
+Instead of accessing elements individually like `numbers[0]`, `numbers[1]` and `numbers[2]`, we let the spread operator do that for us. You can apply the spread operator to all iterables such as arrays, strings, sets, maps etc. Objects can be spread as well, but only inside another object.
 
 **Note that** even though spread operator can be applied to different data types, you cannot mix these, that is `[...{key:1}]` is still going to throw an error.
 
@@ -60,7 +60,7 @@ Now that you are all caught up with the operators, let’s look at some practica
 
 ## 1\. Copying an array
 
-This is the most common use case for spread operator. For creating a deep copy of an array, you can now simply do:
+This is the most common use case for spread operator. For creating a shallow copy of an array, you can now simply do:
 
 ```javascript
 let copy = [...arr]
@@ -75,7 +75,7 @@ const falseCopy = [...original];
 falseCopy[1][0] = 1;
 falseCopy[0] = 3;
 
-console.log(original[1][0]); // would return 1 instead of 3
+console.log(original[1][0]); // would return 1 instead of 2
 console.log(original[0]); //would still be 1
 ```
 
@@ -93,10 +93,6 @@ Since a Set only stores unique elements, we remove the duplicates from the origi
 
 Similarly, you can convert iterable objects to arrays if you need to use the array methods. Like if you want to do filtering on a set, you can make it work like:
 
-```
-let elementsStartingWithA = [...new Set(arr)].filter(e => e.startsWith('a')); 
-```
-
 ```javascript
 let elementsStartingWithA = [...new Set(arr)].filter(e => e.startsWith('a')); 
 ```
@@ -111,7 +107,7 @@ let concat = [...arr1, ...arr2];
 
 ## 4\. Slicing an array
 
-Spread operator can also be used to slice elements as well. If we want to remove the first element at the beginning of an array:
+The rest operator can also be used to slice an array. If we want to remove the first element at the beginning of an array:
 
 ```javascript
 let [firstElement, ...remainingArray] = arr; 
@@ -151,10 +147,8 @@ The only difference is that if both the objects have the same keys, the rightmos
 
 This one is getting deep into the weeds but is simply an amazing application and needs to be mentioned. You can conditionally add properties to a new object that you are creating by making use of the spread operator along with short circuit evaluation:
 
-This one is getting deep into the weeds but is simply an amazing application and needs to be mentioned. You can conditionally add properties to a new object that you are creating by making use of the spread operator along with short circuit evaluation:
-
 ```javascript
-let conditionalMerge = {...obj1, ...(condition ? obj2 : {})}}
+let conditionalMerge = {...obj1, ...(condition ? obj2 : {})}
 ```
 
 We only spread the object if the condition is truthy, and hence the true and false can be replaced with conditions and only if the conditions are met, those values will get added to the resulting conditionalMerge object. For a concrete example since this is a bit nifty to wrap your head around, the following statement:
@@ -203,10 +197,10 @@ console.log(a); // 1
 console.log(b); // [2, 3]
 ```
 
-You can even assign default values when doing destructuring to incorporate null checks inside the destructuring assignment itself.
+You can even assign default values when doing destructuring. They are used when the object does not have that key.
 
 ```javascript
-const { { keyWithDefaultValue } } = {
+const { keyWithDefaultValue } = {
     keyWithDefaultValue: "default value", 
     ...objectToBeCopiedFrom
 }
