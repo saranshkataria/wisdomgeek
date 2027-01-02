@@ -2,9 +2,9 @@
 title: 'Natural Language Processing – A 30,000 feet view'
 description: 'A basic NLP pipeline has four steps: clean the text, reduce words to their root, turn them into numbers and train a machine learning model on the result.'
 pubDate: 'Nov 24, 2020'
-updatedDate: 'Jan 18, 2022'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2020-11-24T15:42:50Z'
-updatedTime: '2022-01-19T07:22:57Z'
+updatedTime: '2027-01-02T03:19:35Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Data Science","Machine Learning"]
@@ -15,13 +15,13 @@ tags: [{ name: "Artificial Intelligence", slug: "artificial-intelligence" }, { n
 
 Natural Language Processing has gained a lot of popularity owing to an exponential increase in unstructured data generation. Here are some fun data to give you context –
 
-- The world sees 682 million tweets per day
-- There exists 1.2 million new data producing social media users each day
+- The world sees [around 350 million tweets](https://www.socialmediatoday.com/news/spacex-filing-provides-insight-into-x-grok-and-xai/820945/) per day
+- There are [around 400,000 new](https://datareportal.com/social-media-users) data producing social media users each day
 - Up to 80% of the data on the Internet is unstructured
 
-From the above facts, it is fair to say that the internet generates a lot of unstructured/semi-structured data ranging from tweets to Facebook and YouTube comments, newspaper articles, and other text-heavy research papers. Additionally, owing to the pandemic, brands have now started to focus their attention online. Consequently, analyzing reviews, comments, and engaging with the audience regularly has become paramount to build brand equity and ensure a positive consumer sentiment.
+From the above facts, it is fair to say that the internet generates a lot of unstructured/semi-structured data ranging from tweets to Facebook and YouTube comments, newspaper articles, and other text-heavy research papers. Additionally, since the pandemic, brands focus a lot more of their attention online. Consequently, analyzing reviews, comments, and engaging with the audience regularly has become paramount to build brand equity and ensure a positive consumer sentiment.
 
-Working on structured data formats is easy because we know the schema and format. The data is clean and free from any anomalies. However, there are a lot of constraints when it comes to raw data. Some of them are –
+Working on structured data formats is easy because we know the schema and format. The data is also usually cleaner. However, there are a lot of constraints when it comes to raw data. Some of them are –
 
 - Inconsistent data (no clear schema/pattern)
 - Data is not clean (may contain emojis and special characters)
@@ -53,7 +53,7 @@ Let us understand each one of them in detail.
 
 As mentioned earlier, raw data on the internet comes in various shapes and sizes. As is the case with several tweets and YouTube comments, there can be a lot of punctuations, stop-words, short-hands and emojis in the text. For example, here is one of the comments from a video on YouTube.
 
-```
+```text
 "Of course D and what was that? Film editing software ✂️🤣😂🤣😂😂🤣🤣😂🤣"
 ```
 
@@ -74,7 +74,7 @@ After removing all the stop-words from the sentence above, we get ‘run’, ‘
 
 However, there is a catch. Lemmatization is considered better than stemming because stemming simply chops off the letters other than the root word, irrespective of whether the word exists in the language or not. Lemmatization, on the other hand, understands the context in which the word is used and hence, restores the root of the word actually found in the language.
 
-For example, consider two words – **boats** and **boating**. Performing stemming would result in the same root word – **Boat**. Whereas lemmatization will produce two root words – **Boat** and **Boating**. Similarly, for mouse and mice, stemming will yield **mouse** and **mice**, but lemmatization will yield **mouse**
+For example, consider two words – **boats** and **boating**. Performing stemming would result in the same root word – **Boat**. Whereas lemmatization will produce two root words – **Boat** and **Boating**. Similarly, for mouse and mice, stemming will yield **mous** (which is not even a word) and **mice**, but lemmatization will yield **mouse** for both.
 
 There are several ways to perform stemming. Some of the most commonly used stemming methods are Porter Stemmer and Snowball stemmer.
 
@@ -92,7 +92,7 @@ There are more sophisticated algorithms to perform vectorization on text data. T
 
 At the end of step 3, we will have a dataframe (or a N-dimensional feature vector) that can be used as an input to the machine learning model. It is up to the data scientist to choose a machine learning algorithm that best fits the use case. For example, if the problem statement is to classify whether a given email is SPAM or not, one can use random forest or decision trees to classify data.
 
-Hurray, we have reached to the end of the article.
+Hurray, we have reached the end of the article.
 
 This article aims to familiarize you with the concept of NLP. The field of NLP is very vast and the article does not cover even a small portion of it. I do not claim to be entirely accurate in the description of the concepts either. I have tried to put my understanding into words for you to benefit from it. This article is enough to understand the overall schema of how NLP works, what is the process.
 

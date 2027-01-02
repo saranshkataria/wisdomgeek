@@ -13,7 +13,7 @@ categoryPaths: ["development/web-development/javascript"]
 tags: [{ name: "javascript", slug: "javascript" }]
 ---
 
-ES2019 introduced two methods on the array prototype that would make life so much simpler for developers. These are flat() and flatmap() which help in flattening arrays.
+ES2019 introduced two methods on the array prototype that would make life so much simpler for developers. These are flat() and flatMap() which help in flattening arrays.
 
 ## Array.prototype.flat()
 

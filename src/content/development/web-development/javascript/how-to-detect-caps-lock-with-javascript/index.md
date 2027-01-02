@@ -3,9 +3,9 @@ title: 'How to detect caps lock with JavaScript'
 seoTitle: 'How to detect caps lock with JavaScript'
 description: 'To detect caps lock with JavaScript, call event.getModifierState(''CapsLock'') in a keyup listener on the password field. It returns true while caps lock is on.'
 pubDate: 'Feb 11, 2024'
-updatedDate: 'Feb 11, 2024'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2024-02-11T11:25:55Z'
-updatedTime: '2024-02-11T11:25:56Z'
+updatedTime: '2027-01-02T03:19:38Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]
@@ -16,7 +16,7 @@ tags: []
 
 The need to verify and notify the user if the Caps Lock key is on is fairly common. It is particularly significant when constructing password inputs because users do not realize they are typing with their caps lock on. Let us see how to detect caps lock with JavaScript to do so.
 
-There is a method called `getmodifierState` that is available on `KeyboardEvent` that we can use to do so. This can be accessed inside an event listener for a keyboard-related event:
+There is a method called `getModifierState` that is available on `KeyboardEvent` that we can use to do so. This can be accessed inside an event listener for a keyboard-related event:
 
 ```javascript
 document.querySelector('input[type=password]')
@@ -28,4 +28,4 @@ document.querySelector('input[type=password]')
 });
 ```
 
-And that piece of code tells us how to detect caps lock using JavaScript. We could have used the  `'keydown'` method instead of using `'keyup'` if we wanted to. But keyup has better browser support, so we prefer using that instead. Let us know in the comments if you have any questions.
+And that piece of code tells us how to detect caps lock using JavaScript. We could have used the `'keydown'` event instead of using `'keyup'` if we wanted to. Both of them have the same browser support. Let us know in the comments if you have any questions.
