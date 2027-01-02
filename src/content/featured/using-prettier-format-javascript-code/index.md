@@ -98,7 +98,7 @@ lint-staged also needs the following configuration in your package.json file:
 }
 ```
 
-Do note that pretty-quick breaks staging hunks. If you have staged only a part of a file, it stops the commit. A workaround (suggested on Reddit by [gocarsno](https://www.reddit.com/r/javascript/comments/7xqvae/using_prettier_to_format_your_javascript_code/dubchuc/)) would be stashing all unstaged changes before committing (`git stash -k`). lint-staged does not have this problem.
+Do note that pretty-quick breaks staging hunks. If you have staged only a part of a file, it stops the commit. A workaround would be stashing all unstaged changes before committing (`git stash -k`). lint-staged does not have this problem.
 
 You can go even further by adding another check in the build step of your project. Facebook does this step and I saw it in one of the employees mention it in a conference talk. You can run prettier on the CI/CD server on the files and if the files output by prettier is different than what is checked in, the server fails the build because of it. It all depends on how aggressively you want to use it.
 
