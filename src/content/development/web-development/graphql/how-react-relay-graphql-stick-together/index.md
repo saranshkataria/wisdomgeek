@@ -63,7 +63,7 @@ export default createFragmentContainer(
 );
 ```
 
-As can be seen above, the TodoInput component is defining its data dependencies in its definition and the values being fetched are rendered there itself. You can read more about this example in the [documentation here](https://facebook.github.io/relay/docs/en/fragment-container.html).
+As can be seen above, the TodoInput component is defining its data dependencies in its definition and the values being fetched are rendered there itself. You can read more about this example in the [documentation here](https://web.archive.org/web/20180904015125/http://facebook.github.io/relay/docs/en/fragment-container.html).
 
 If you are already familiar with JSX, Relay adds the data fetching logic in the same component as well. This might seem unconventional at the first look but helps in querying for only the data that you need. This colocation of data fetching inside the component helps you reason if that property is even required in the component or not. If not, you can safely remove it and be sure that it will not impact anything else.
 

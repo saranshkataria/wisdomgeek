@@ -42,9 +42,9 @@ The new Doom has got a feature known as glory kill. In this mode, when you stagg
 
 Onto the graphics of the game, they will leave you awestruck. Id Software has been a master at creating amazing textures since day 1, as can be seen from RAGE as well. But Doom 4 just blows it all away. The textures are so beautiful and this game has been coined as the most realistic any game can get in terms of graphics. The game utilizes the id Tech 6 engine, developed by John Carmack, the co-founder of Id Software.
 
-Also, the music has also changed and feels much more aggressive as compared to the older version. Here’s the new version of the same song [At Doom’s Gate’s](https://www.youtube.com/watch?v=j05hzwQf8pA), this is just a trailer, hear this out if you’re an EDM or metal fan and then just do the math, that if this is just the intro song, what more the game will throw at you.  
+Also, the music has also changed and feels much more aggressive as compared to the older version. Here’s the new version of the same song [At Doom’s Gate’s](https://www.youtube.com/watch?v=Lp-TdtDYGAA), this is just a trailer, hear this out if you’re an EDM or metal fan and then just do the math, that if this is just the intro song, what more the game will throw at you.  
 Comparision  
-At Doom Gate’s- OLD, [NEW](https://www.youtube.com/watch?v=j05hzwQf8pA)
+At Doom Gate’s- OLD, [NEW](https://www.youtube.com/watch?v=Lp-TdtDYGAA)
 
 ## Similarities with the old Doom series
 

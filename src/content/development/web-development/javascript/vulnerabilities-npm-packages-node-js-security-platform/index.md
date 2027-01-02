@@ -2,9 +2,9 @@
 title: 'Finding vulnerabilities in NPM packages using node.js security platform'
 description: 'More and more projects are using node for development today. Hence scanning for node.js security vulnerabilities becomes an important part of workflow.'
 pubDate: 'Apr 04, 2017'
-updatedDate: 'Apr 04, 2017'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2017-04-05T03:49:06Z'
-updatedTime: '2017-04-05T03:49:06Z'
+updatedTime: '2027-01-02T00:12:24Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]
@@ -13,7 +13,9 @@ categoryPaths: ["development/web-development/javascript"]
 tags: [{ name: "node", slug: "node" }, { name: "node secuirty", slug: "node-secuirty" }, { name: "node security platform", slug: "node-security-platform" }, { name: "node.js security", slug: "node-js-security" }]
 ---
 
-Since npm is an open platform, anyone can publish packages to it. And thus the security impact of using npm in an application can make some people paranoid. Since a lot of projects today are written using node, node.js security should become an important part of your workflow. [Node security platform](https://nodesecurity.io/) is one such tool that provides a method to check the npm packages that you have installed for known vulnerabilities. You can also use retire.js but a security scanner from node would be preferred by most.
+**Update 1/1/2027:** npm acquired the Node Security Platform in 2018 and [shut it down](https://blog.npmjs.org/post/175511531085/insert-title-here) later that year, so the commands in this post do not work anymore. npm now has the same check built in. All you need to do is run [npm audit](https://docs.npmjs.com/cli/commands/npm-audit/) in the project directory.
+
+Since npm is an open platform, anyone can publish packages to it. And thus the security impact of using npm in an application can make some people paranoid. Since a lot of projects today are written using node, node.js security should become an important part of your workflow. [Node security platform](https://web.archive.org/web/20171014101746/https://nodesecurity.io/) is one such tool that provides a method to check the npm packages that you have installed for known vulnerabilities. You can also use retire.js but a security scanner from node would be preferred by most.
 
 For using node security platform, all you need to do is use the command `nspcheck` in your command line . And the command line will report any known vulnerabilities if they are found in the project. To install it, you just need to run the command `npm install –g nsp` or if you are using yarn, `yarn global add nsp`. After that, a simple `nsp check` in the project directory will check the packages installed for known security vulnerabilities, and report them if found.
 

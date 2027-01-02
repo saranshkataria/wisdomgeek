@@ -19,7 +19,7 @@ But we are in the 21st century, and the philosophy behind web publishing has cha
 
 Platforms like Medium and LinkedIn provide a chance for your content to not get lost in the noise as they have an existing audience which increases the chances of your content getting discovered. So you get the opportunity for some real engagement.
 
-And as far as the negative SEO aspect of it goes, the thinking is incorrect. As far as you are not spamming the posts with multiple links, duplicate content on these platforms should not have any effect on your SEO rankings. A blogger Ryan Battles conducted [an experiment](https://ryanbattles.com/post/reposting-content) in which he cross posted all his posts on Medium and LinkedIn. The results show that all his posts got indexed and none was removed due to duplicate content.
+And as far as the negative SEO aspect of it goes, the thinking is incorrect. As far as you are not spamming the posts with multiple links, duplicate content on these platforms should not have any effect on your SEO rankings. A blogger Ryan Battles conducted [an experiment](https://web.archive.org/web/20161007091112/https://ryanbattles.com/post/reposting-content) in which he cross posted all his posts on Medium and LinkedIn. The results show that all his posts got indexed and none was removed due to duplicate content.
 
 So, if you are looking to expand your audience, cross posting does not seem to have many cons. Though you need to keep in mind that
 

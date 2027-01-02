@@ -56,7 +56,7 @@ gatsby new gatsby-starter-blog-wisdomgeek https://github.com/gatsbyjs/gatsby-sta
 
 The above command pulls all the files needed by us to get up and running with our Gatsby site along with some configuration files.
 
-It is also worth noting that this is where the rich ecosystem comes into the picture as well. The URL that we used above is of the default starter but can be replaced with any other community-created starter. There is a huge list of starters that you can choose from according to your needs. To see a complete list of all the starters, you can visit [this link](http://gatsbyjs.org/starters/).
+It is also worth noting that this is where the rich ecosystem comes into the picture as well. The URL that we used above is of the default starter but can be replaced with any other community-created starter. There is a huge list of starters that you can choose from according to your needs. To see a complete list of all the starters, you can visit [this link](https://www.gatsbyjs.com/starters/).
 
 The above command will create a folder named gatsby-starter-blog-wisdomgeek in our current directory and we will open it in our editor. Running the command yarn develop in this location will run our project. If we navigate to http://localhost:8000/ in our browser, we would see the Gatsby app up and running.
 
@@ -204,7 +204,5 @@ const Layout: React.FunctionComponent<HeaderProps> = ({
 We will be doing the same change across all TypeScript files. This ensures that we have converted all source code to TypeScript interfaces. All the TS errors should be gone once these changes are made.
 
 And Voila! Those would be the last set of changes that we would need to make! We now have a working Gatsby project configured using TypeScript and ESLint\!
-
-You can browse the files [here](https://github.com/saranshkataria/gatsby-starter-blog-wisdomgeek/tree/57adccb0375abb903fb04f9ccbcc66c927782ec9) to see what the complete project looks like.
 
 Let us know in the comments section if you have any questions. Or if there is anything more that you would like added to this post.

@@ -85,9 +85,7 @@ The first phrase would rush your conversation directly to the end. The second on
 
 But, avoid being too interrogative and prefer open ended-questions over simple yes/no ones.  
   
-Socially engineer the other person, appear more open and interested. I do not think I can explain it better than Gilfoyle explaining it in this episode of Silicon Valley xD
-
-<iframe title="Silicon Valley - Gilfoyle vs HR [Part 2]" width="740" height="416" src="https://www.youtube.com/embed/ItFi_08B4wc?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+Socially engineer the other person, appear more open and interested. I do not think I can explain it better than [Gilfoyle explaining it](https://www.youtube.com/watch?v=Ub5BCFm90Sg) in the episode “Tethics” of Silicon Valley xD
 
 (I just love this character from Silicon Valley.)
 

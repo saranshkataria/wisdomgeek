@@ -30,7 +30,7 @@ This would look something like this:
 const useMyReducer = applyMiddleware(useReducer, [logging, thunks, ...]);
 ```
 
-You can read more about this approach as part of this GitHub [issue](https://github.com/streamich/react-use/issues/164). The final implementation can be found [here](https://github.com/streamich/react-use/blob/master/src/createReducer.ts).
+You can read more about this approach as part of this GitHub [issue](https://github.com/streamich/react-use/issues/164). The final implementation can be found [here](https://github.com/streamich/react-use/blob/master/src/factory/createReducer.ts).
 
 2\. We can create a [custom react hook](/development/web-development/react/how-to-write-your-own-custom-react-hooks/) which internally implements useReducer and gives us the functionality of passing in the middlewares as a parameter.
 
