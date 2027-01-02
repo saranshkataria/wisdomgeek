@@ -2,9 +2,9 @@
 title: 'Automatic batching in React 18 helps avoid re-rendering'
 description: 'Remember the earlier versions of React that used to batch multiple state updates inside event handlers such as click or change to avoid multiple re-renders?'
 pubDate: 'Jan 13, 2022'
-updatedDate: 'Oct 10, 2023'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2022-01-13T15:21:45Z'
-updatedTime: '2023-10-10T23:34:15Z'
+updatedTime: '2027-01-02T00:26:51Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["React"]
@@ -51,7 +51,9 @@ ReactDOM.render(<App />, document.getElementById("root"));
 to
 
 ```javascript
-ReactDOM.createRoot(rootNode).render(<App />);
+import { createRoot } from "react-dom/client";
+
+createRoot(document.getElementById("root")).render(<App />);
 ```
 
 And this enables batch updates automatically.
