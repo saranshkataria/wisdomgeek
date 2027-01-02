@@ -2,9 +2,9 @@
 title: 'How to keep the screen awake using JavaScript'
 description: 'To keep the screen awake with JavaScript, call navigator.wakeLock.request(''screen''). Switching tabs releases the lock, so request it again on visibilitychange.'
 pubDate: 'Mar 05, 2024'
-updatedDate: 'Mar 05, 2024'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2024-03-06T00:51:32Z'
-updatedTime: '2024-03-06T00:56:51Z'
+updatedTime: '2027-01-02T03:19:39Z'
 heroImage: './hero.webp'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]
@@ -57,6 +57,6 @@ document.addEventListener('visibilitychange', async () => {
 A couple of things to keep in mind:
 
 - The API is only available when the application is served over HTTPS.
-- Though this API has been around for quite some time, not all browsers support it. You can check [MDN compatibility](https://developer.mozilla.org/en-US/docs/Web/API/WakeLock/request#browser_compatibility) to see which ones do. At the time of writing this article, firefox and Safari on iOS are not supported.
+- All major browsers support this API now. Firefox was the last one to add it, in version 126 (May 2024). In web apps on the iOS home screen, it needs iOS 18.4 or later. You can check [MDN compatibility](https://developer.mozilla.org/en-US/docs/Web/API/WakeLock/request#browser_compatibility) for the details.
 
 This is a great feature to use on devices to ensure that the device does not go to sleep.
