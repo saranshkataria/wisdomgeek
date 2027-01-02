@@ -2,9 +2,9 @@
 title: 'How to write comments in React (JSX)?'
 description: 'To write comments in React JSX, wrap them in curly braces: {/* comment */}. HTML comments do not work, and after // the closing brace goes on the next line.'
 pubDate: 'Oct 15, 2022'
-updatedDate: 'Oct 25, 2023'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2022-10-15T20:11:01Z'
-updatedTime: '2023-10-25T12:05:55Z'
+updatedTime: '2027-01-02T02:27:02Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["React"]
@@ -15,7 +15,7 @@ tags: [{ name: "javascript", slug: "javascript" }, { name: "jsx", slug: "jsx" },
 
 I was recently trying to comment out some logic inside my JSX to add context about what a potentially complex logic. I then realized that comments in JSX are weird. So, how to write comments in React (JSX)?
 
-You cannot use HTML comments because they are parsed as DOM nodes:
+You cannot use HTML comments because JSX does not support them, and the code will not even compile:
 
 ```javascript
 const doesNotWork = () => {
@@ -34,7 +34,7 @@ To write comments in React (JSX), we need to wrap them in curly braces.
 
 ```javascript
 const doesWork = () => {
-  return {/* this works */ }
+  return <div>{/* this works */}</div>
 }
 ```
 

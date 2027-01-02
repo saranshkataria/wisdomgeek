@@ -2,9 +2,9 @@
 title: 'Using Sub Resource Integrity to secure web applications'
 description: 'To use Subresource Integrity, set the script tag''s integrity attribute to sha384- plus the file''s hash and add crossorigin. Browsers then block a changed file.'
 pubDate: 'Jul 08, 2021'
-updatedDate: 'Oct 10, 2023'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2021-07-08T17:31:14Z'
-updatedTime: '2023-10-11T01:02:53Z'
+updatedTime: '2027-01-02T02:27:06Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["Web Development"]
@@ -21,7 +21,7 @@ Sub Resource Integrity allows providing a hash of the file which must match when
 
 ## How to use Sub Resource Integrity
 
-As mentioned before, a hash needs to be added to the script tag. The browser then compares the script filed that gets downloaded has the same hash or not.
+As mentioned before, a hash needs to be added to the script tag. The browser then checks if the script file that gets downloaded has the same hash or not.
 
 ```javascript
 <script src="https://example.com/example-framework.js"
@@ -43,40 +43,41 @@ Sub Resource Integrity can be generated using OpenSSL. The file’s contents nee
 cat example-framework.js | openssl dgst -sha384 -binary | openssl base64 -A
 ```
 
+The value of the integrity attribute is `sha384-` followed by this output. Do not leave out the prefix: without it, the browser only shows an error in the console, and executes the file even if it has been modified.
+
 Or there are [online tools](https://www.srihash.org/) available to do so as well.
 
 ## SRI and Webpack
 
 As with all things Webpack, there is a plugin to generate Sub Resource Integrity tags automatically. Since we avoid adding tags manually when using Webpack any way, this plugin becomes useful in handling the hash generation process.
 
-Install the plugin:
+Install the plugin. It works together with html-webpack-plugin, which adds the script tags to our HTML, so we need that one as well:
 
 ```bash
-npm install webpack-subresource-integrity — save-dev
+npm install webpack-subresource-integrity html-webpack-plugin --save-dev
 ```
 
 or
 
 ```bash
-yarn add --dev webpack-subresource-integrity
+yarn add --dev webpack-subresource-integrity html-webpack-plugin
 ```
 
 In the webpack.config.js file, add:
 
 ```javascript
-import SRIPlugin from 'webpack-subresource-integrity';
+const HtmlWebpackPlugin = require('html-webpack-plugin');
+const { SubresourceIntegrityPlugin } = require('webpack-subresource-integrity');
 
-const compiler = webpack({
-  output: { 
-    crossOriginLoading: 'anonymous'
+module.exports = {
+  output: {
+    crossOriginLoading: 'anonymous',
   },
   plugins: [
-    new SRIPlugin({
-      hashFuncNames: ['sha256', 'sha384'],
-      enabled: process.env.NODE_ENV === 'production',
-    }),
+    new HtmlWebpackPlugin(),
+    new SubresourceIntegrityPlugin(),
   ],
-});
+};
 ```
 
 ## Browser Support

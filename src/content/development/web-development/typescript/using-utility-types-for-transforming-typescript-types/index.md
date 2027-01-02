@@ -2,9 +2,9 @@
 title: 'Using utility types for transforming TypeScript types'
 description: 'TypeScript utility types build one type from another. Partial makes all properties optional, Pick keeps only the keys you name, and Omit removes them.'
 pubDate: 'May 20, 2021'
-updatedDate: 'Oct 10, 2023'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2021-05-20T16:00:03Z'
-updatedTime: '2023-10-11T01:18:19Z'
+updatedTime: '2027-01-02T02:27:05Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["TypeScript"]
@@ -29,8 +29,6 @@ let helloWorldMessage: MyString = 'Hello Wisdom Geek';
 
 Type generics are used to create reusable type aliases. Let us say we had an identity function which returns whatever value is passed back in:
 
-Type generics are used to create reusable type aliases. Let us say we had an identity function which returns whatever value is passed back in:
-
 ```javascript
 const identity = (arg: string): string => arg;
 ```
@@ -44,7 +42,7 @@ const identity = (arg: any): any => arg;
 But that reduces the type information of the argument and thus, the whole benefit of using TypeScript gets lost. We want to capture the type of the argument in a way that we can use it to denote the return type. This is where generics come into the picture. We will use a type variable that works on types instead of values.
 
 ```javascript
-const identity = (arg: Type): Type => arg;
+const identity = <Type>(arg: Type): Type => arg;
 ```
 
 We specify the type of the function when we are invoking it:
@@ -57,7 +55,7 @@ Now that we know these basics, let us dive into the built-in utility type functi
 
 ## Built-in utility types in TypeScript
 
-Before we jump into the utility types, it is important to note that these are available 4.0 onwards without the need of any additional packages.
+Before we jump into the utility types, it is important to note that these are a part of TypeScript and are available without the need of any additional packages.
 
 ### Partial
 
@@ -107,7 +105,7 @@ type BlogPost = {
   author: string;
 }
 
-type BlogPost = Readonly<PartialBlogPost>;
+type ReadonlyBlogPost = Readonly<BlogPost>;
 /* same as {
   readonly title: string;
   readonly author: string;
@@ -171,7 +169,7 @@ If all types have the same value, the Record version of declaration is a bit mor
 
 ### Extract
 
-This extracts a type by including only the keys which are present in both given types.
+This extracts a type by including only the members of a union which are assignable to the second type.
 
 ```javascript
 type T0 = Extract<"a" | "b" | "c", "a" | "f">;
@@ -180,18 +178,18 @@ type T1 = Extract<string | number | (() => void), Function>;
      // type T1 = () => void
 ```
 
-It can be thought of as an intersection of two types. It can be useful in cases where you want to find the common base of two types.
+It can be thought of as what two unions have in common. It can be useful in cases where you want to narrow a union down to certain types.
 
 ### Exclude
 
-This is the opposite of Extract. It excludes keys which are duplicates in given types.
+This is the opposite of Extract. It excludes the members of a union which are assignable to the second type.
 
 ```javascript
 type T0 = Exclude<"a" | "b" | "c", "a">;
      // type T0 = "b" | "c"
 
 type T1 = Exclude<string | number | (() => void), Function>;
-     // type T2 = string | number
+     // type T1 = string | number
 ```
 
 ### NonNullable
@@ -208,6 +206,6 @@ type T1 = NonNullable<string[] | null | undefined>;
 
 ## Conclusion
 
-These are the most commonly used utility types for transforming TypeScript types. There are a few others, such as Parameters, ConstructorParameters, ReturnType, and InstanceType, which exist but are not frequently used. You can check their usage here if you are interested.
+These are the most commonly used utility types for transforming TypeScript types. There are a few others, such as Parameters, ConstructorParameters, ReturnType, and InstanceType, which exist but are not frequently used. You can check their usage in the [TypeScript handbook](https://www.typescriptlang.org/docs/handbook/utility-types.html) if you are interested.
 
 If you have any questions about using any of these types, drop a comment below.

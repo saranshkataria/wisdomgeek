@@ -2,9 +2,9 @@
 title: 'React Hooks and Local Storage: Let’s build a ToDo app'
 description: 'To keep a React todo list in local storage, load the saved items as the initial useState value and save them in useEffect whenever they change.'
 pubDate: 'Aug 25, 2020'
-updatedDate: 'Oct 11, 2023'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2020-08-25T15:41:08Z'
-updatedTime: '2023-10-11T15:47:40Z'
+updatedTime: '2027-01-02T02:27:03Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["React"]
@@ -21,19 +21,19 @@ In this post, we will learn about two hooks (useState and useEffect) by building
 
 ## Initial setup before getting into React Hooks
 
-We will be using Create React App to build this simple application. Assuming we have bootstrapped a new application using either of the commands:
+We will be using Vite to build this simple application. Assuming we have bootstrapped a new application using either of the commands:
 
 ```bash
-npx create-react-app todo-list-react-hooks-demo
+npm create vite@latest todo-list-react-hooks-demo -- --template react
 ```
 
 or
 
 ```bash
-yarn create react-app todo-list-react-hooks-demo
+yarn create vite todo-list-react-hooks-demo --template react
 ```
 
-We can then open the directory, and then start working in here. Before getting started with the hooks part of the application, let us have the skeleton for the To-Do application in place. We will be having two different sections on the page. The top one will be for displaying the existing items in the to-do list and the bottom one will be to add items to the above list. Let us start with the top section and create it without any hooks related functionality.
+We can then open the directory, run `npm install` or `yarn`, and then start working in here. All our components will be .jsx files in the src folder, next to the App.jsx file that is already there. Before getting started with the hooks part of the application, let us have the skeleton for the To-Do application in place. We will be having two different sections on the page. The top one will be for displaying the existing items in the to-do list and the bottom one will be to add items to the above list. Let us start with the top section and create it without any hooks related functionality.
 
 ### Item component
 
@@ -66,8 +66,8 @@ const ItemList = ({ items }) => {
     <div className="items-container">
       <ul>
         {items.map((item) => (
-          <li>
-            <Item key={item} item={item} />
+          <li key={item}>
+            <Item item={item} />
           </li>
         ))}
       </ul>
@@ -99,9 +99,11 @@ const App = () => {
     </div>
   );
 }
+
+export default App;
 ```
 
-These should complete our initial setup of the application. If we run `yarn start` at this point, we will see an unordered list containing item 1 and item 2 on the screen. The App component is where we will have all our state-related information. It is our smart component with information about the application state. Now that we have the boilerplate ready, it is time to hook things in\!
+These should complete our initial setup of the application. If we run `npm run dev` or `yarn dev` at this point, we will see an unordered list containing item 1 and item 2 on the screen. The App component is where we will have all our state-related information. It is our smart component with information about the application state. Now that we have the boilerplate ready, it is time to hook things in\!
 
 ## First React hook: useState
 
@@ -178,7 +180,7 @@ const addItem = (item) => {
 
 ```
 
-We have destructured the existing items array, added the newly created item at the end of the array, and passed this new array to our setItems function that we learned about earlier. People experienced with React should find this syntax familiar. There is not a lot of React hooks related stuff happening here apart from the setter function that we already know about by now.
+We have spread the existing items array, added the newly created item at the end of the array, and passed this new array to our setItems function that we learned about earlier. People experienced with React should find this syntax familiar. There is not a lot of React hooks related stuff happening here apart from the setter function that we already know about by now.
 
 We can also remove the default values from the useState initialization since we have everything in place to add new items using the application now.
 
@@ -200,6 +202,7 @@ const Item = ({ item, removeItem }) => {
   );
 };
 
+export { Item as default };
 ```
 
 The ItemList component will have a similar change of taking the remove item prop in and passing it to the Item component. Then, we will define the remove item function in the parent component as:
@@ -242,7 +245,7 @@ useEffect(() => {
 
 This sets a key-value pair in our local storage with the key being items and the value being a JSON representation of our items.
 
-Next, when we are initializing the items in the app component, we will first check if there are any items in local storage or not. If there are, we will pass those to the setState function, else we will default to an empty array.
+Next, when we are initializing the items in the app component, we will first check if there are any items in local storage or not. If there are, we will pass those to the useState function, else we will default to an empty array.
 
 So the following piece of code:
 
@@ -261,7 +264,7 @@ We passed the same key (items) to localStorage.getItem as the one we had used be
 
 This should get our application up and running.
 
-Since loading from local storage is a synchronous process, our code works fine. But if we were to use an asynchronous method of loading the items, we would have had to use the useEffect hook for that as well. So let us do that next.
+Since loading from local storage is a synchronous process, our code works fine. But if we were to use an asynchronous method of loading the items, we would have had to use the useEffect hook for that as well. So let us see what that would look like, and keep using local storage for it.
 
 ```javascript
 const [items, setItems] = useState([]);
@@ -296,7 +299,7 @@ useEffect(() => {
   }, [items]);
 ```
 
-Thus, this will solve our problem of circular reference and we are good to go. But we can do better\!
+This looks like it will solve our problem of circular reference, but it does not. JSON.parse creates a new array every time, and React compares arrays by reference and not by their contents. So for React, the items change every time the effect runs, and the cycle still goes on.
 
 Since we only want the values to be loaded from local storage on the initial application render, we need something like componentDidMount.
 
@@ -313,7 +316,17 @@ useEffect(() => {
   }, []);
 ```
 
-Thus we get to the desired result of loading from local storage only once on application load and this solves all our optimization problems too.
+Thus we get to the desired result of loading from local storage only once on application load.
+
+But there is a catch if we use this together with the effect that saves the items. On the initial render, items is still an empty array, and that is what gets saved to local storage. During development, React’s Strict Mode then runs all effects a second time. This time, we load the empty array, and our items are gone.
+
+So for local storage, we will stick to passing the saved items to useState. We can still make sure that it is only read once: if we pass a function to useState, React only calls it on the initial render.
+
+```javascript
+const [items, setItems] = useState(
+  () => JSON.parse(localStorage.getItem('items')) || []
+);
+```
 
 Now that we know about the dependency array, it will be a good practice to add it to the effect that we were using to save the items to save to local storage as well.
 
@@ -323,7 +336,7 @@ useEffect(() => {
   }, [items]);
 ```
 
-This also helps us understand why we did not merge the two calls in one single useEffect function. Since we have different conditions to trigger these effects on, we create multiple useEffect react hooks for them. This also helps keep all related code in a single function block and makes it more readable and maintainable.
+If we did load the items in an effect, we would not merge the two calls in one single useEffect function. Since we have different conditions to trigger these effects on, we create multiple useEffect react hooks for them. This also helps keep all related code in a single function block and makes it more readable and maintainable.
 
 Our App component will finally look like this:
 
@@ -334,7 +347,9 @@ import './App.css';
 import ItemList from './ItemList';
 
 function App() {
-  const [items, setItems] = useState([]);
+  const [items, setItems] = useState(
+    () => JSON.parse(localStorage.getItem('items')) || []
+  );
   const addItem = (item) => {
     // assuming no duplicates for demo purposes
     setItems([...items, item]);
@@ -343,13 +358,6 @@ function App() {
   const removeItem = (itemToBeDeleted) => {
     setItems(items.filter((item) => itemToBeDeleted !== item));
   };
-
-  useEffect(() => {
-    const items = JSON.parse(localStorage.getItem('items'));
-    if (items) {
-      setItems(items);
-    }
-  }, []);
 
   useEffect(() => {
     localStorage.setItem('items', JSON.stringify(items));
@@ -371,24 +379,23 @@ export default App;
 
 ### Cleaning up resources used in useEffect
 
-Though this is something we will not be needing for our small application. But it is a common practice to clean up resources when a component is being unmounted. In a class-based scenario, we used the componentDidUnmount method to do so.
+Though this is something we will not be needing for our small application. But it is a common practice to clean up resources when a component is being unmounted. In a class-based scenario, we used the componentWillUnmount method to do so.
 
 useEffect provides a similar functionality too. And since we will be doing all our side effects related computations inside an effect. It makes sense to have the cleanup code inside the same function as well. That makes everything reside inside a single function, increasing readability and maintainability overall.
 
-To do so, we return a function from the function that we pass to useEffect.
+To do so, we return a function from the function that we pass to useEffect. If our component were to get a source as a prop and subscribe to it:
 
 ```javascript
-useEffect(( {source} ) => {
+useEffect(() => {
   const subscription = source.subscribe();
   return () => {
     // Clean up the subscription
     subscription.unsubscribe();
   };
-});
-
+}, [source]);
 ```
 
-The clean-up function is then executed whenever the component will be removed from the UI. Thus preventing memory likes like we are used to in React applications. This also ensures cleaning up of resources in case of multiple renders of the component.
+The clean-up function is then executed whenever the component will be removed from the UI. Thus preventing memory leaks like we are used to in React applications. This also ensures cleaning up of resources in case of multiple renders of the component.
 
 We will not be using this in our application since there is no need for it, but for completeness’s sake, it was important for us to know about the existence of this cleanup part as well.
 
@@ -396,7 +403,7 @@ We will not be using this in our application since there is no need for it, but 
 
 And that tells us everything we need to know about the 2 most common react hooks: useState and useEffect\!
 
-You can find a completed version of the To-Do application [here](https://github.com/saranshkataria/todo-list-react-hooks-demo/tree/845eb6b2ad9d12888748efb76ff7b6b08c087f6f) if you want to refer it. The react hooks documentation has a great [reference page](https://reactjs.org/docs/hooks-reference.html) that comes in handy while working with hooks.
+You can find a completed version of the To-Do application [here](https://github.com/saranshkataria/todo-list-react-hooks-demo/tree/845eb6b2ad9d12888748efb76ff7b6b08c087f6f) if you want to refer it. It uses Create React App and React 16, where loading the items in an effect still worked. The react hooks documentation has a great [reference page](https://react.dev/reference/react/hooks) that comes in handy while working with hooks.
 
 We talk about [useContext](/development/web-development/react/learning-context-api-and-the-usecontext-react-hook/) in a separate post about context API and also discuss [useReducer](/development/web-development/react/understanding-the-usereducer-hook-in-react/) in a different post. Feel free to check those out too.
 

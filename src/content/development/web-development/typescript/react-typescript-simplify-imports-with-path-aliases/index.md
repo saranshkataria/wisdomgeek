@@ -2,9 +2,9 @@
 title: 'React TypeScript: Simplify Imports with Path Aliases'
 description: 'TypeScript path aliases shorten ../../../../components to @components in your imports. Add @components/* and its folder to the paths option in tsconfig.json.'
 pubDate: 'Jan 27, 2024'
-updatedDate: 'Jan 27, 2024'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2024-01-27T09:45:49Z'
-updatedTime: '2024-01-27T09:45:51Z'
+updatedTime: '2027-01-02T02:27:04Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["TypeScript"]
@@ -35,42 +35,54 @@ import { ComponentButton } from '@components/ComponentButton';
 
 ## Setup
 
-In a TypeScript project, we can set path aliases in the tsconfig.json file located at the project’s root.
+In a TypeScript project, we can set path aliases in the tsconfig.json file located at the project’s root. In an app that was created using Vite, it is the tsconfig.app.json file instead.
 
-We’ll need to add a ‘paths’ attribute inside the ‘compilerOptions’ key in the tsconfig.json file:
+We’ll need to add a ‘paths’ attribute inside the ‘compilerOptions’ key in that file:
 
 ```json
 {
   "compilerOptions": {
-    "baseUrl": ".",
     "paths": {
-      "@components/*": ["src/components/*"]
+      "@components/*": ["./src/components/*"]
     }
   }
 }
 ```
 
-The configuration above tells the TypeScript compiler to interpret imports with “@components/*” to correspond to the “src/comoponents/*” directory.
+The configuration above tells the TypeScript compiler to interpret imports with `@components/*` to correspond to the `src/components/*` directory.
 
 We can then strategically expand the aliases as the application grows in size. Here’s an example of an updated section in the tsconfig.json that includes additional aliases:
 
 ```json
 {
   "compilerOptions": {
-    "baseUrl": "src",
     "paths": {
-      "@components/*": ["components/*"],
-      "@shared/*": ["components/common/shared/*"],
-      "@views/*": ["views/*"],
-      "@hooks/*": ["hooks/*"],
-      "@services/*": ["services/*"],
-      "@utilities/*": ["utilities/*"]
+      "@components/*": ["./src/components/*"],
+      "@shared/*": ["./src/components/common/shared/*"],
+      "@views/*": ["./src/views/*"],
+      "@hooks/*": ["./src/hooks/*"],
+      "@services/*": ["./src/services/*"],
+      "@utilities/*": ["./src/utilities/*"]
     }
   }
 }
 ```
 
-In this example, the ‘baseUrl’ attribute simplifies the alias definitions, referencing the “src” directory as the root for all specified paths.
+TypeScript only uses these aliases to check our types, it does not change the imports. So the bundler needs to know about the aliases as well. Starting with Vite 8, we can tell Vite to read them from the same file, using the vite.config.ts file:
+
+```typescript
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({
+  plugins: [react()],
+  resolve: {
+    tsconfigPaths: true,
+  },
+});
+```
+
+With webpack or an older version of Vite, we need to add the same aliases under `resolve.alias` instead. Next.js reads them from the tsconfig.json file on its own.
 
 ## Conclusion
 

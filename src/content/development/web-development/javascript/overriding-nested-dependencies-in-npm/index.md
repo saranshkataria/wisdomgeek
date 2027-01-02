@@ -2,9 +2,9 @@
 title: 'Overriding nested dependencies in NPM'
 description: 'To override a nested dependency in npm 8.3 or later, set its version under overrides in the root package.json, either everywhere or only under one package.'
 pubDate: 'Jan 18, 2022'
-updatedDate: 'Oct 10, 2023'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2022-01-18T15:37:11Z'
-updatedTime: '2023-10-10T23:32:17Z'
+updatedTime: '2027-01-02T02:26:59Z'
 heroImage: './hero.jpeg'
 author: 'Saransh Kataria'
 categories: ["JavaScript"]
@@ -69,6 +69,8 @@ If we wanted package B to be resolved as 2.0.0 when specified as a dependency of
   }
 }
 ```
+
+**Note:** In the last two examples, package A is also a direct dependency of our project. So its version under `dependencies` needs to be exactly `1.0.0` as well, without the `^` that npm adds by default. Otherwise, npm stops with an `EOVERRIDE` error.
 
 This overrides and enforces the version of the nested dependency and can be useful if we want to patch a dependency with a security issue or just ensuring that the same package is used everywhere.
 

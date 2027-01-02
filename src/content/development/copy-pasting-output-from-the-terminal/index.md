@@ -2,9 +2,9 @@
 title: 'Copy/Pasting output from the terminal'
 description: 'To copy terminal output to the clipboard, put | pbcopy after the command on a Mac, | clip on Windows, or | xsel --clipboard --input on Linux.'
 pubDate: 'May 15, 2024'
-updatedDate: 'May 15, 2024'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2024-05-15T22:36:23Z'
-updatedTime: '2024-05-15T22:39:56Z'
+updatedTime: '2027-01-02T02:26:52Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Development"]
@@ -39,29 +39,29 @@ pbpaste > ~/Documents/example.txt
 
 ## Windows
 
-The commands to use on a Windows machine are `clip` and `powershell get-clipboard`.
+The commands to use on a Windows machine are `clip` and `powershell get-clipboard`. The examples below are for the Command Prompt.
 
 For copying the standard output to the clipboard, we use the command line command:
 
-```bash
+```bat
 <some command> | clip
 ```
 
 For copying the current directory, we need to convert it into a command. Since  `%cd%` is the environment variable that stores that value, we can echo that value and pipe it into the clip command.
 
-```bash
+```bat
 echo %cd% | clip
 ```
 
 Similarly, for copying a file’s contents to the clipboard, we can use
 
-```bash
-cat example.txt | clip
+```bat
+clip < example.txt
 ```
 
 To paste the clipboard into a file, we can use the `powershell get-clipboard` command
 
-```bash
+```bat
 powershell get-clipboard > example.txt
 ```
 
