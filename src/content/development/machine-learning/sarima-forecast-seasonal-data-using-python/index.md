@@ -2,9 +2,9 @@
 title: 'SARIMA Using Python – Forecast Seasonal Data'
 description: 'To build a SARIMA model in Python, find d and D by differencing until the data is stationary, then grid search the rest with SARIMAX for the lowest AIC.'
 pubDate: 'Jul 20, 2020'
-updatedDate: 'Oct 11, 2023'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2020-07-20T16:00:00Z'
-updatedTime: '2023-10-11T17:20:25Z'
+updatedTime: '2027-01-02T02:47:01Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Machine Learning"]
@@ -27,7 +27,7 @@ SARIMA is Seasonal ARIMA, or simply put, ARIMA with a seasonal component. As men
 | **Integrated** | The use of differencing of raw observations (e.g. subtracting an observation from observation at the previous time step) in order to make the time series stationary. |
 | **Moving Average** | A model that uses the dependency between an observation and a residual error from a moving average model applied to lagged observations. |
 
-It will go beyond the scope of this article to explain each of the above components in detail. However, for all the leaning enthusiasts – please read [**Forecasting: Principles and Practice** by Rob J Hyndman and George Athanasopoulos](https://otexts.com/fpp2/). This book is a one-stop-shop for understanding the concepts of time series in-depth.
+It will go beyond the scope of this article to explain each of the above components in detail. However, for all the learning enthusiasts – please read [**Forecasting: Principles and Practice** by Rob J Hyndman and George Athanasopoulos](https://otexts.com/fpp2/). This book is a one-stop-shop for understanding the concepts of time series in-depth.
 
 ## SARIMA Equation
 
@@ -38,11 +38,11 @@ SARIMA(p,d,q)x(P,D,Q)<sub>lag</sub>
 The parameters for these types of models are as follows:
 
 - ***p*** and seasonal ***P***: indicate the number of AR terms (lags of the **stationary series**)
-- ***d*** and seasonal **D**: indicate differencing that must be done to **stationary series**
+- ***d*** and seasonal ***D***: indicate how often the series needs to be differenced to make it **stationary**
 - ***q*** and seasonal ***Q***: indicate the number of MA terms (lags of the forecast errors)
 - **lag**: indicates the seasonal length in the data
 
-#### **Making a Time Series Stationary**
+### Making a Time Series Stationary
 
 A stationary time series is the one that does not have any trend or seasonality. It is essential to remove any trend or seasonality before modeling the time series data because if the statistical properties do not change over time, it is easier to model the data accurately. One of the popular ways of making the series stationary is **differencing**.
 
@@ -53,7 +53,7 @@ Modeling a time series data is a highly subjective and individual process. One m
 Several studies, tutorials, and implementations later, I was able to crunch the findings into a framework. This framework helps to understand the model building process in a structured manner. It involves the following steps –
 
 1. Plot the series – to check for outliers
-2. Transform the data (to make mean and variance constant)
+2. Transform the data (to make the variance constant)
 3. Apply statistical tests to check if the series is stationary (Both trend and seasonality)
 4. If non-stationary (has either trend or seasonality), make it stationary by differencing
 5. Plot ACF of stationary series for MA order, Seasonal MA order at seasonal spikes
@@ -78,21 +78,24 @@ import pandas as pd
 import statsmodels.api as sm
 import matplotlib
 import pmdarima as pm
+
+warnings.filterwarnings('ignore')
+plt.style.use('fivethirtyeight')
 ```
 
-#### Data Preprocessing
+### Data Preprocessing
 
 Once we are done importing the packages, we import the AQI dataset from the local machine. Alternatively, the data can be imported using the [Kaggle API](https://www.kaggle.com/docs/api) directly into the project. For the scope of understanding, we will use the AQI data of Delhi to do the analysis.
 
 ```python
-series = pd.read_csv('/Users/pranshu/Documents/Work/Datasets/city_day.csv')
+series = pd.read_csv('city_day.csv')
 series_delhi = series.loc[series['City'] == 'Delhi']
 ts_delhi = series_delhi[['Date','AQI']]
 #converting 'Date' column to type 'datetime' so that indexing can happen later
 ts_delhi['Date'] = pd.to_datetime(ts_delhi['Date'])
 ```
 
-After importing the data, we will extract the ‘Date’ and ‘AQI’ columns. We then check for empty/NaN fields and remove them. Finally, we index the data frame by ‘Date’. (*Index refers to a position within an ordered list. Here is a link to understand the concepts of indexes in python*)
+After importing the data, we will extract the ‘Date’ and ‘AQI’ columns. We then check for empty/NaN fields and remove them. Finally, we index the data frame by ‘Date’. (*Index refers to a position within an ordered list. The [pandas documentation](https://pandas.pydata.org/docs/user_guide/indexing.html) explains it in detail*)
 
 ```python
 ts_delhi.isnull().sum()
@@ -108,10 +111,10 @@ AQI     0
 dtype: int64
 ```
 
-We then aggregate the data from daily to monthly in order to carry out the analysis (Working with daily data can be cumbersome). Plotting the series should yield the following –
+We then aggregate the data from daily to monthly in order to carry out the analysis (Working with daily data can be cumbersome). The data ends on July 1, 2020, so we leave out July, as it only has a single day. Plotting the series should yield the following –
 
 ```python
-ts_month_avg = ts_delhi['AQI'].resample('MS').mean()
+ts_month_avg = ts_delhi['AQI'][:'2020-06'].resample('MS').mean()
 ts_month_avg.plot(figsize = (15, 6))
 plt.show()
 ```
@@ -125,9 +128,9 @@ plt.show()
 
 Voila! Our data is ready to be used.
 
-#### Identifying Variance, Trend and Seasonality in the data
+### Identifying Variance, Trend and Seasonality in the data
 
-As we can see from the plot above, the mean and the variance of the data remains same throughout the data. Hence, there is no need to transform the data. We now proceed to check the trend and seasonal components of the data. Each time series can be decomposed into 3 components –
+As we can see from the plot above, the variance of the data remains about the same throughout the data. Hence, there is no need to transform the data. We now proceed to check the trend and seasonal components of the data. Each time series can be decomposed into 3 components –
 
 - Trend
 - Seasonality
@@ -150,12 +153,12 @@ plt.show()
 <figcaption>Time series data decomposed into trend, seasonality and residuals</figcaption>
 </figure>
 
-As we can see, there is a downward trend and an annual seasonality (lag = 12) in the data. We can also verify the presence of seasonality by looking at the ACF plot. It shows spikes at lag values 12, 24, 36, and so on. Therefore the series is not stationary. We have to remove it in order to do the analysis. It will be done by **differencing** and verified using statistical tests like ADF (for trend) and OSCB (for seasonality).
+As we can see, there is a downward trend and an annual seasonality (lag = 12) in the data. We can also verify the presence of seasonality by looking at the ACF plot. It shows spikes at lag values 12, 24, 36, and so on. Therefore the series is not stationary. We have to remove it in order to do the analysis. It will be done by **differencing** and verified using statistical tests like ADF (for trend) and OCSB (for seasonality).
 
-#### Thumb Rule for Statistical Tests –
+### Thumb Rule for Statistical Tests –
 
-**ADF**: if the p-value is less than the critical value, the series is stationary  
-**OSCB**: if the value is less than 0.64, the series is stationary
+**ADF**: if the p-value is less than the significance level of 0.05, the series is stationary  
+**OCSB**: if the test statistic is less than the critical value, the series does not need seasonal differencing
 
 ```python
 from statsmodels.tsa.stattools import adfuller
@@ -164,8 +167,7 @@ def adf_test(timeseries):
     #Perform Dickey-Fuller test:
     print ('Results of Dickey-Fuller Test:')
     dftest = adfuller(timeseries, autolag='AIC')
-    dfoutput = pd.Series(dftest[0:4], index=['Test Statistic','p-value','#Lags Used','Number 
-    of Observations Used'])
+    dfoutput = pd.Series(dftest[0:4], index=['Test Statistic','p-value','#Lags Used','Number of Observations Used'])
     for key,value in dftest[4].items():
        dfoutput['Critical Value (%s)'%key] = value
     print (dfoutput)
@@ -173,17 +175,17 @@ def adf_test(timeseries):
 print(adf_test(ts_month_avg))
 ```
 
-After running the ADF test on the time series, we obtain the following output. Since the p-value of **0.96** is greater than the critical value of **0.05**, we can statistically confirm that the series is not stationary. Hence, we would do **first-order differencing** for the trend and re-run the ADF test to check for stationarity.
+After running the ADF test on the time series, we obtain the following output. Since the p-value of **0.97** is greater than the significance level of **0.05**, we have to assume that the series is not stationary. Hence, we would do **first-order differencing** for the trend and re-run the ADF test to check for stationarity.
 
 ```python
 Results of Dickey-Fuller Test:
-Test Statistic                  0.041809
-p-value                         0.961856
+Test Statistic                  0.097492
+p-value                         0.965889
 #Lags Used                     11.000000
-Number of Observations Used    53.000000
-Critical Value (1%)            -3.560242
-Critical Value (5%)            -2.917850
-Critical Value (10%)           -2.596796
+Number of Observations Used    54.000000
+Critical Value (1%)            -3.557709
+Critical Value (5%)            -2.916770
+Critical Value (10%)           -2.596222
 dtype: float64
 None
 ```
@@ -192,28 +194,29 @@ None
 ts_t_adj = ts_month_avg - ts_month_avg.shift(1)
 ts_t_adj = ts_t_adj.dropna()
 ts_t_adj.plot()
+plt.show()
 
-print(adf_test(ts_month_avg))
+print(adf_test(ts_t_adj))
 ```
 
 <figure>
 
-![SARIMA - Time Series Analysis in Python](./image-2.png)
+![The monthly change of the AQI, which moves around zero without a trend](./image-2.png)
 
-<figcaption>Differenced data to remove trend and seasonality</figcaption>
+<figcaption>Differenced data to remove the trend</figcaption>
 </figure>
 
-The trend now seems to have disappeared from the data. Running the ADG test validates the observation. The p-value is less than the critical value of 0.05. Hence we can confirm that the series is now trend stationary.
+The trend now seems to have disappeared from the data. Running the ADF test validates the observation. The p-value is less than the significance level of 0.05. Hence we can confirm that the series is now trend stationary.
 
 ```python
 Results of Dickey-Fuller Test:
-Test Statistic                -6.654613e+00
-p-value                        5.020683e-09
+Test Statistic                -6.748995e+00
+p-value                        2.984219e-09
 #Lags Used                     1.000000e+01
-Number of Observations Used    5.300000e+01
-Critical Value (1%)           -3.560242e+00
-Critical Value (5%)           -2.917850e+00
-Critical Value (10%)          -2.596796e+00
+Number of Observations Used    5.400000e+01
+Critical Value (1%)           -3.557709e+00
+Critical Value (5%)           -2.916770e+00
+Critical Value (10%)          -2.596222e+00
 dtype: float64
 None
 ```
@@ -224,9 +227,10 @@ Let us now move onto seasonal differencing. Since the data is showing an annual 
 ts_s_adj = ts_t_adj - ts_t_adj.shift(12)
 ts_s_adj = ts_s_adj.dropna()
 ts_s_adj.plot()
+plt.show()
 ```
 
-**Quick Hack –** use the following python functions in the [pmdarima](https://alkaline-ml.com/pmdarima/modules/classes.html#module-pmdarima.arima) package to identify the differencing order for trend and seasonality. These functions perform the statistical tests mentioned above out of the box.
+**Quick Hack –** use the following python functions in the [pmdarima](https://alkaline-ml.com/pmdarima/modules/classes.html#module-pmdarima.arima) package to identify the differencing order for trend and seasonality. These functions perform statistical tests like the ones mentioned above out of the box. By default, nsdiffs uses OCSB, and ndiffs uses a similar test (KPSS) instead of ADF.
 
 - [ndiffs](https://alkaline-ml.com/pmdarima/modules/generated/pmdarima.arima.ndiffs.html)(time\_series) – count differencing order for the trend
 - [nsdiffs](https://alkaline-ml.com/pmdarima/modules/generated/pmdarima.arima.nsdiffs.html)(time\_series, lag) – count differencing order for seasonality
@@ -234,15 +238,16 @@ ts_s_adj.plot()
 Alternatively, if nsdiffs() shows ‘0’ as output and there is a clear seasonal component in the data, use the following code snippet –
 
 ```python
-Insert Code here
-
 #pitfall 
 #takes default_lag_value = 3. Change it to the lag for seasonal component as per the data.
+pm.arima.nsdiffs(ts_month_avg, m=12, max_lag=12)
 ```
+
+That is the case for our data: nsdiffs() shows ‘0’ by default, and ‘1’ with the code above. ndiffs() shows ‘0’ as well, even though we can see a trend. So it is better to look at the plots too, and not rely on these functions alone.
 
 Now that the data are stationary, let us proceed to the next step in the process – the ACF and PACF plots.
 
-#### ACF and PACF Plots
+### ACF and PACF Plots
 
 By now, we have been able to identify 3 out of 7 components for our SARIMA equation. Those are **trend differencing order(d)**, **seasonal differencing order(D)** and **lag = 12**. Let us now try and figure out the other 4 components, i.e – ***p*** and seasonal ***P***, ***q*** and seasonal ***Q***. In order to figure these out, we would need to plot the ACF and PACF plots.
 
@@ -250,13 +255,13 @@ ACF stands for Auto Correlation Function and PACF stands for Partial Auto Correl
 
 ```python
 from statsmodels.graphics.tsaplots import plot_acf, plot_pacf
-    plot_acf(ts_s_adj)
-    matplotlib.pyplot.show()
-    plot_pacf(ts_s_adj)
-    matplotlib.pyplot.show()
+plot_acf(ts_s_adj)
+matplotlib.pyplot.show()
+plot_pacf(ts_s_adj)
+matplotlib.pyplot.show()
 ```
 
-The code yeids the following –
+The code yields the following –
 
 <figure>
 
@@ -274,16 +279,16 @@ The code yeids the following –
 
 We can see that –
 
-- For ACF plot, initial spikes at lag = 1 and seasonal spikes at lag = 12, which means a probable AR order of 1 and seasonal AR order of 1
-- For PACF plot, initial spikes at lag = 1 and seasonal spikes at lag = 12, which means a probable MA order of 1 or 2 and seasonal MA order of 1
+- For ACF plot, initial spikes at lag = 1 and seasonal spikes at lag = 12, which means a probable MA order of 1 and seasonal MA order of 1
+- For PACF plot, initial spikes at lag = 1 and seasonal spikes at lag = 12, which means a probable AR order of 1 and seasonal AR order of 1
 
 So, our probable SARIMA model equation can be –
 
 **SARIMA(1,1,1)x(1,1,1)<sub>12</sub>**
 
-#### Model Creation
+### Model Creation
 
-Since we are unsure of the exact model equation, we will perform a grid search with the list of possible values around our estimated parameters. We will then pick the model with the least AIC.
+Since we are unsure of the exact model equation, we will perform a grid search with the list of possible values around our estimated parameters. We will then pick the model with the least AIC. We use the original series here and not the differenced one, as SARIMAX does the differencing itself, based on ***d*** and ***D***.
 
 ```python
 p = range(0, 3)
@@ -300,68 +305,99 @@ print('SARIMAX: {} x {}'.format(pdq[2], seasonal_pdq[4]))
 for param in pdq:
     for param_seasonal in seasonal_pdq:
         try:
-            mod = sm.tsa.statespace.SARIMAX(y,
+            mod = sm.tsa.statespace.SARIMAX(ts_month_avg,
                                             order=param,
-                                            seasonal_order=param_seasonal,
-                                            enforce_stationarity=False,
-                                            enforce_invertibility=False)
-            results = mod.fit()
+                                            seasonal_order=param_seasonal)
+            results = mod.fit(disp=False)
             print('ARIMA{}x{}12 - AIC:{}'.format(param, param_seasonal, results.aic))
-        except:
-            continue
+        except Exception as error:
+            print(error)
 ```
 
-From the output we can see, the model yields – SARIMA(0, 1, 1)x(2, 1, 0, 12)
+From the output we can see, the model with the least AIC (556.84) is SARIMA(1, 1, 1)x(0, 1, 1, 12). It is very close to our estimate.
 
-#### Running the SARIMA model
+### Running the SARIMA model
 
 Upon obtaining the model orders from the grid search above, we fit a SARIMA model to our data.
 
 ```python
-Optimization terminated successfully.
-         Current function value: 4.299277
-         Iterations: 5
-         Function evaluations: 301
+mod = sm.tsa.statespace.SARIMAX(ts_month_avg,
+                                order=(1, 1, 1),
+                                seasonal_order=(0, 1, 1, 12))
+results = mod.fit(disp=False)
+print(results.summary().tables[1])
+```
+
+Which yields –
+
+```python
 ==============================================================================
                  coef    std err          z      P>|z|      [0.025      0.975]
 ------------------------------------------------------------------------------
-ma.L1         -1.0000      0.424     -2.359      0.018      -1.831      -0.169
-ar.S.L12      -1.2291      0.176     -6.991      0.000      -1.574      -0.884
-ar.S.L24      -0.6744      0.156     -4.321      0.000      -0.980      -0.369
-sigma2      2697.9323      0.000   1.72e+07      0.000    2697.932    2697.933
+ar.L1          0.5283      0.225      2.346      0.019       0.087       0.970
+ma.L1         -0.9959      4.618     -0.216      0.829     -10.048       8.056
+ma.S.L12      -0.9750      4.218     -0.231      0.817      -9.241       7.291
+sigma2      1193.0509   5523.893      0.216      0.829   -9633.581     1.2e+04
 ==============================================================================
 ```
 
-#### Residual Check
+The standard errors of the two MA terms are this large because both terms are very close to -1. This does not affect the forecast, but it means that we should not read too much into these values.
+
+### Residual Check
 
 Once we have a fitted model to the data, it is necessary to check the residual plots to verify the validity of the model fit. A good forecasting method will yield residuals with the following properties:
 
 1. The residuals are uncorrelated. If there are correlations between residuals, then there is information left in the residuals that should be used in computing forecasts.
 2. The residuals have zero mean. If the residuals have a mean other than zero, then the forecasts are biased.
 
+```python
+results.plot_diagnostics(figsize=(18, 8))
+plt.tight_layout()
+plt.show()
+```
+
 <figure>
 
-![SARIMA - Time Series Analysis in Python](./image-5.png)
+![Four plots of the residuals: over time, as a histogram, as a Q-Q plot and as a correlogram. In the correlogram, all lags after 0 are within the blue area](./image-5.png)
 
 <figcaption>Residual Plot</figcaption>
 </figure>
 
-As we can see from the image above, the residuals are uncorrelated and have zero mean. Hence we can say the model is fitted well.
+As we can see from the image above, the residuals are uncorrelated. Their mean is around -10, so the predictions are a little too high on average. But that is small for values that go up to 475. Hence we can say the model is fitted well.
 
-#### And the final output
+### And the final output
+
+We can now let the model predict every month since 2019 based on the months before it, and compare that to the actual values. We also let it forecast the 12 months after the end of our data.
+
+```python
+pred = results.get_prediction(start=pd.to_datetime('2019-01-01'))
+forecast = results.get_forecast(steps=12)
+forecast_ci = forecast.conf_int()
+
+ax = ts_month_avg.plot(label='Observed', figsize=(14, 6))
+pred.predicted_mean.plot(ax=ax, label='One-step ahead Forecast', alpha=.7)
+forecast.predicted_mean.plot(ax=ax, label='Forecast for the next 12 months')
+ax.fill_between(forecast_ci.index,
+                forecast_ci.iloc[:, 0],
+                forecast_ci.iloc[:, 1], color='k', alpha=.15)
+ax.set_xlabel('Date')
+ax.set_ylabel('AQI')
+plt.legend()
+plt.show()
+```
 
 <figure>
 
-![Fitted SARIMA Model into the data](./image-6.png)
+![The AQI from 2015 to June 2020. Since 2019, the predictions of the model stay close to it. The forecast until June 2021 repeats the yearly pattern](./image-6.png)
 
-<figcaption>Fitted Model into the data</figcaption>
+<figcaption>Predictions since 2019 and the forecast for the next 12 months, with its 95% confidence interval in gray</figcaption>
 </figure>
 
 To evaluate the model performance, we use Root Mean Squared Error (RMSE).
 
 ```python
 y_forecasted = pred.predicted_mean
-y_truth = ts_s_adj['2019-01-01':]
+y_truth = ts_month_avg['2019-01-01':]
 mse = ((y_forecasted - y_truth) ** 2).mean()
 print('The Mean Squared Error is {}'.format(round(mse, 2)))
 print('The Root Mean Squared Error is {}'.format(round(np.sqrt(mse), 2)))
@@ -370,12 +406,14 @@ print('The Root Mean Squared Error is {}'.format(round(np.sqrt(mse), 2)))
 Which yields –
 
 ```python
-The Mean Squared Error is 2083.03
-The Root Mean Squared Error is 45.64
+The Mean Squared Error is 1047.28
+The Root Mean Squared Error is 32.36
 ```
+
+So the predictions are typically off by around 32, while the AQI itself was between 99 and 366 in that time.
 
 ### Hurray! We have reached the end.
 
-As promised, the complete code can be found at this [github repository](https://github.com/aggpranshu53/SARIMA-in-Python/blob/master/Time%20Series%20Analysis.ipynb).
+The original notebook can be found at this [github repository](https://github.com/aggpranshu53/SARIMA-in-Python/blob/master/Time%20Series%20Analysis.ipynb). It passes the differenced series to SARIMAX, so its results are different from the ones here.
 
 If this article was helpful, do let us know in the comment section below. Till then, keep learning\!
