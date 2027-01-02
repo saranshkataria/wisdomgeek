@@ -2,9 +2,9 @@
 title: 'A Beginner’s Guide to Artificial Neural Networks'
 description: 'In an artificial neural network, each neuron weighs its inputs, adds a bias and applies an activation function. Training adjusts the weights to reduce errors.'
 pubDate: 'Jun 06, 2020'
-updatedDate: 'Jun 06, 2020'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2020-06-07T06:32:33Z'
-updatedTime: '2020-06-07T06:32:33Z'
+updatedTime: '2027-01-02T03:19:34Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["Machine Learning"]
@@ -13,7 +13,7 @@ categoryPaths: ["development/machine-learning"]
 tags: []
 ---
 
-In this article, We would like to talk to you about artificial neural networks. Yes, you read it right. We will try and understand what are artificial neural networks. What are its different types? And finally what type of neural network suits which situation. The idea is simple – I want to explain artificial neural networks in the simplest language possible so that even those who do not have a background in data science and machine learning are able to relate and make sense out of the information. I promise to use as little technical terminology as possible.
+In this article, We would like to talk to you about artificial neural networks. Yes, you read it right. We will try and understand what are artificial neural networks and how they work. The idea is simple – I want to explain artificial neural networks in the simplest language possible so that even those who do not have a background in data science and machine learning are able to relate and make sense out of the information. I promise to use as little technical terminology as possible.
 
 **Note** – Throughout this article, we would use ANN and Artificial Neural Networks interchangeably.
 
@@ -52,7 +52,7 @@ Next, we will try and understand the general structure of a neural network. Each
 
 Neural networks take input through the input layer and pass the data to the next layer, that is, the processing layer. The processing layer performs several mathematical computations. It tries to transform the input into the output based on several parameters. Once we achieve the optimum level of transformation to most resemble the output, we say the neural network is ready. Therefore, it is fair to say that this is the layer that does the heavy lifting in the neural network.
 
-Consequently, for most machine learning experts, optimizing this layer is paramount. It is exactly this layer that defines the complexity, structure, and depth of the neural network. Since this layer is convoluted and complex and can vary in number, it is often called the “**Hidden Layer**”. It can have 1 or more layers of neurons (as shown in the figure below)
+Consequently, for most machine learning experts, optimizing this layer is paramount. It is exactly this layer that defines the complexity, structure, and depth of the neural network. It is called the “**Hidden Layer**” because the training data only shows the input and the expected output, but not what this layer should come up with in between. It can have 1 or more layers of neurons (as shown in the figure below)
 
 <figure>
 
@@ -110,7 +110,7 @@ We add a **bias** term to this weighted input-
 
 X<sub>1</sub>W<sub>1</sub> + X<sub>2</sub>W<sub>2</sub> + X<sub>3</sub>W<sub>3</sub> + ….. + X<sub>n</sub>W<sub>n</sub> + **B<sub>0</sub>**
 
-Finally, this value is used an an input to an **activation function** to get the output-
+Finally, this value is used as an input to an **activation function** to get the output-
 
 Activation Function (X<sub>1</sub>W<sub>1</sub> + X<sub>2</sub>W<sub>2</sub> + X<sub>3</sub>W<sub>3</sub> + ….. + X<sub>n</sub>W<sub>n</sub> + B<sub>0</sub> )
 
@@ -126,7 +126,7 @@ Weights are the coefficients of the equation which we are trying to resolve. For
 
 #### Activation Function
 
-Activation functions are mathematical equations that determine the output of a neural network. The function is attached to each neuron in the network, and determines whether it should be activated (“fired”) or not, based on whether each neuron’s input is relevant for the model’s prediction or not. Activation functions help normalize the output of each neuron. Each activation function should be computationally efficient because there are a large number of neurons in a network and the function is calculated for each data point. Since neural networks are designed to handle large sets of data, it is important that this processing is fast. Some of the most commonly used activation functions are –
+Activation functions are mathematical equations that determine the output of a neural network. The function is attached to each neuron in the network, and determines whether it should be activated (“fired”) or not, based on whether each neuron’s input is relevant for the model’s prediction or not. Activation functions help the neural network learn relationships that are not linear. Some of them, such as Sigmoid and TanH, also keep the output of each neuron within a fixed range. Each activation function should be computationally efficient because there are a large number of neurons in a network and the function is calculated for each data point. Since neural networks are designed to handle large sets of data, it is important that this processing is fast. Some of the most commonly used activation functions are –
 
 1. Binary Step
 2. Rectified Linear Unit (ReLU)
@@ -137,11 +137,9 @@ Activation functions are mathematical equations that determine the output of a n
 
 #### Bias
 
-Bias in neural networks is similar to the constant in a linear function, whereby the line is effectively transposed by the constant value. This is done so that the given model (in this case neural network) fits the data better. For example, consider that the output from an activation function yields output values from ‘0’ to ‘1’. However, the actual output values range from ‘4’ to ‘5’. In such a scenario, we add a bias term of ‘4’ to the output of the activation function, so that the network is able to produce the output better and thus minimize the loss.
+Bias in neural networks is similar to the constant in a linear function, whereby the line is effectively transposed by the constant value. This is done so that the given model (in this case neural network) fits the data better. For example, consider a neuron with a binary step as its activation function, so it fires as soon as the weighted sum is greater than ‘0’. However, it should only fire if the weighted sum is greater than ‘4’. In such a scenario, we add a bias term of ‘-4’ to the weighted sum, so that the network is able to produce the output better and thus minimize the loss.
 
-By increasing the bias, we reduce the variance in the system. However, a good model strikes a good balance between the bias and the variance.
-
-Bias is important as it helps avoid both over-fitting and under-fitting problem in machine learning.
+Bias is important as it helps avoid the under-fitting problem in machine learning. It is not the same as the bias in the “bias-variance tradeoff”, which is an error of the whole model.
 
 Here is an illustrative neural network diagram (*because a picture speaks more than a 1000 words\!*)
 
@@ -158,9 +156,9 @@ Here is an illustrative neural network diagram (*because a picture speaks more t
 
 | Parameters | Explanation (Machine Learners) | Explanation (Non Machine Learners) |
 | --- | --- | --- |
-| **Activation Function** | Mathematical equations that determine the output of a neural network. Since they are associated with each neuron, they should be computationally efficient. They help the neural network normalise the output. | Imagine this as a trigger that helps your brain in the decision-making process. For eg, When you see red color, your brain perceives danger. That means the “input” information is being analyzed by the neurons using a “function” that is “activating” the sense of danger inside your brain. |
-| **Bias** | Analogous to constant in a linear equation, they help shift the activation function to left or right. They help prevent over-fitting and under-fitting of data. | Inconsistencies arising because of prejudiced thoughts. For example, algorithms can have built-in biases because they are created by individuals who have conscious or unconscious preferences. |
-| **Weights** | Weights are the coefficients of the equation which you are trying to resolve. They are machine-learned values from neural networks. | Values that define the relative importance of an input variable with respect to the the output. Usually, larger the number, more is the impact of this value on the output. |
+| **Activation Function** | Mathematical equations that determine the output of a neural network. Since they are associated with each neuron, they should be computationally efficient. They help the neural network learn relationships that are not linear. | Imagine this as a trigger that helps your brain in the decision-making process. For eg, When you see red color, your brain perceives danger. That means the “input” information is being analyzed by the neurons using a “function” that is “activating” the sense of danger inside your brain. |
+| **Bias** | Analogous to constant in a linear equation, they help shift the activation function to left or right. They help prevent under-fitting of data. | A head start that a neuron has before it even looks at the input. For eg, if you are already scared, it takes a lot less for your brain to perceive danger. |
+| **Weights** | Weights are the coefficients of the equation which you are trying to resolve. They are machine-learned values from neural networks. | Values that define the relative importance of an input variable with respect to the output. Usually, larger the number, more is the impact of this value on the output. |
 
 ## THE END\!
 
