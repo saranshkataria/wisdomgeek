@@ -33,7 +33,7 @@ We can write the data model interface manually if we wanted to. But there are al
 
 We need to select the appropriate output file properties such as the package name, the class name that we want it to be and other properties in the right sidebar. Also, since we will be using GSON for parsing JSON in our Android application, we need to set the annotation style to GSON too. We will set a few other properties such as the ability to use double numbers, include getters and setters, and allowing additional properties. It would look like the following:
 
-![](./screenshot-5.png)
+![The jsonschema2pojo website with the JSON response on the left and the settings on the right: target language Java, source type JSON, annotation style Gson, and checkmarks for double numbers, getters and setters, and additional properties](./screenshot-5.png)
 
 ## **Setting up Retrofit**
 
@@ -177,6 +177,6 @@ protected void onCreate(Bundle savedInstanceState) {
 
 And that should set things up and we can now successfully run the application using our android studio project. You can refer to the completed source code [here](https://github.com/AbhiAndroidManiac/RetrofitSample). After running, you will see the application running like the following:
 
-![](./screenshot-2019-07-21-19-38-40.png)
+![The RetrofitSample app on a phone, with a list of actors showing their photo, name, country, date of birth and gender](./screenshot-2019-07-21-19-38-40.png)
 
 If you have any questions, feel free to leave a comment down below.

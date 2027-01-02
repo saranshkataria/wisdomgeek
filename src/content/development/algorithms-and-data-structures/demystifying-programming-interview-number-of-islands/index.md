@@ -38,35 +38,35 @@ then the output of your solution should be 2.
 
 Before solving this problem, let us first visualize the problem statement. Let us paint the 1’s with green and 0’s with blue:
 
-![](./image.png)
+![The grid with the 1's in green and the 0's in blue. There are two separate green areas, a large one in the top left and two cells in the bottom right](./image.png)
 
 We can clearly see two distinct green patches that are not connected either horizontally or vertically. Let us take a moment to appreciate how it became so much easier for our brains to see the 2 islands clearly in this colored image as compared to the earlier table with just 0’s and 1’s. In fact, this appreciation for color holds the key to the solution to the above problem.
 
 Changing the visualization a bit, we will start with a colorless table of 0’s and 1’s, but we will remove the boundaries between adjacent 1’s. This will lead us to a figure like this:
 
-![](./image-ae8b199e.png)
+![The same grid without colors. The borders between neighboring 1's are gone, so each group of 1's is one open area](./image-ae8b199e.png)
 
 If we were to paint the 1’s in this image so that when we drop the paint, it continues to flow up, down, left, and right until it reaches a boundary. Starting from the top-left cell:
 
-![](./image-bbe8f3b5.png)
+![The top left cell is painted green, with arrows to the cell on its right and the one below it](./image-bbe8f3b5.png)
 
 As the paint drips to the horizontal and vertical neighbors, the table will now start being more visual as below.
 
-![](./image-f214348a.png)
+![The first two cells of the top row and the first cell of the second row are green, with arrows to the next cells on the right and below](./image-f214348a.png)
 
 After some time, the paint will reach all cells reachable from the top-left cell and the table will look like this.
 
-![](./image-9c3c9837.png)
+![All 1's connected to the top left cell are green. The two 1's in the bottom right are still white](./image-9c3c9837.png)
 
 Once our paint cannot flow further because of the borders, we will stop this process and move to the next cell at the location (0, 1). Since this cell has already been painted, we can skip the painting process and proceed further till the point we reach another 1 cell that has not been painted already.
 
 Therefore, in the above example, we will start the painting process for the 2nd time at the location (3, 3).
 
-![](./image-f863e73c.png)
+![In the bottom row, the first of the two remaining 1's is now green too, with an arrow to the cell on its right](./image-f863e73c.png)
 
 After completing the second painting process, the final table will look like below:
 
-![](./image-63410c6c.png)
+![All 1's are green, in two separate groups. The 0's are still white](./image-63410c6c.png)
 
 The painting process that we have been looking at so far is nothing but an example of Breadth-First Search. In this algorithm, we start at some location and continue observing all locations that are immediately reachable from the current location. We continue this traversal until we reach a point where no more locations are reachable.
 

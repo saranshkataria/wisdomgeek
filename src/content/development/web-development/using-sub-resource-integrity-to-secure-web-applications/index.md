@@ -83,6 +83,6 @@ const compiler = webpack({
 
 All major browsers (no, IE is not included in that list) support SRI. It does not break in IE though, so it is definitely a must-have tool to avoid security risks.
 
-![](./image.png)
+![MDN's browser compatibility table for the integrity attribute. Chrome 45, Edge 17, Firefox 43, Opera and Safari 11.1 support it, and so do most mobile browsers. Internet Explorer does not](./image.png)
 
 And that is all you need to know about Sub Resource Integrity and how to use it\!

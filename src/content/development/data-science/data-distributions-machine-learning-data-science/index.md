@@ -79,7 +79,7 @@ The probability density function for a normal curve is given by the formula –
 
 <figure>
 
-![](./screenshot-2020-10-13-at-3.00.55-pm.png)
+![f(x) = 1 / (σ√(2π)) · e^(−½ · ((x − μ) / σ)²)](./screenshot-2020-10-13-at-3.00.55-pm.png)
 
 <figcaption>Normal Distribution Formula</figcaption>
 </figure>

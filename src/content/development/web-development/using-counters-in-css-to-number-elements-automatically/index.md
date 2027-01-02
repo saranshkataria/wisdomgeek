@@ -91,7 +91,7 @@ counter-increment: list-number 10;
 
 Browser support for counters is pretty good too:  
 
-![](./image.png)
+![The Can I use table for CSS counters. All browsers support them except Internet Explorer 6 and 7, which covers 99.73% of all users](./image.png)
 
 So we can start counters in CSS without much hassle.
 

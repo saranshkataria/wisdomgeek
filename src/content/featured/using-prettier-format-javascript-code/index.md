@@ -42,7 +42,7 @@ foo(
 
 If you want to take it for a spin, use the [playground](https://prettier.io/playground) to play with it. To sum it up:
 
-![](./why-prettier.png)
+![Slide. What is Prettier? An opinionated code formatter that supports many languages, integrates with most editors and has few options. Why? You press save and code is formatted, there is no need to discuss style in code review, and it saves you time and energy.](./why-prettier.png)
 
 ## But I already have ESLint\!
 

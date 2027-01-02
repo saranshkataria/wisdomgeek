@@ -47,7 +47,7 @@ First of all, you need a container element. The container element then manages t
 }
 ```
 
-![](./css-grid-display-f.png)
+![Two grids, each with nine cells below each other. With display: grid, the cells are as wide as the page. With display: inline-grid, they are only as wide as their text](./css-grid-display-f.png)
 
 As can be seen above with the inline-grid property, the items in the grid do not take any more space than what is required. The above div does not look like a grid yet because we have not defined any row or column properties.
 
@@ -62,7 +62,7 @@ For defining the height and width of the grid, you have to use properties like `
 
 gives you the following arrangement:
 
-![](./css-grid-template-f.jpg)
+![Nine cells in four columns. The first column is twice as wide as the others, and cell 9 is alone in the third row](./css-grid-template-f.jpg)
 
   
 That is, you created a container with four columns with the first one having a width of `10em` and the remaining ones of width `5em`.
@@ -80,7 +80,7 @@ For placing individual items in the grid you can use grid properties – `grid-c
 
 This will place all elements having the above class at a position starting from column 3 and ending at column 4. The grid having 5 columns will look like the following in that case.
 
-![](./css-grid-placement-f-2.jpg)
+![Five cells below each other, all in the third column. The other columns are empty](./css-grid-placement-f-2.jpg)
 
 ## Auto Grid
 
@@ -92,7 +92,7 @@ In the examples above, you have defined a grid by explicitly defining rows, colu
 }
 ```
 
-![](./css-grid-auto-flow-f.jpg)
+![Nine cells next to each other in a single row](./css-grid-auto-flow-f.jpg)
 
 You can also mix some auto-placed items with explicitly placed ones. If you were to take an item and set placement properties to it, then all other auto-placed items will wrap around it accordingly. If you just want to change the order the items, rather than resizing it, you can use the `order` property.
 
@@ -102,7 +102,7 @@ You can also mix some auto-placed items with explicitly placed ones. If you were
 }
 ```
 
-![](./css-grid-order-f.jpg)
+![Nine cells in four columns. Cell 4 comes first, followed by cells 2, 3, 5, 6, 7, 8 and 9. Cell 1 is last](./css-grid-order-f.jpg)
 
 This example is when we have set the order for cell 1 to be after non-placed (1) and that of cell 4 to be before non placed (-1). Hence cell 4 moves to the very beginning and cell 1 moves to the end of the grid while the remaining elements stay in between.
 
@@ -124,7 +124,7 @@ Even better is that the `grid-column-start`, `grid-column-end`, `grid-row-start
 }
 ```
 
-![](./css-grid-area-f.jpg)
+![Nine cells in four columns. Cell 2 fills the second and third rows of the first column, and the other cells are placed around it](./css-grid-area-f.jpg)
 
 For repeated patterns, you can use repeat keyword: `repeat(number of times you want pattern to repeat, actual pattern to repeat)`.
 

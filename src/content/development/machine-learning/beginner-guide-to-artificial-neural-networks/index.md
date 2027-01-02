@@ -41,7 +41,7 @@ Next, we will try and understand the general structure of a neural network. Each
 
 <figure>
 
-![](./neural-network-2.png)
+![Diagram of a neural network. Each of the four inputs is connected to all five nodes of the hidden layer, and each of those to the one output](./neural-network-2.png)
 
 <figcaption><strong>A Simple Neural Network with 1 hidden layer</strong></figcaption>
 </figure>
