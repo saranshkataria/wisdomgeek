@@ -1,10 +1,10 @@
 ---
 title: '5 tips to help you stay fit in a corporate lifestyle'
-description: 'Fitness often takes a back seat when one is working in a corporate and is often neglected.Here are tips to help improve fitness even in sedentary lifestyle'
+description: 'Fitness often takes a back seat when one is working in a corporate and is often neglected. Here are tips to help improve fitness even in sedentary lifestyle'
 pubDate: 'Mar 17, 2016'
-updatedDate: 'Mar 17, 2016'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2016-03-17T17:27:13Z'
-updatedTime: '2016-03-17T17:27:13Z'
+updatedTime: '2027-01-02T00:45:53Z'
 heroImage: './hero.jpg'
 author: 'Saransh Kataria'
 categories: ["Fitness","Life Tips","Motivation"]
@@ -69,10 +69,9 @@ There are countless benefits of drinking plenty of water during the day. There a
 
 ## **4\. Sleep**
 
-Sleep flows in five wave-like stages, often back and forth, throughout the night. Out of which, the 5th stage is the most important in terms of repair and reset activities.
+Sleep has [several stages](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep), and you go through them a few times every night. Deep sleep is when your body recovers. REM sleep is more about your brain: it is almost as active as when you are awake, and it is when you dream the most. (The name comes from the rapid eye movements you make during it.)
 
-Independent of, and quite different from [first four stages](https://web.archive.org/web/20150801225651/http://www.healthambition.com/why-is-sleep-so-important/), is REM sleep. It is characterized by the rapid eye movements that it is named after. During the REM stage your breathing becomes more shallow and irregular and your heart rate and blood pressure increase. This is primarily where you do most of your dreaming.  
-You really need your REM sleep if you want to feel your best the next day. Since REM happens at the end of a sleep cycle, getting only a few hours of rest in a night can mean we miss out on this vital phase.
+You get more deep sleep early in the night, and more REM sleep towards the morning. So if you only get a few hours of rest, it is mostly REM sleep that you miss out on, and you will feel it the next day.
 
 If you sleep less than 6 hours per day of sleep regularly, it may be the reason for an increased hunger and appetite. Lack of sleep especially increases our craving for foods that are rich in carbohydrate and produce insulin which leads to storage of fat inside the body.  
 You should get 7-9 hours of daily sleep for the above reasons. Also it severely deteriorates your memory and attention when you don’t.
