@@ -2,9 +2,9 @@
 title: 'Why should we not use index as key in React Lists'
 description: 'Do not use the index as key in React: it shifts when you add or remove items, which can cause UI bugs. Use a unique ID or join several properties into a key.'
 pubDate: 'Jan 22, 2024'
-updatedDate: 'Jul 14, 2024'
+updatedDate: 'Jan 01, 2027'
 pubTime: '2024-01-23T03:03:18Z'
-updatedTime: '2024-07-14T18:46:14Z'
+updatedTime: '2027-01-02T02:27:03Z'
 heroImage: './hero.png'
 author: 'Saransh Kataria'
 categories: ["React"]
@@ -69,25 +69,29 @@ const TodoList = () => {
 }
 ```
 
-3. **Use the `useId` Hook in React 18:** useId, a brand-new built-in hook in React 18, creates a distinct ID that remains consistent between renders.  
+3. **Generate an ID When Creating the Item:** If the items are created in our application and do not have an ID yet, we can generate one with `crypto.randomUUID()` and store it in the item.  
      
-   **Note:** Only use this if the data is never going to change and there is no unique ID available in your form data.
+   **Note:** Do not generate the ID while rendering. It would be different on every render, and React would create all the items again each time. Also, browsers only provide `crypto.randomUUID()` on HTTPS and localhost.
 
 ```javascript
-import { useId } from 'react';
+import { useState } from 'react';
 
-function ListItem({ children }) {
-  const uniqueId = useId();
-  return <li key={uniqueId}>{children}</li>;
-}
+const TodoList = () => {
+  const [items, setItems] = useState([]);
 
-function MyList({ items }) {
+  const addItem = (title) => {
+    setItems([...items, { id: crypto.randomUUID(), title }]);
+  };
+
   return (
-    <ul>
-      {items.map((itemText) => (
-        <ListItem>{itemText}</ListItem>
-      ))}
-    </ul>
+    <>
+      <button onClick={() => addItem('Buy milk')}>Add item</button>
+      <ul>
+        {items.map((item) => (
+          <li key={item.id}>{item.title}</li>
+        ))}
+      </ul>
+    </>
   );
 }
 ```
