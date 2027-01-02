@@ -8,7 +8,10 @@ const today = new Date();
 			<path d="M4.5 15 12 7.5l7.5 7.5"></path>
 		</svg>
 	</button>
-	<p>Wisdom Geek &copy; {today.getFullYear()}. All Rights Reserved.</p>
+	<p>
+		Wisdom Geek &copy; {today.getFullYear()}. All Rights Reserved.
+		<a href="/privacy-policy/">Privacy Policy</a>
+	</p>
 </footer>
 
 <script>
@@ -55,6 +58,17 @@ const today = new Date();
 		color: rgb(var(--gray));
 		font-size: 0.9375rem;
 		line-height: 1.6;
+	}
+
+	/* The space on both sides keeps it centered on a line of its own */
+	footer a {
+		display: inline-block;
+		margin: 0 0.75em;
+		color: inherit;
+	}
+
+	footer a:hover {
+		color: var(--accent);
 	}
 
 	#scroll-to-top {
