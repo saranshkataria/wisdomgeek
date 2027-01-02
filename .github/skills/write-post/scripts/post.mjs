@@ -569,9 +569,6 @@ async function check(post) {
 		if (/^https?:/.test(file)) errors.push(`${file} is loaded from another site. Save it next to the post`);
 	}
 	if (/\b(TODO|TBD|FIXME)\b|\[(\.\.\.|…)\]|lorem ipsum/.test(prose)) errors.push('There is a placeholder left');
-	if (/\bcomments?\b.{0,20}\bbelow\b|\bin the comments\b|\b(leave|drop)\b.{0,12}\bcomment/i.test(prose)) {
-		errors.push('It invites comments, which the site does not have');
-	}
 
 	// Links
 	const links = [

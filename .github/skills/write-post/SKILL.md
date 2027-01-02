@@ -104,7 +104,6 @@ Then write the post below the frontmatter.
 - Plain words and short paragraphs, with a dry aside now and then. No hype and no emoji.
 - One sentence leads into each code block. After it comes what is worth knowing: a flag, a catch, another system.
 - Headings only for real sections, such as Mac, Windows and Linux. No "Introduction" or "Conclusion".
-- Ends when it's done, in a sentence or two. The site has no comments, so don't ask for any; if it fits, invite questions through the `[contact page](/contact/)`.
 - Sounds like a person. Avoid stock phrases ("delve into", "seamless", "game-changer", "it's worth noting"), groups of three for effect, and lists where a sentence would do.
 
 ### Format
