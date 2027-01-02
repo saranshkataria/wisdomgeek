@@ -1,6 +1,6 @@
 ---
 title: 'Getting started with Visual Studio Code'
-description: 'Visual Studio Code is the latest cross platform editor by Microsoft. It is fast, light weight and provides a mix of features of editors and IDEs.'
+description: 'Getting started with Visual Studio Code takes no project file: open a folder, press Ctrl+Shift+P to find a command or Ctrl+P to find a file (Cmd on a Mac).'
 pubDate: 'Dec 19, 2015'
 updatedDate: 'Dec 19, 2015'
 pubTime: '2015-12-19T10:27:13Z'

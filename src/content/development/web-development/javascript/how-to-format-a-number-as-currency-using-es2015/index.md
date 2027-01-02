@@ -1,6 +1,6 @@
 ---
 title: 'How to format a Number as Currency using ES2015'
-description: 'The process to format a number as currency can be a tedious task. It can be achieved easily using the new itnernationalization API available in ES2015.'
+description: 'To format a number as currency in JavaScript, use new Intl.NumberFormat(''en-US'', { style: ''currency'', currency: ''USD'' }).format(10000). It returns $10,000.00.'
 pubDate: 'Mar 04, 2021'
 updatedDate: 'Oct 10, 2023'
 pubTime: '2021-03-05T05:17:31Z'

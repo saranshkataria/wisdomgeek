@@ -1,6 +1,6 @@
 ---
 title: 'A Beginner’s Guide to Artificial Neural Networks'
-description: 'In this article, We would like to talk to you about artificial neural networks. Yes, you read it right. We will try and understand what are artificial neural…'
+description: 'In an artificial neural network, each neuron weighs its inputs, adds a bias and applies an activation function. Training adjusts the weights to reduce errors.'
 pubDate: 'Jun 06, 2020'
 updatedDate: 'Jun 06, 2020'
 pubTime: '2020-06-07T06:32:33Z'

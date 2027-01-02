@@ -1,6 +1,6 @@
 ---
 title: 'The power of yes or no in a conversation'
-description: 'A simple yes or no can be a life changing event considering the context it is used in.Using them wisely & choosing people to talk to on this basis is an art'
+description: 'The power of yes and no is in who you talk to: stay close to people who listen and build on what you say, and say a clear no instead of leaving others waiting.'
 pubDate: 'May 20, 2015'
 updatedDate: 'May 20, 2015'
 pubTime: '2015-05-20T17:36:03Z'

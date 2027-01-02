@@ -1,6 +1,6 @@
 ---
 title: 'Native popover API in HTML'
-description: 'Popovers have been a problem that was typically solved by using a third-party solution. But that is no longer the case. We now have a native popover API in HTML…'
+description: 'The HTML popover API needs no JavaScript: add the popover attribute and an id to an element, and popovertarget with that id to the button that toggles it.'
 pubDate: 'Apr 18, 2024'
 updatedDate: 'Apr 18, 2024'
 pubTime: '2024-04-19T03:49:43Z'

@@ -1,6 +1,6 @@
 ---
 title: 'Remapping keyboard keys to avoid Carpal Tunnel'
-description: 'I am terrible at optimizing my keyboard layout for anything. But off lately, my little finger has started hurting a little and I have been spent some time to…'
+description: 'To remap Caps Lock to Ctrl on Windows, use the Keyboard Manager in PowerToys. In zsh, Ctrl+P and Ctrl+N go through the command history without the arrow keys.'
 pubDate: 'Nov 10, 2024'
 updatedDate: 'Nov 10, 2024'
 pubTime: '2024-11-10T21:01:36Z'

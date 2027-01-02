@@ -1,6 +1,6 @@
 ---
 title: 'Overriding nested dependencies in NPM'
-description: 'Whenever we install a particular package, it is common to come across a problem with a dependency’s dependency. With the release of npm 8.3…'
+description: 'To override a nested dependency in npm 8.3 or later, set its version under overrides in the root package.json, either everywhere or only under one package.'
 pubDate: 'Jan 18, 2022'
 updatedDate: 'Oct 10, 2023'
 pubTime: '2022-01-18T15:37:11Z'

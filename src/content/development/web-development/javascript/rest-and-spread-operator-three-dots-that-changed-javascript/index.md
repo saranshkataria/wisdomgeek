@@ -1,6 +1,6 @@
 ---
 title: 'Rest and Spread operator: Three dots that changed JavaScript'
-description: 'The rest and spread operator have changed the way I do a lot of things in JavaScript and I have started using the three dots for a lot of tasks I do.'
+description: 'Rest and spread operators in JavaScript are opposites: rest collects values into an array or object, spread unpacks them. {...a, ...b} merges two objects.'
 pubDate: 'Oct 17, 2019'
 updatedDate: 'Oct 15, 2023'
 pubTime: '2019-10-17T14:06:00Z'

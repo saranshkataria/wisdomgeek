@@ -1,6 +1,6 @@
 ---
 title: 'Generating a QR code using Node.js'
-description: 'I was preparing a slide deck for a hackathon and decided to put in a QR code to allow people to connect with me. Naturally, I googled for a service and used it.'
+description: 'To generate a QR code from the command line with Node.js, run npx qrcode -o qr.png followed by your link or text. The code is saved as a PNG and never expires.'
 pubDate: 'Jun 12, 2024'
 updatedDate: 'Jun 12, 2024'
 pubTime: '2024-06-13T04:23:16Z'

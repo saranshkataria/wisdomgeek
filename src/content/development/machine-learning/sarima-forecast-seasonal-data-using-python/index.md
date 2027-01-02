@@ -1,6 +1,6 @@
 ---
 title: 'SARIMA Using Python – Forecast Seasonal Data'
-description: 'In this article, we explore the world of time series and how to implement the SARIMA model to forecast seasonal data using python. SARIMA is a widely used…'
+description: 'To build a SARIMA model in Python, find d and D by differencing until the data is stationary, then grid search the rest with SARIMAX for the lowest AIC.'
 pubDate: 'Jul 20, 2020'
 updatedDate: 'Oct 11, 2023'
 pubTime: '2020-07-20T16:00:00Z'

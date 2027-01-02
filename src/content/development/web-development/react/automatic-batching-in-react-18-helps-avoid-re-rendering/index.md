@@ -1,6 +1,6 @@
 ---
 title: 'Automatic batching in React 18 helps avoid re-rendering'
-description: 'Remember the earlier versions of React that used to batch multiple state updates inside event handlers such as click or change to avoid multiple re-renders?'
+description: 'Automatic batching in React 18 turns several state updates into one render, even in promises and timeouts. Use createRoot to get it and flushSync to opt out.'
 pubDate: 'Jan 13, 2022'
 updatedDate: 'Jan 01, 2027'
 pubTime: '2022-01-13T15:21:45Z'

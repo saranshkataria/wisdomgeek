@@ -1,6 +1,6 @@
 ---
 title: 'Delete git branches that do not exist on remote'
-description: 'After working on a project for a while, there will come a time when we will end up with a lot of local branches that have been merged on remote but still exist…'
+description: 'To delete local git branches not on the remote, switch to main, run git fetch -p, then git branch -d on every merged branch that git branch -vv marks as gone.'
 pubDate: 'Dec 23, 2023'
 updatedDate: 'Dec 23, 2023'
 pubTime: '2023-12-23T23:08:18Z'

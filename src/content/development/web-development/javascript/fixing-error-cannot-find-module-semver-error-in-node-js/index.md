@@ -1,7 +1,7 @@
 ---
 title: 'Fixing “error: cannot find module semver” error in Node.js'
 seoTitle: 'Fixing “error: cannot find module semver” error in Node.js'
-description: 'When installing a package using npm, you might encounter the “error: cannot find module semver” error. Bash The error is caused because of a corrupted package…'
+description: 'To fix the error Cannot find module ''semver'', delete node_modules and the lock file, then run npm i. If npm itself stops with this error, reinstall Node.'
 pubDate: 'Oct 19, 2023'
 updatedDate: 'Oct 23, 2023'
 pubTime: '2023-10-20T00:17:16Z'

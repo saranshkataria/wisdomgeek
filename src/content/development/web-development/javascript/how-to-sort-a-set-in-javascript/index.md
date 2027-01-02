@@ -1,6 +1,6 @@
 ---
 title: 'How to sort a Set in JavaScript'
-description: 'ES6 introduced the set data structure in JavaScript. But sets are not ordered abstract data structures. So there is no .sort() property available on them.'
+description: 'To sort a Set in JavaScript, sort an array of its values and make a new Set from it: new Set([...set].sort()). For numbers, use sort((a, b) => a - b).'
 pubDate: 'Nov 26, 2022'
 updatedDate: 'Oct 10, 2023'
 pubTime: '2022-11-26T19:06:15Z'
