@@ -55,7 +55,7 @@ Search is static: Pagefind indexes the built pages at the end of `yarn build`, a
 - `src/integrations/pagefind.mjs`, a small Astro integration, runs Pagefind's Node API over `dist/` in the `astro:build:done` hook and writes the index, with Pagefind's UI, to `dist/pagefind/`. The build log says how many pages it indexed.
 - Only posts are indexed, and only their content. The post layout (`BlogPost.astro` and its components) marks the post with `data-pagefind-body`, gives each result the post's title and a 224×126 copy of its hero image as thumbnail (`data-pagefind-meta`), and marks the share buttons, meta row, tags, author bio, Previous/Next links and related posts with `data-pagefind-ignore`. The sidebar and code block language labels (added in `astro.config.mjs`) are ignored too.
 - `/search/` (`src/pages/search.astro`) shows Pagefind's default UI in the site's fonts and colors. `?q=<term>` fills in the box and runs the search, and follows what's typed, so searches can be shared. The page is `noindex` and not in the sitemap.
-- The search box at the top of the sidebar (a plain form, so it works without JavaScript) and the search icon in the header lead there. The home page forwards WordPress's search links, `/?s=<term>`, to `/search/?q=<term>`.
+- The search box at the top of the sidebar (a plain form, so it works without JavaScript) and the search icon in the header lead there. WordPress's search links lead there too: the home page forwards `/?s=<term>` to `/search/?q=<term>`, and `public/_redirects` does so for `/search/<term>/`.
 
 The index only exists in builds, so search doesn't work in `yarn dev` (the search page says so). To try it locally, build the site and serve it, then open `/search/` on the preview server:
 
@@ -72,7 +72,7 @@ Google Analytics loads through the Google tag WordPress used (`GOOGLE_TAG_ID` in
 The site runs on [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/) as static files, without any Worker code. Cloudflare builds and deploys it from GitHub on every push to `main`, with `yarn build` as the build command and `npx wrangler deploy` as the deploy command (both set in the Cloudflare dashboard).
 
 - `wrangler.jsonc` has the Worker's name, which must match the one in the dashboard, and the folder to serve. It lists no domain yet, so deploys only reach the test address, `wisdomgeek.<account>.workers.dev`, while www.wisdomgeek.com stays on WordPress.
-- `public/_redirects` sends WordPress addresses to their new ones: feeds, AMP pages, short category addresses, older post addresses and former author pages. Add a line there when a page moves. Redirects win over pages, so the old address must no longer be a page.
+- `public/_redirects` sends WordPress addresses to their new ones: feeds, searches, AMP pages, short category addresses, older post addresses and former author pages. Add a line there when a page moves. Redirects win over pages, so the old address must no longer be a page.
 - `public/_headers` lets browsers keep fonts and hashed files, and keeps the test address out of search results.
 - `packageManager` in `package.json` makes Cloudflare use Yarn 1. Its default, Yarn 4, can't use this lockfile.
 

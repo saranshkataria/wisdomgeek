@@ -279,6 +279,10 @@
 /author/pranshu/* /author/saranshkataria/ 301
 /author/wisdomgeek/* /author/saranshkataria/ 301
 
+# Searches: /search/<words>/, with further pages and feeds below it
+/search/:words /search/?q=:words 301
+/search/:words/* /search/?q=:words 301
+
 # Image, AMP and embed versions of pages
 /*/attachment/:image /:splat/ 301
 /*/attachment/:image/ /:splat/ 301
